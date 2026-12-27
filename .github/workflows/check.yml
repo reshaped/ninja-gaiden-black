@@ -1,0 +1,33 @@
+name: check
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+# none of these goals needs the game
+jobs:
+  check:
+    timeout-minutes: 120
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          persist-credentials: false
+      - name: Install wibo's build tools
+        run: sudo apt-get update && sudo apt-get install -y cmake ninja-build lld
+      - name: Show build tools
+        run: |
+          cmake --version
+          ninja --version
+          python3 --version
+          c++ --version
+          ld.lld --version
+      - run: make test
+      - run: make lint
+        if: ${{ !cancelled() }}
+      - run: make -j"$(nproc)" check
+        if: ${{ !cancelled() }}
+        # Ubuntu 24.04's GNU ld rejects the --image-base option wibo needs.
+        env:
+          LDFLAGS: -fuse-ld=lld

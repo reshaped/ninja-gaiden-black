@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 944" role="img" aria-labelledby="title">
+  <title id="title">Ninja Gaiden Black</title>
+  <path transform="translate(512 512) rotate(18)" fill="#DC183C" fill-rule="evenodd" d="
+    M0 -438
+    Q110 -110 438 0
+    Q110 110 0 438
+    Q-110 110 -438 0
+    Q-110 -110 0 -438Z
+    M-76 0 A76 76 0 1 0 76 0 A76 76 0 1 0 -76 0Z"/>
+</svg>

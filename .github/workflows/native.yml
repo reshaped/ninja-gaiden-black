@@ -1,0 +1,59 @@
+name: Apple Silicon source tasks
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  source:
+    runs-on: macos-15
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        config: [Debug, Release]
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+        with:
+          persist-credentials: false
+      - name: Prepare the arm64 toolchain
+        run: |
+          test "$(uname -m)" = arm64
+          command -v ninja || brew install ninja
+          brew list --versions boost || brew install boost
+      - name: Compile the app, session, capture adapter and fixtures without a disc
+        run: |
+          cmake -S native -B build/source -G Ninja \
+            -DCMAKE_PREFIX_PATH="$(brew --prefix boost)" \
+            -DCMAKE_BUILD_TYPE=${{ matrix.config }}
+          cmake --build build/source
+      - name: Check dependencies and live symbol providers
+        run: |
+          python3 native/tests/check_source.py build/source source_task
+          python3 native/tests/check_source.py build/source source_scene_request
+          python3 native/tests/check_source.py build/source source_scene
+          python3 native/tests/check_source.py build/source source_profile
+      - name: Exercise the source and platform adapters
+        run: ctest --test-dir build/source --no-tests=error --verbose --output-junit tests.xml
+      - name: Report coverage and device skips
+        if: always()
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          from pathlib import Path
+          from xml.etree import ElementTree
+
+          build = Path("build/source")
+          print("### Apple Silicon ${{ matrix.config }}")
+          print("Disc-dependent linking and routes run locally.\n")
+          for name in ("app_main", "source_session", "source_geometry", "source_archives"):
+              count = sum(1 for _ in (build / "CMakeFiles" / (name + ".dir")).rglob("*.o"))
+              print(f"- {name} compiled {count} objects")
+          if (build / "tests.xml").exists():
+              tests = ElementTree.parse(build / "tests.xml").findall("testcase")
+              skipped = [t.get("name") for t in tests if t.find("skipped") is not None]
+              failed = [t.get("name") for t in tests if t.find("failure") is not None]
+              print(f"\n{len(tests) - len(skipped)} tests ran, {len(failed)} failed.")
+              for name in skipped:
+                  print(f"- Skipped {name}")
+          else:
+              print("\nNo test results were produced.")
+          PY

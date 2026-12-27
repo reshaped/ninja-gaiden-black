@@ -1,0 +1,5065 @@
+# every source in the order it is linked, and the ranges of the game it fills
+# keep this order. the compiler numbers globals as it reads the objects.
+# sorting by address changes register allocation, including in trail_haze_queue
+src/ai/decision.cpp
+    .text 0x00011250 0x00011834
+    .data 0x0041d080 0x0041d117
+    .data 0x00479f60 0x00479fe0
+    .data 0x00479fe4 0x00479ff4
+    .data 0x00479ffc 0x0047a094
+    .data 0x0047a11c 0x0047a450
+    .data 0x0047a4d0 0x0047a550
+src/ai/group_script.cpp
+    .text 0x0001c2a0 0x0001ccd8
+    .data 0x0041d150 0x0041d16f
+    .data 0x0047acf0 0x00491cf0
+    .data 0x00491df0 0x00491df4
+    .data 0x00491f04 0x00491f08
+src/ai/decision_commands.cpp
+    .text 0x00011840 0x00013fd7
+src/character/facing.cpp
+    .text 0x00023e60 0x00026174
+src/ai/decision_codes.cpp
+    .text 0x00013fe0 0x00014f44
+src/ai/members.cpp
+    .text 0x00014f50 0x00015f05
+    .data 0x00479fe0 0x00479fe4
+    .data 0x00479ff4 0x00479ffc
+    .data 0x0047a098 0x0047a11c
+    .data 0x0047a450 0x0047a4d0
+    .data 0x0047a550 0x0047a558
+src/character/transition.cpp
+    .text 0x00015f10 0x00018a60
+    .data 0x0041cfe8 0x0041d080
+    .data 0x0047a558 0x0047a570
+    .data 0x00db9c74 0x00db9c78
+    .data 0x00db9c7c 0x00db9c80
+    .data 0x00db9c8c 0x00db9c90
+    .data 0x00db9cd0 0x00db9ce0
+    .data 0x00db9e60 0x00db9e64
+    .data 0x00db9e80 0x00db9e9a
+    .data 0x00db9ea0 0x00dba5c0
+    .data 0x00dba5d0 0x00dba5e8
+    .data 0x00dba5f4 0x00dba5f8
+src/character/blow.cpp
+    .text 0x00018a60 0x0001afcc
+src/character/blow_parties.cpp
+    .text 0x0001afd0 0x0001b113
+src/math/angle_sectors.cpp
+    .text 0x0001b120 0x0001b27b
+src/character/input_keys.cpp
+    .text 0x0001b280 0x0001b3f1
+src/character/lists.cpp
+    .text 0x0001b400 0x0001b4d0
+src/character/input.cpp
+    .text 0x0001b4d0 0x0001be77
+src/character/file_check.cpp
+    .text 0x0001be80 0x0001c212
+src/ai/group.cpp
+    .text 0x0001cce0 0x0001db39
+    .data 0x0041d170 0x00421cf0
+    .data 0x00491df4 0x00491df8
+    .data 0x00bb66a8 0x00bb6818
+src/ai/route.cpp
+    .text 0x0001db40 0x0001e8a4
+src/ai/formation.cpp
+    .text 0x0001e8b0 0x0001f73b
+    .data 0x0047a570 0x0047acf0
+    .data 0x00491cf0 0x00491df0
+    .data 0x00491e00 0x00491f04
+    .data 0x00491f08 0x00491f3c
+src/character/ground_fit_point.cpp
+    .text 0x0001f770 0x0001f935
+src/character/tank_attach.cpp
+    .text 0x0001f940 0x0001fb54
+    .data 0x0041cec0 0x0041ced0
+src/character/surroundings.cpp
+    .text 0x0001fb60 0x0002155a
+    .data 0x00492360 0x004923b0
+    .data 0x004925b0 0x004925e0
+src/character/hold_target.cpp
+    .text 0x00021560 0x0002229b
+    .data 0x00491f3c 0x00492360
+    .data 0x004923b0 0x004925b0
+    .data 0x004925e0 0x004925e1
+src/character/volume_below.cpp
+    .text 0x000222a0 0x0002250b
+src/character/move_begin.cpp
+    .text 0x00022510 0x0002293c
+src/character/ground_fit.cpp
+    .text 0x00022940 0x00022f36
+    .data 0x0041ce00 0x0041cec0
+src/character/hold_place.cpp
+    .text 0x00022f40 0x0002351c
+    .data 0x0041ced0 0x0041cf8c
+src/character/links_update.cpp
+    .text 0x00023520 0x00023e51
+src/ai/staged_program.cpp
+    .text 0x00026180 0x00027aa3
+    .data 0x0041d118 0x0041d150
+    .data 0x00492600 0x00492608
+src/character/reset.cpp
+    .text 0x00027ab0 0x0002913a
+src/character/passes.cpp
+    .text 0x00029140 0x0002a281
+src/character/sense.cpp
+    .text 0x0002a290 0x0002adb1
+src/character/streak_step.cpp
+    .text 0x0002adc0 0x0002aea8
+src/character/action.cpp
+    .text 0x0002aeb0 0x0002b3a1
+src/math/sort.cpp
+    .text 0x0002b3b0 0x0002b6e0
+src/character/move_start.cpp
+    .text 0x0002b6e0 0x0002b7af
+src/character/heading.cpp
+    .text 0x0002b7b0 0x0002c8e9
+src/character/mash_band.cpp
+    .text 0x0002c8f0 0x0002c990
+src/character/touch.cpp
+    .text 0x0002c990 0x0002fd9c
+    .data 0x00492610 0x00493aa8
+src/character/blow_direction.cpp
+    .text 0x0002fda0 0x000301ea
+src/input/pad_queue.cpp
+    .text 0x000301f0 0x0003065b
+src/character/hand.cpp
+    .text 0x00030660 0x000306cf
+src/character/hold_partner.cpp
+    .text 0x000306d0 0x00030720
+src/character/slot_items.cpp
+    .text 0x00030720 0x0003085b
+src/character/striker_gone.cpp
+    .text 0x00030860 0x000308d3
+src/character/stand_in.cpp
+    .text 0x000308e0 0x00030a6e
+src/character/hold.cpp
+    .text 0x00030a70 0x00030e72
+src/character/pad_queue.cpp
+    .text 0x00030e80 0x00030ea9
+src/character/take_over.cpp
+    .text 0x00030eb0 0x0003100d
+src/character/stick_view.cpp
+    .text 0x00031010 0x00031104
+src/character/streak.cpp
+    .text 0x00031110 0x00031280
+src/character/damage.cpp
+    .text 0x00031280 0x00031462
+src/character/links.cpp
+    .text 0x00031470 0x00031805
+src/game/play.cpp
+    .text 0x00032010 0x0003230f
+    .data 0x00db937c 0x00db937d
+    .data 0x00db9c78 0x00db9c7c
+    .data 0x00db9c80 0x00db9c8a
+    .data 0x00dba5e8 0x00dba5f0
+src/game/pads.cpp
+    .text 0x00032310 0x00032e6c
+    .data 0x004222d4 0x004222fc
+    .data 0x00db9ce0 0x00db9e60
+    .data 0x00dba5f0 0x00dba5f4
+src/game/pad_control.cpp
+    .text 0x00032e70 0x00033abe
+    .data 0x00db9acc 0x00db9acd
+    .data 0x00db9ca0 0x00db9cc8
+src/character/targets.cpp
+    .text 0x00031810 0x0003200b
+src/unit/lookup.cpp
+    .text 0x00033ac0 0x00033d5b
+src/unit/relocate.cpp
+    .text 0x00033d60 0x00033ed0
+src/unit/restart.cpp
+    .text 0x00033ed0 0x000341db
+src/unit/query.cpp
+    .text 0x000341e0 0x00034382
+src/character/move.cpp
+    .text 0x00034390 0x00034a85
+src/collision/ground_probe.cpp
+    .text 0x00034a90 0x00034e6e
+src/collision/column_rest.cpp
+    .text 0x00034e70 0x0003963d
+    .data 0x00493ab0 0x004b3670
+src/character/defeat_finish.cpp
+    .text 0x00039640 0x000396fb
+src/math/turn_y.cpp
+    .text 0x00039700 0x0003973c
+src/math/scale_along.cpp
+    .text 0x00039740 0x00039805
+src/unit/records.cpp
+    .text 0x00039810 0x0003a124
+    .data 0x0041cf90 0x0041cfe8
+src/character/defeat.cpp
+    .text 0x0003a130 0x0003a370
+src/character/blow_reaction.cpp
+    .text 0x0003a370 0x0003ae88
+    .data 0x00421cf0 0x00421cf7
+src/unit/rule.cpp
+    .text 0x0003ae90 0x0003be83
+src/character/program_idle.cpp
+    .text 0x0003be90 0x0003bfc4
+src/math/axis_rotation.cpp
+    .text 0x0003bfd0 0x0003c273
+src/math/axis_turn.cpp
+    .text 0x0003c280 0x0003c310
+src/character/can_act.cpp
+    .text 0x0003c310 0x0003c3c2
+src/unit/file.cpp
+    .text 0x0003c3d0 0x0003c47e
+    .data 0x00421cf8 0x004222a8
+src/character/enabled.cpp
+    .text 0x0003c480 0x0003c513
+src/math/triangle.cpp
+    .text 0x0003c520 0x0003cca8
+src/character/frames.cpp
+    .text 0x0003ccb0 0x0003cd34
+src/character/touched.cpp
+    .text 0x0003cd40 0x0003ce4d
+src/math/divisor.cpp
+    .text 0x0003ce50 0x0003cf04
+src/character/query.cpp
+    .text 0x0003cf10 0x0003dc36
+    .data 0x004b3670 0x004b37f0
+src/character/keyed_record.cpp
+    .text 0x0003dc40 0x0003e023
+src/character/loss_rate.cpp
+    .text 0x0003e030 0x0003e16f
+src/math/tilt.cpp
+    .text 0x0003e170 0x0003e1ad
+src/character/move_query.cpp
+    .text 0x0003e1b0 0x0003e97b
+src/math/random.cpp
+    .text 0x0003e980 0x0003e997
+src/character/blow_flags.cpp
+    .text 0x0003e9a0 0x0003ea2e
+src/file/staged_relocate.cpp
+    .text 0x0003ea30 0x0003ea79
+src/item/move_test.cpp
+    .text 0x0003ea80 0x0003eae8
+src/camera/request_script.cpp
+    .text 0x0003eaf0 0x0003f97e
+    .data 0x004222fc 0x004226d0
+    .data 0x004b37f0 0x004b4b80
+src/camera/rig.cpp
+    .text 0x0003f980 0x0003faf7
+    .text 0x0003fb50 0x0003ff68
+src/camera/rig_new.cpp
+    .text 0x0003fb00 0x0003fb48
+src/camera/pose.cpp
+    .text 0x0003ff70 0x000402a5
+src/file/camera_relocate.cpp
+    .text 0x000402b0 0x0004056e
+src/unit/focus.cpp
+    .text 0x00040570 0x0004066a
+src/math/axis_circle.cpp
+    .text 0x00040670 0x0004090d
+src/camera/aim.cpp
+    .text 0x00040910 0x00040c23
+    .text 0x0004cb90 0x0004e697
+src/camera/first_person.cpp
+    .text 0x00040c30 0x00040c93
+    .text 0x0004e6a0 0x0004fecf
+src/math/curve.cpp
+    .text 0x00040ca0 0x00040e7d
+src/camera/step.cpp
+    .text 0x00040e80 0x00042eae
+    .data 0x004226d0 0x00422bb0
+    .data 0x00422bf0 0x00422c10
+    .data 0x00422c50 0x00422c70
+    .data 0x004b4e00 0x004b4e44
+src/camera/reset.cpp
+    .text 0x00042eb0 0x00043539
+src/camera/script.cpp
+    .text 0x000435a0 0x000451f7
+    .data 0x00422cb0 0x00422cec
+src/camera/track.cpp
+    .text 0x00045200 0x000466be
+    .data 0x00422cec 0x00422d44
+src/camera/mode.cpp
+    .text 0x000466c0 0x0004690f
+src/camera/follow.cpp
+    .text 0x00046910 0x00048913
+    .data 0x0058a3a0 0x0058e5a0
+src/camera/follow_eye.cpp
+    .text 0x00048920 0x0004b261
+src/camera/eye_stage.cpp
+    .text 0x0004b270 0x0004cb81
+src/camera/target.cpp
+    .text 0x0004fed0 0x000520b0
+    .data 0x00422d44 0x00422d50
+src/effect/afterimage.cpp
+    .text 0x000520b0 0x0005376b
+    .data 0x0058e5e0 0x005a1ca0
+    .data 0x00db9160 0x00db91a0
+src/render/color.cpp
+    .text 0x00053770 0x000537b2
+src/model/model.cpp
+    .text 0x000537c0 0x000537d7
+    .text 0x000e57b0 0x000e57e1
+    .text 0x00307780 0x00307d67
+    .data 0x009504c0 0x00950a74
+src/effect/draw/94_to_b5.cpp
+    .text 0x000b1ec0 0x000b5115
+src/effect/update/6d_to_9a.cpp
+    .text 0x00053840 0x000575d6
+    .data 0x00422d50 0x00422d5c
+    .data 0x004235d0 0x004235d4
+    .data 0x00bb6878 0x00bb687c
+    .data 0x00bbb9cc 0x00bbb9d4
+src/effect/update/7c_9b.cpp
+    .text 0x000575e0 0x00058df4
+    .data 0x00422d5c 0x00422d64
+    .data 0x00bbb9d4 0x00bbb9d8
+src/effect/update/9b_to_33.cpp
+    .text 0x00058e00 0x0005a2bc
+src/effect/update/7f.cpp
+    .text 0x0005a2c0 0x0005c93a
+    .data 0x00422d64 0x00422da8
+    .data 0x00bb687c 0x00bb6884
+src/effect/update/90.cpp
+    .text 0x0005c940 0x0005ca80
+src/effect/update/80.cpp
+    .text 0x0005ca80 0x0005f373
+    .data 0x00bb6884 0x00bb688c
+src/effect/update/d3_86_87_58.cpp
+    .text 0x0005f380 0x0006131e
+src/effect/update/49_8b.cpp
+    .text 0x00061320 0x00064165
+    .data 0x00bb688c 0x00bb689c
+src/effect/update/98_to_ce.cpp
+    .text 0x00064170 0x0006721b
+    .data 0x00bb689c 0x00bb68a0
+src/effect/update/8d_to_94.cpp
+    .text 0x00067220 0x00068ebc
+src/effect/update/a7_to_c9.cpp
+    .text 0x00068ec0 0x0006dad3
+src/effect/update/bb_to_b7.cpp
+    .text 0x0006dae0 0x00070afd
+src/effect/update/b8.cpp
+    .text 0x00070b00 0x0007188b
+    .data 0x00bb68a0 0x00bb68a4
+src/effect/update/c2_to_df.cpp
+    .text 0x00071890 0x000731ca
+src/effect/update/e0.cpp
+    .text 0x000731d0 0x000736ef
+    .data 0x00bb68a4 0x00bb68a8
+src/effect/update/e1_to_ee.cpp
+    .text 0x000736f0 0x000765ce
+    .data 0x00bb68a8 0x00bb68ac
+src/effect/scene.cpp
+    .text 0x000765d0 0x0007726b
+    .data 0x004235d4 0x004235d8
+    .data 0x004238d0 0x00423918
+src/render/mesh_queue_unculled.cpp
+    .text 0x000772b0 0x00077320
+src/effect/draw/76_to_ab.cpp
+    .text 0x00077320 0x00079b08
+    .data 0x005a1ca0 0x005a1f60
+src/effect/draw/b9_1c_5d.cpp
+    .text 0x00079b10 0x0007b142
+src/effect/draw/66_to_5e.cpp
+    .text 0x0007b150 0x0007cfbd
+    .data 0x00422dd0 0x00422de0
+src/effect/draw/34_53_60.cpp
+    .text 0x0007cfc0 0x0007d984
+src/effect/draw/5c_to_67.cpp
+    .text 0x0007d990 0x0007e4c0
+src/effect/draw/ba.cpp
+    .text 0x0007e4c0 0x0007fd2a
+src/effect/draw/6d_71_89.cpp
+    .text 0x0007fd30 0x00081164
+src/effect/draw/9d.cpp
+    .text 0x00081170 0x00081ffc
+src/effect/draw/72.cpp
+    .text 0x00082000 0x00082262
+src/effect/draw/7c_0.cpp
+    .text 0x0008a260 0x0008bab0
+src/effect/draw/6d_to_7a.cpp
+    .text 0x00082270 0x00085a34
+src/effect/draw/7a_to_69.cpp
+    .text 0x00085a40 0x000861ab
+src/effect/draw/58.cpp
+    .text 0x000861b0 0x0008a258
+    .data 0x00422de0 0x00422e08
+src/effect/draw/7c_2.cpp
+    .text 0x0008bab0 0x0008c229
+src/effect/draw/7c_4.cpp
+    .text 0x0008c230 0x0008c728
+src/effect/draw/7c_6.cpp
+    .text 0x0008c730 0x0008d8f6
+src/effect/draw/9b.cpp
+    .text 0x0008d900 0x00098146
+src/effect/draw/7f_90_80.cpp
+    .text 0x00098150 0x0009ca9e
+    .data 0x00422e08 0x00422e0c
+src/effect/draw/d3_86_49.cpp
+    .text 0x0009caa0 0x000a3f03
+    .data 0x00422e0c 0x00422e40
+src/camera/view.cpp
+    .text 0x000a3f10 0x000a400c
+    .text 0x00311380 0x00311f24
+    .data 0x00977ce0 0x00977e44
+src/effect/draw/kind_8b.cpp
+    .text 0x000a4010 0x000a55f3
+src/effect/draw/kind_98_a0.cpp
+    .text 0x000a5600 0x000a6163
+src/effect/draw/9e_9f.cpp
+    .text 0x000a6170 0x000aa82a
+    .data 0x00422e40 0x00422e60
+src/effect/draw/a2.cpp
+    .text 0x000aa830 0x000ab316
+src/effect/draw/a2_3.cpp
+    .text 0x000ab320 0x000acc48
+    .data 0x00422e60 0x00422e80
+src/effect/draw/a1.cpp
+    .text 0x000acc50 0x000ad971
+    .data 0x00422e80 0x00422e90
+src/effect/draw/ce.cpp
+    .text 0x000ad980 0x000aea41
+src/effect/draw/8c_to_93.cpp
+    .text 0x000aea50 0x000b0063
+    .data 0x00422e90 0x00422eb0
+src/effect/draw/b9.cpp
+    .text 0x000b0070 0x000b194f
+src/effect/draw/b9_5.cpp
+    .text 0x000b1950 0x000b1eb9
+src/effect/draw/b5_1.cpp
+    .text 0x000b5120 0x000b5248
+src/effect/draw/c6_d2.cpp
+    .text 0x000b5250 0x000b5ddb
+src/effect/draw/c0_a8.cpp
+    .text 0x000b5de0 0x000b6467
+src/effect/draw/ac.cpp
+    .text 0x000b6470 0x000b786a
+src/effect/draw/ac_to_bb.cpp
+    .text 0x000b7870 0x000ba011
+src/effect/draw/bb_bc_bd.cpp
+    .text 0x000ba020 0x000bd232
+src/effect/draw/bd_5.cpp
+    .text 0x000bd240 0x000bd54b
+src/effect/draw/d0.cpp
+    .text 0x000bd550 0x000be5a9
+src/effect/draw/91_b6.cpp
+    .text 0x000be5b0 0x000be9ce
+src/effect/draw/b8_c2.cpp
+    .text 0x000be9d0 0x000bf502
+src/effect/draw/c4_to_e6.cpp
+    .text 0x000bf510 0x000c130a
+src/effect/draw/ec_to_f4.cpp
+    .text 0x000c1310 0x000c272e
+src/effect/draw/f8.cpp
+    .text 0x000c2730 0x000c2873
+src/render/state_cache.cpp
+    .text 0x000c2880 0x000c2b9f
+    .data 0x009776c8 0x00977be4
+src/effect/puff.cpp
+    .text 0x000c2ba0 0x000c37f3
+    .data 0x00422eb0 0x00422eb4
+    .data 0x00423920 0x00423930
+    .data 0x00bb68c0 0x00bbb8c0
+src/effect/blade.cpp
+    .text 0x000c3800 0x000c59a6
+    .data 0x00422eb4 0x00422f20
+    .data 0x005a1f60 0x005a1f70
+    .data 0x005b6930 0x005ba530
+src/render/vertex_shader_cached.cpp
+    .text 0x000c59b0 0x000c59c6
+src/screen/ripple.cpp
+    .text 0x000c59d0 0x000c6961
+    .rdata 0x003e94d0 0x003e9c84
+    .data 0x005a1f70 0x005a2124
+src/screen/buffer_pass.cpp
+    .text 0x000c6970 0x000c6d20
+    .data 0x005a2124 0x005a212c
+    .data 0x00db92a0 0x00db92a4
+src/model/material_fade.cpp
+    .text 0x000c6d20 0x000c6d89
+    .text 0x00308270 0x003089fb
+    .data 0x00c05e2c 0x00c05e38
+src/effect/start/6d_56.cpp
+    .text 0x000c6d90 0x000c7363
+    .data 0x00422f20 0x00422f40
+src/effect/start/ba_7c_9b.cpp
+    .text 0x000c7370 0x000c9698
+src/effect/start/7a_to_9c.cpp
+    .text 0x000c96a0 0x000ca9af
+src/effect/start/5d_to_ab.cpp
+    .text 0x000ca9b0 0x000cb82e
+    .data 0x00423940 0x00423960
+    .data 0x00bbb8c0 0x00bbb8c2
+src/effect/start/58_34_53.cpp
+    .text 0x000cb830 0x000cd1af
+src/effect/start/7f_90_80.cpp
+    .text 0x000cd1b0 0x000cefea
+    .data 0x005b6698 0x005b6798
+src/effect/start/d3_86.cpp
+    .text 0x000ceff0 0x000cf683
+src/effect/start/87_to_9f.cpp
+    .text 0x000cf690 0x000d15b9
+src/effect/start/9f_emit.cpp
+    .text 0x000d15c0 0x000d1d54
+src/effect/start/a2.cpp
+    .text 0x000d1d60 0x000d2077
+src/effect/start/a1.cpp
+    .text 0x000d2080 0x000d26e6
+src/effect/start/ce_to_a5.cpp
+    .text 0x000d26f0 0x000d427d
+    .data 0x00422f40 0x00422f68
+src/effect/start/cf_to_c0.cpp
+    .text 0x000d4280 0x000d609a
+src/effect/start/a7_to_bc.cpp
+    .text 0x000d60a0 0x000d8633
+src/effect/start/bc_0.cpp
+    .text 0x000d8640 0x000d87ea
+src/effect/start/bd_d0.cpp
+    .text 0x000d87f0 0x000d8f81
+src/effect/start/b0_to_c2.cpp
+    .text 0x000d8f90 0x000db4f9
+src/particle/slot_emit.cpp
+    .text 0x000db500 0x000db82a
+src/effect/start/c4_to_fd.cpp
+    .text 0x000db830 0x000dd542
+src/item/drop.cpp
+    .text 0x000dd550 0x000dfceb
+    .data 0x00422f68 0x0042303c
+    .data 0x00430810 0x00430828
+    .data 0x005a212c 0x005a8fea
+src/input/action.cpp
+    .text 0x000dfcf0 0x000dfe04
+src/effect/unit_fade.cpp
+    .text 0x000dfe50 0x000dfe73
+src/effect/decal.cpp
+    .text 0x000dfe80 0x000e07ba
+    .data 0x004235cc 0x004235d0
+    .data 0x005a8ff0 0x005aa37c
+    .data 0x00db91a0 0x00db92a0
+src/effect/arc.cpp
+    .text 0x000e07c0 0x000e3832
+    .data 0x00423040 0x00423128
+    .data 0x005aa380 0x005b0cfc
+    .data 0x00bbb8c4 0x00bbb8c8
+src/effect/skinned.cpp
+    .text 0x000e3840 0x000e3ce1
+    .data 0x005b1ed8 0x005b5e98
+src/effect/break_groups.cpp
+    .text 0x000e3cf0 0x000e3e7c
+    .data 0x00423128 0x004231f0
+src/effect/break.cpp
+    .text 0x000e3e80 0x000e451c
+src/effect/player_overlay.cpp
+    .text 0x000e4520 0x000e470d
+    .data 0x00bbb8c8 0x00bbb8d4
+src/math/random_direction.cpp
+    .text 0x000e4710 0x000e4b75
+src/effect/aim.cpp
+    .text 0x000e4b80 0x000e5026
+src/lighting/fog.cpp
+    .text 0x000e5030 0x000e5118
+    .text 0x001bfe50 0x001c0610
+    .text 0x00317890 0x00317c0e
+    .data 0x008b4b40 0x008b4c90
+    .data 0x008b4d18 0x008b4d19
+    .data 0x009abd70 0x009abd94
+src/render/node_states.cpp
+    .text 0x000e5120 0x000e57b0
+src/math/random_shape.cpp
+    .text 0x000e57f0 0x000e60dc
+src/effect/screen_point.cpp
+    .text 0x000e60e0 0x000e67f7
+src/effect/variant.cpp
+    .text 0x000e6800 0x000e68b4
+    .data 0x004231f0 0x004234dc
+src/unit/carried_item.cpp
+    .text 0x000e68c0 0x000e6951
+src/effect/record.cpp
+    .text 0x000e6960 0x000e7c5e
+    .data 0x004234e0 0x004235b8
+    .data 0x005b0cfc 0x005b1ed8
+    .data 0x005b5e98 0x005b6110
+    .data 0x00bbb8d4 0x00bbb9c8
+src/model/file.cpp
+    .text 0x000e7c60 0x000e7c76
+    .text 0x00307130 0x0030777b
+    .text 0x00308a00 0x00308a95
+    .data 0x0044b390 0x0044b3b8
+src/effect/run.cpp
+    .text 0x000e7c80 0x000e80bf
+    .data 0x004235b8 0x004235ca
+    .data 0x00423e98 0x00423e9c
+    .data 0x005b6110 0x005b6691
+    .data 0x005ba530 0x005ba532
+    .data 0x006ccf80 0x00799d00
+    .data 0x00bbb9c8 0x00bbb9cc
+    .data 0x00db92a4 0x00db92a8
+src/effect/unit_restart.cpp
+    .text 0x000e80c0 0x000e8390
+src/effect/request.cpp
+    .text 0x000e8390 0x000eb7a4
+    .data 0x00bbb9d8 0x00bbb9dc
+src/effect/settings.cpp
+    .text 0x000eb7b0 0x000ebaab
+src/effect/start.cpp
+    .text 0x000ebab0 0x000edfaa
+src/effect/end.cpp
+    .text 0x000edfb0 0x000ee750
+src/effect/emit.cpp
+    .text 0x000ee750 0x000eeb48
+src/effect/splash.cpp
+    .text 0x000eeb50 0x000f008a
+    .data 0x004235d8 0x0042374c
+    .data 0x00bbb9dc 0x00bbb9e0
+src/effect/effect.cpp
+    .text 0x000f0090 0x000f15b6
+src/effect/unit.cpp
+    .text 0x000f15c0 0x000f3a20
+src/effect/hit.cpp
+    .text 0x000f3a20 0x000f6c25
+    .data 0x00423ea0 0x00423eb0
+src/effect/parry.cpp
+    .text 0x000f6c30 0x000f76b4
+    .data 0x00423eb0 0x00423ed0
+src/effect/near_camera.cpp
+    .text 0x000f76c0 0x000f7838
+src/effect/sound.cpp
+    .text 0x000f7840 0x000f79a3
+src/effect/pending.cpp
+    .text 0x000f79b0 0x000f7dc4
+src/effect/slot.cpp
+    .text 0x000f7dd0 0x000f8662
+    .data 0x005b6798 0x005b6928
+src/actor/actor.cpp
+    .text 0x000f8670 0x000f8870
+    .text 0x000f88c0 0x000fa235
+    .text 0x00331930 0x00331933
+    .data 0x00423ed0 0x0042404c
+    .data 0x005ba540 0x005ee540
+    .data 0x005ee598 0x005eed98
+    .data 0x005eede0 0x005eeee4
+    .data 0x00bbb9e0 0x00bbb9e4
+    .data 0x00c0eb6c 0x00c0eb70
+src/actor/operand.cpp
+    .text 0x000fa240 0x000fabc9
+    .data 0x0042404c 0x00424050
+    .data 0x005ee540 0x005ee598
+    .data 0x005eeda0 0x005eede0
+    .data 0x005eeee4 0x005eeef4
+    .data 0x00bbb9e4 0x00bbb9e8
+src/actor/commands.cpp
+    .text 0x000fabd0 0x000fd9a4
+src/effect/afterimage_command.cpp
+    .text 0x000fd9b0 0x000fde44
+    .data 0x005eeef8 0x005eef78
+src/screen/freeze_clock.cpp
+    .text 0x000fde50 0x000fe07c
+    .data 0x00424050 0x00424054
+    .data 0x0044d308 0x0044d30c
+    .data 0x00977ee0 0x00977ee4
+    .data 0x00977ef8 0x00977efc
+    .data 0x00bbb9e8 0x00bbb9f0
+    .data 0x00c06000 0x00c06004
+    .data 0x00c0611c 0x00c06120
+src/effect/part_afterimage.cpp
+    .text 0x000fe080 0x000fe820
+    .data 0x005eef80 0x006045a0
+src/unit/fade.cpp
+    .text 0x000fe820 0x000ff19a
+    .data 0x006045a0 0x00604d34
+src/particle/step.cpp
+    .text 0x000ff1a0 0x001027a8
+src/particle/step_fade.cpp
+    .text 0x001027b0 0x001041d1
+    .data 0x00424054 0x00424064
+src/particle/step_move.cpp
+    .text 0x001041e0 0x001062ef
+    .data 0x00423750 0x004238d0
+src/particle/step_follow.cpp
+    .text 0x001062f0 0x0010889c
+    .data 0x00bbb9f0 0x00bbb9f4
+src/particle/emit_0d_08.cpp
+    .text 0x001088a0 0x0010b3d2
+    .data 0x00423930 0x00423940
+    .data 0x00423960 0x00423e98
+    .data 0x00424338 0x00424340
+src/particle/emit_6c_ab.cpp
+    .text 0x0010b3e0 0x0010fe03
+    .data 0x00422db0 0x00422dd0
+    .data 0x00424070 0x00424090
+    .data 0x00424340 0x00424360
+src/particle/emit_1a_ac.cpp
+    .text 0x0010fe10 0x00112a4f
+    .data 0x00424090 0x00424110
+    .data 0x004242f0 0x00424338
+src/particle/emit_62.cpp
+    .text 0x00112a50 0x001144a0
+src/particle/emit_4e_7c.cpp
+    .text 0x001144a0 0x00116c47
+src/particle/emit_7f.cpp
+    .text 0x00116c50 0x00118c64
+src/particle/emit_d6_9b.cpp
+    .text 0x00118c70 0x0011c75a
+src/particle/emit_cb_ad.cpp
+    .text 0x0011c760 0x0011efb0
+src/particle/emit_90_cf.cpp
+    .text 0x0011efb0 0x001206b5
+    .data 0x00424360 0x00424368
+src/particle/emit_9d.cpp
+    .text 0x001206c0 0x001215bb
+src/particle/emit_b7_4b.cpp
+    .text 0x001215c0 0x00123d15
+    .data 0x00424110 0x004242f0
+    .data 0x00424368 0x00424370
+src/particle/lists.cpp
+    .text 0x00123d20 0x00123e26
+    .data 0x00604d38 0x00605af8
+src/particle/list.cpp
+    .text 0x00123e30 0x00124f6a
+    .data 0x00424370 0x00424378
+    .data 0x00db68c0 0x00db692c
+    .data 0x00db9140 0x00db9148
+src/particle/draw.cpp
+    .text 0x00124f70 0x00126d0b
+    .data 0x00424378 0x0042437c
+    .data 0x00692500 0x00696500
+    .data 0x00bbb9fc 0x00bbba00
+    .data 0x00db6940 0x00db9140
+src/particle/particle.cpp
+    .text 0x00126d10 0x001273db
+    .data 0x00605b00 0x00692500
+src/render/mirror.cpp
+    .text 0x001273e0 0x001278ed
+    .data 0x00696500 0x00696630
+    .data 0x00696638 0x00696698
+    .data 0x006cbea8 0x006ccb00
+    .data 0x006ccb18 0x006ccb78
+src/render/mirror_draw.cpp
+    .text 0x001278f0 0x00128b24
+    .data 0x00424380 0x004243c0
+src/render/stand_in.cpp
+    .text 0x00128b30 0x00128d7e
+    .data 0x00696630 0x00696634
+    .data 0x006c6aa8 0x006cbea8
+sdk/libcmt/cxx/vector_constructor_iterator.cpp
+    .text 0x00128d80 0x00128db0
+src/render/reflector.cpp
+    .text 0x00128db0 0x00129b20
+    .data 0x004243c0 0x00424ecc
+    .data 0x00c06160 0x00c07360
+src/render/reflector_bump.cpp
+    .text 0x00129b20 0x0012a921
+    .data 0x0045a8f0 0x0045a8f8
+    .data 0x006c6aa0 0x006c6aa4
+    .data 0x006ccb00 0x006ccb10
+    .data 0x00c0ebf0 0x00c0ec24
+src/render/reflector_wire.cpp
+    .text 0x0012a930 0x0012aabb
+src/render/level_adjusters.cpp
+    .text 0x0012aac0 0x0012ae4c
+    .data 0x00424ed0 0x00424f60
+src/effect/ripple.cpp
+    .text 0x0012ae50 0x0012cd91
+    .data 0x00424f78 0x00424f80
+    .data 0x00696aa0 0x006c6aa0
+    .data 0x006ccb80 0x006ccf80
+src/effect/water.cpp
+    .text 0x0012cda0 0x0012dd22
+    .data 0x00424f60 0x00424f78
+    .data 0x006966a0 0x00696aa0
+    .data 0x00bbba00 0x00bbba18
+src/effect/trail.cpp
+    .text 0x0012dd30 0x00131574
+    .data 0x00424f80 0x00425928
+src/effect/trail_draw.cpp
+    .text 0x00131580 0x00135e5a
+src/effect/trail_set.cpp
+    .text 0x00135e60 0x00136e12
+src/effect/trail_band.cpp
+    .text 0x00136e20 0x00137e78
+src/stage/dock.cpp
+    .text 0x00137e80 0x0013807e
+    .data 0x0079cf00 0x0079d000
+src/camera/water.cpp
+    .text 0x00138080 0x00138934
+    .data 0x0079d000 0x0079d0e8
+    .data 0x0079d0ec 0x0079d0fc
+    .data 0x0079d130 0x0079d13c
+src/stage/dock_particles.cpp
+    .text 0x00138940 0x00139be4
+    .data 0x00425930 0x00425980
+    .data 0x00799d00 0x0079cf00
+    .data 0x0079d0e8 0x0079d0e9
+    .data 0x0079d0fc 0x0079d100
+    .data 0x0079d120 0x0079d130
+    .data 0x0079d140 0x007a3540
+src/stage/dock_pass.cpp
+    .text 0x00139bf0 0x0013b094
+    .data 0x0079d100 0x0079d114
+    .data 0x007a3540 0x007a354c
+    .data 0x00bbba18 0x00bbba1c
+src/particle/volume_exit.cpp
+    .text 0x0013b0a0 0x0013b2e5
+    .data 0x00425980 0x004259a0
+    .data 0x00bbba1c 0x00bbba1e
+src/screen/spin_clock.cpp
+    .text 0x0013b2f0 0x0013b4de
+    .data 0x004259a0 0x004259a4
+    .data 0x00bbba20 0x00bbba24
+    .data 0x00c06070 0x00c06080
+src/screen/grid_clock.cpp
+    .text 0x0013b4e0 0x0013b6c1
+    .data 0x004259a4 0x004259a8
+    .data 0x009b1bf4 0x009b1bf8
+    .data 0x00bbba24 0x00bbba28
+    .data 0x00c06080 0x00c0608c
+src/collision/probe.cpp
+    .text 0x0013b6d0 0x0013c8c9
+    .data 0x007a354d 0x007a354e
+    .data 0x00db5e38 0x00db5e3c
+src/collision/query.cpp
+    .text 0x0013c8d0 0x0013ed2e
+    .data 0x007a3560 0x007a6000
+    .data 0x007a6010 0x007a7980
+    .data 0x007a79c0 0x007a8060
+    .data 0x00bbba28 0x00bbba30
+    .data 0x00db6680 0x00db6780
+    .data 0x00db6781 0x00db6782
+    .data 0x00db67a0 0x00db67c0
+    .data 0x00db67e0 0x00db6880
+    .data 0x00db68a0 0x00db68c0
+src/collision/mesh_hit.cpp
+    .text 0x0013ed30 0x0014446d
+    .data 0x007a3550 0x007a3560
+    .data 0x007a6000 0x007a6010
+    .data 0x007a7980 0x007a79c0
+    .data 0x007c3070 0x007c3074
+    .data 0x007c307c 0x007c3080
+    .data 0x007cd3d0 0x007cd3d4
+    .data 0x007cd3dc 0x007cd3e0
+    .data 0x00db6780 0x00db6781
+    .data 0x00db6782 0x00db6783
+    .data 0x00db67c0 0x00db67c8
+    .data 0x00db6880 0x00db6884
+src/collision/mesh_edge.cpp
+    .text 0x00144470 0x001456e6
+    .data 0x004259a8 0x004259b5
+    .data 0x007a8070 0x007c3070
+src/collision/filter.cpp
+    .text 0x001456f0 0x00145901
+    .data 0x007a8060 0x007a806c
+    .data 0x007c3074 0x007c3078
+    .data 0x007c3084 0x007cd3c9
+    .data 0x007cd3d4 0x007cd3d8
+src/collision/box_nearest.cpp
+    .text 0x00145910 0x00145ed1
+src/contact/strike.cpp
+    .text 0x00145ee0 0x00146deb
+    .data 0x007cd3e0 0x007cdbe0
+    .data 0x00db5e40 0x00db6680
+src/contact/push.cpp
+    .text 0x00146df0 0x00147de3
+    .data 0x007cdbe0 0x007ce120
+src/contact/settle.cpp
+    .text 0x00147df0 0x00149726
+    .data 0x007ce120 0x007d2920
+src/collision/push_out.cpp
+    .text 0x00149730 0x00149c61
+src/contact/marks.cpp
+    .text 0x00149c70 0x0014a538
+src/contact/meet.cpp
+    .text 0x0014a540 0x0014dcad
+src/stage/collision.cpp
+    .text 0x0014dcb0 0x0014e64b
+    .text 0x00151670 0x001516af
+src/contact/list_age.cpp
+    .text 0x0014e650 0x0014e782
+src/math/segments.cpp
+    .text 0x0014e790 0x0014f039
+src/contact/mark_points.cpp
+    .text 0x0014f040 0x00150306
+src/contact/task.cpp
+    .text 0x00150310 0x0015166e
+    .data 0x007d2928 0x007d3f30
+    .data 0x00bbba30 0x00bbba31
+src/item/unit.cpp
+    .text 0x001516b0 0x00153a95
+    .data 0x007d3f30 0x007f1130
+    .data 0x00db5a80 0x00db5e00
+    .data 0x00db5e01 0x00db5e2c
+    .data 0x00db5e34 0x00db5e38
+src/item/hang.cpp
+    .text 0x00153aa0 0x00154285
+src/item/inventory.cpp
+    .text 0x00154290 0x0015443a
+src/item/carrier.cpp
+    .text 0x00154440 0x00154b03
+src/item/use.cpp
+    .text 0x00154b10 0x00154f0a
+src/item/word_list.cpp
+    .text 0x00154f10 0x001550bf
+src/item/table_inventory_list.cpp
+    .text 0x001550c0 0x001550e9
+src/item/table.cpp
+    .text 0x001550f0 0x00155386
+src/item/level.cpp
+    .text 0x00155390 0x0015571f
+src/item/chain.cpp
+    .text 0x00155720 0x00155808
+src/item/level_up.cpp
+    .text 0x00155810 0x001558bb
+src/item/rule.cpp
+    .text 0x001558c0 0x00155d09
+    .data 0x004259b8 0x004259f7
+    .data 0x004259fc 0x00425a08
+src/item/timers.cpp
+    .text 0x00155d10 0x001561f4
+src/item/aim.cpp
+    .text 0x00156200 0x00156767
+    .data 0x004259f8 0x004259fc
+src/item/file.cpp
+    .text 0x00156770 0x00156b07
+src/item/placement.cpp
+    .text 0x00156b10 0x00156da1
+src/item/hand.cpp
+    .text 0x00156db0 0x00157c16
+src/item/request.cpp
+    .text 0x00157c20 0x00158b88
+src/item/equip.cpp
+    .text 0x00158b90 0x001598a7
+    .data 0x00425a08 0x00425a26
+src/item/smoke_bomb.cpp
+    .text 0x001598b0 0x001598c4
+src/item/script/run.cpp
+    .text 0x001598d0 0x0015b59a
+src/item/script/velocity.cpp
+    .text 0x0015b5a0 0x0015c69f
+src/item/script/move.cpp
+    .text 0x0015c6a0 0x0015e545
+src/item/script/target.cpp
+    .text 0x0015e550 0x0015e6c2
+src/item/script/attach.cpp
+    .text 0x0015e6d0 0x0015f954
+src/item/script/contact.cpp
+    .text 0x0015f960 0x00160331
+src/item/script/flow.cpp
+    .text 0x00160340 0x00160794
+src/item/script/block.cpp
+    .text 0x001607a0 0x00161120
+    .data 0x00425a28 0x00425b7c
+src/item/script/emit.cpp
+    .text 0x00161120 0x00161850
+src/item/script/units.cpp
+    .text 0x00161850 0x0016238f
+src/item/script/spin.cpp
+    .text 0x00162390 0x00163258
+src/item/script/handoff.cpp
+    .text 0x00163260 0x00163487
+src/item/script/effect.cpp
+    .text 0x00163490 0x0016356f
+src/item/script/box.cpp
+    .text 0x00163570 0x001639f9
+src/item/script/support.cpp
+    .text 0x00163a00 0x0016422e
+src/item/script/nearest.cpp
+    .text 0x00164230 0x001648b0
+src/file/archive_hooks.cpp
+    .text 0x001648b0 0x001649ca
+    .data 0x00425b80 0x00425b8c
+    .data 0x00c060ac 0x00c060b8
+    .data 0x00c060d0 0x00c060d8
+src/file/read.cpp
+    .text 0x001649d0 0x00164c7e
+    .data 0x00425b98 0x00425b9c
+    .data 0x007f1130 0x007f1a94
+src/file/read_cancel.cpp
+    .text 0x00164c80 0x00164deb
+src/save/watched_totals.cpp
+    .text 0x00164df0 0x00165144
+    .data 0x007f1a94 0x007f1b10
+src/game/main_loop.cpp
+    .text 0x00165150 0x00165629
+    .rdata 0x004034e4 0x004034f2
+    .data 0x00bbba37 0x00bbba3a
+    .data 0x00d52910 0x00d52914
+    .data 0x00da3e90 0x00da3e94
+    .data 0x00db5a44 0x00db5a45
+    .data 0x00db5a60 0x00db5a62
+    .data 0x00db5a63 0x00db5a64
+    .data 0x00db937d 0x00db937e
+    .data 0x00db9888 0x00db9889
+    .data 0x00db9890 0x00db9894
+    .data 0x00db9897 0x00db9898
+    .data 0x00db9ac0 0x00db9ac1
+src/file/names.cpp
+    .data 0x00425ba0 0x00428168
+src/game/attract.cpp
+    .text 0x00165630 0x00166260
+    .data 0x004282c8 0x004283cc
+    .data 0x007f1b10 0x007f1b11
+    .data 0x00bbba3a 0x00bbba3b
+    .data 0x00db5a4c 0x00db5a50
+    .data 0x00db5a58 0x00db5a60
+    .data 0x00db9148 0x00db914c
+src/game/modes.cpp
+    .text 0x00166260 0x0016695f
+    .data 0x00428170 0x004281d8
+    .data 0x007f1b11 0x007f1b12
+    .data 0x007f1b13 0x007f1b14
+    .data 0x00bbba36 0x00bbba37
+    .data 0x00db5a47 0x00db5a49
+    .data 0x00db5a50 0x00db5a51
+    .data 0x00db5a62 0x00db5a63
+    .data 0x00db5a68 0x00db5a69
+    .data 0x00db9ad6 0x00db9ad7
+src/save/watched_totals_key.cpp
+    .data 0x00428168 0x0042816c
+src/game/pause.cpp
+    .text 0x00166960 0x00166d03
+    .data 0x004283cc 0x004283fc
+    .data 0x00d52e02 0x00d52e03
+src/file/install.c
+    .data 0x00d5268c 0x00d52690
+src/map/map.c
+    .data 0x00d52b37 0x00d52b38
+    .data 0x00d532e8 0x00d532ea
+    .data 0x00d69f64 0x00d69f66
+    .data 0x00db9340 0x00db937c
+    .data 0x00db9ac2 0x00db9ac4
+    .data 0x00db9ac6 0x00db9ac7
+    .data 0x00db9c60 0x00db9c61
+    .data 0x00db9c68 0x00db9c6a
+src/character/current.c
+    .data 0x00db9c70 0x00db9c72
+    .data 0x00db9e9c 0x00db9ea0
+    .data 0x00dba5c0 0x00dba5c4
+    .data 0x00dba5f8 0x00dba5fc
+src/game/commons.c
+    .data 0x00d52b38 0x00d52b3c
+    .data 0x00d6a110 0x00d6a114
+    .data 0x00d6a126 0x00d6a128
+    .data 0x00db9328 0x00db932a
+    .data 0x00db932c 0x00db932e
+    .data 0x00db9334 0x00db9336
+    .data 0x00db9ad8 0x00db9ada
+    .data 0x00db9adc 0x00db9ade
+    .data 0x00db9c6a 0x00db9c6b
+src/item/info.c
+    .data 0x00db9ae0 0x00db9c60
+src/scene/scene.c
+    .data 0x008d3a56 0x008d3a5c
+    .data 0x00da49c0 0x00da4fc4
+    .data 0x00db9ad0 0x00db9ad4
+    .data 0x00db9ad5 0x00db9ad6
+    .data 0x00db9c6e 0x00db9c70
+src/game/boot.cpp
+    .text 0x00166d10 0x00167642
+    .data 0x00bbba34 0x00bbba36
+    .data 0x00d7d2be 0x00d7d2c0
+    .data 0x00db5a45 0x00db5a47
+    .data 0x00db5a64 0x00db5a68
+    .data 0x00db9320 0x00db9328
+    .data 0x00db932a 0x00db932b
+    .data 0x00db9330 0x00db9334
+    .data 0x00db988c 0x00db9890
+    .data 0x00db9895 0x00db9897
+    .data 0x00db9ac4 0x00db9ac6
+    .data 0x00db9ada 0x00db9adc
+    .data 0x00db9c64 0x00db9c68
+src/file/loaded.cpp
+    .text 0x00167650 0x001680e0
+    .rdata 0x0040372c 0x00403739
+    .data 0x00428410 0x004284a8
+    .data 0x007f1b14 0x007f1b15
+    .data 0x007f1b20 0x007f1b2c
+src/game/startup.cpp
+    .text 0x001680e0 0x00168584
+    .data 0x004283fc 0x00428410
+    .data 0x007f1b18 0x007f1b20
+src/game/online_mode.cpp
+    .text 0x00168590 0x00168723
+    .data 0x00d52951 0x00d52952
+src/game/menu_modes.cpp
+    .text 0x001687c0 0x00168dd9
+    .text 0x0016be00 0x0016becb
+    .data 0x004284a8 0x004284c0
+    .data 0x00da2c94 0x00da2c98
+    .data 0x00da3e94 0x00da3e98
+    .data 0x00da402c 0x00da4030
+    .data 0x00da4234 0x00da4238
+src/system/task_hold.cpp
+    .text 0x00168de0 0x00168ebe
+src/game/world.cpp
+    .text 0x00168ec0 0x0016a80d
+    .data 0x00572f40 0x0058a3a0
+src/game/mode_files.cpp
+    .text 0x0016a810 0x0016b672
+    .text 0x0016bdc0 0x0016bdf6
+    .data 0x004281d8 0x00428248
+    .data 0x004284c0 0x00428678
+    .data 0x00977104 0x00977108
+    .data 0x00bbba3c 0x00bbba3e
+    .data 0x00d21e70 0x00d21e74
+src/save/game_load.cpp
+    .text 0x0016b680 0x0016b7d7
+    .data 0x00428678 0x00428690
+src/save/storage_notice.cpp
+    .text 0x0016b7e0 0x0016bad0
+    .data 0x00428690 0x00428784
+src/game/restart.cpp
+    .text 0x0016bad0 0x0016bdb6
+    .data 0x00bb6874 0x00bb6875
+src/file/load_queue.cpp
+    .text 0x0016bed0 0x0016d2ce
+    .data 0x00db1400 0x00db33e0
+src/file/find.cpp
+    .text 0x0016d2d0 0x0016f298
+src/file/load_requests.cpp
+    .text 0x0016f2a0 0x00171925
+    .data 0x00428788 0x004287cc
+src/file/block_heap.cpp
+    .text 0x00171930 0x00172d5a
+    .data 0x00db53e4 0x00db53e5
+src/file/list_resident.cpp
+    .text 0x00172d60 0x001732a1
+src/file/rows.cpp
+    .text 0x001732b0 0x001737dd
+    .data 0x007f1b30 0x007f1c70
+src/file/list.cpp
+    .text 0x001737e0 0x00173c3c
+src/file/load_record.cpp
+    .text 0x00173c40 0x001744e6
+src/menu/title_launch.cpp
+    .text 0x00174550 0x00175673
+    .rdata 0x003e9c84 0x003e9c9c
+    .rdata 0x00403fbc 0x00403ff7
+    .data 0x004287cc 0x0042884c
+    .data 0x004528a0 0x004528c8
+    .data 0x0045a8f8 0x0045a952
+    .data 0x00bb5a68 0x00bb6668
+    .data 0x00c07360 0x00c0736c
+    .data 0x00c0ebd8 0x00c0ebe8
+    .data 0x00da423c 0x00da4240
+src/menu/task_work.cpp
+    .text 0x001756f0 0x0017585a
+src/menu/mission_task.cpp
+    .text 0x00175860 0x001759fe
+    .text 0x00379fb0 0x00379fba
+    .rdata 0x003e9c9c 0x003e9ce8
+    .data 0x00c07370 0x00c074b8
+src/menu/mission_select.cpp
+    .text 0x00175a00 0x00177327
+    .rdata 0x003e9ce8 0x003e9d0c
+    .rdata 0x00403ff8 0x0040400b
+    .data 0x004474b8 0x0044751c
+    .data 0x0045a954 0x0045a998
+src/menu/mission_texts.cpp
+    .text 0x00177330 0x001773ea
+src/menu/player_set_select.cpp
+    .text 0x001773f0 0x00177d98
+    .rdata 0x003e9d0c 0x003e9d70
+    .data 0x004528c8 0x0045292c
+    .data 0x0045a998 0x0045a9bc
+    .data 0x00c0ebd0 0x00c0ebd8
+src/menu/wheel_cursor.cpp
+    .text 0x00177da0 0x001782f6
+src/menu/difficulty_select.cpp
+    .text 0x00178300 0x00178ddb
+    .text 0x00379fc0 0x00379fca
+src/menu/text_step.cpp
+    .text 0x00178de0 0x00178ea7
+    .rdata 0x00404058 0x00404062
+src/menu/text_draw.cpp
+    .text 0x00178eb0 0x00179548
+    .data 0x00428860 0x00428920
+src/menu/save_list.cpp
+    .text 0x00179550 0x00179eb5
+    .data 0x00428920 0x00428950
+    .data 0x0042a8e4 0x0042a924
+    .data 0x008f8630 0x008f9440
+    .data 0x008f9444 0x008f9464
+    .data 0x00da3a50 0x00da3a54
+    .data 0x00da3ce0 0x00da3ce4
+    .data 0x00da3d60 0x00da3d7e
+    .data 0x00da4814 0x00da4818
+    .data 0x00da4980 0x00da499e
+src/menu/entry_menu.cpp
+    .text 0x00179ec0 0x0017a8a1
+    .data 0x00428950 0x0042898c
+    .data 0x0045a9bc 0x0045a9cc
+src/menu/main_menu.cpp
+    .text 0x0017a8b0 0x0017b73f
+    .text 0x00379fd0 0x00379fda
+    .rdata 0x003e9d70 0x003e9dc4
+src/menu/stage_menu.cpp
+    .text 0x0017b740 0x0017ba11
+    .data 0x00da2a61 0x00da2a62
+src/menu/menu_request.cpp
+    .text 0x0017ba20 0x0017cd31
+    .rdata 0x00404064 0x00404071
+    .data 0x00428990 0x00428f98
+    .data 0x00429128 0x00429dc0
+    .data 0x00429df4 0x0042a1bc
+    .data 0x0042a280 0x0042a2e4
+    .data 0x00bbba3e 0x00bbba41
+    .data 0x00bcdf5c 0x00bcdf60
+    .data 0x00bcdf64 0x00bcdf6a
+    .data 0x00da2a60 0x00da2a61
+    .data 0x00da2a68 0x00da2a6a
+    .data 0x00da2b00 0x00da2b01
+    .data 0x00da2b08 0x00da2b12
+    .data 0x00da2dc0 0x00da39c0
+    .data 0x00da3a58 0x00da3a59
+    .data 0x00da3d44 0x00da3d45
+    .data 0x00da3d80 0x00da3d86
+    .data 0x00da3e40 0x00da3e45
+    .data 0x00da3ee0 0x00da3ee1
+    .data 0x00da3ee8 0x00da3eea
+    .data 0x00da4238 0x00da4239
+    .data 0x00da4258 0x00da4259
+    .data 0x00da4768 0x00da4773
+    .data 0x00da4800 0x00da4814
+    .data 0x00da497c 0x00da497d
+    .data 0x00da49be 0x00da49bf
+src/menu/request_end.cpp
+    .text 0x0017cd40 0x0017cdd6
+src/menu/pad_bindings.cpp
+    .text 0x0017cde0 0x0017d760
+    .data 0x0042a2e4 0x0042a8e4
+src/menu/menu_input.cpp
+    .text 0x0017d760 0x0017da5c
+src/menu/choice_menu.cpp
+    .text 0x0017da60 0x0017de5b
+    .data 0x008daef8 0x008daf04
+    .data 0x00da40c0 0x00da40c2
+src/menu/inventory_lists.cpp
+    .text 0x0017de60 0x0017e6b3
+    .data 0x00da2920 0x00da2a60
+    .data 0x00da2a80 0x00da2b00
+    .data 0x00da2b02 0x00da2b04
+    .data 0x00da2b20 0x00da2c62
+    .data 0x00da2ca0 0x00da2d20
+    .data 0x00da2d40 0x00da2dc0
+    .data 0x00da3a60 0x00da3aa0
+    .data 0x00da3d00 0x00da3d40
+    .data 0x00da3d86 0x00da3d88
+    .data 0x00da3e00 0x00da3e40
+    .data 0x00da3ea0 0x00da3ee0
+    .data 0x00da3ee2 0x00da3ee4
+    .data 0x00da3f00 0x00da3f80
+    .data 0x00da3f84 0x00da3f86
+    .data 0x00da3fa0 0x00da4020
+    .data 0x00da4040 0x00da40c0
+    .data 0x00da40e0 0x00da4120
+    .data 0x00da4180 0x00da41c0
+    .data 0x00da4230 0x00da4234
+    .data 0x00da4259 0x00da425a
+    .data 0x00da4780 0x00da4800
+    .data 0x00da4820 0x00da4860
+    .data 0x00da4880 0x00da4940
+    .data 0x00da49bc 0x00da49be
+src/menu/choice_offer.cpp
+    .text 0x0017e6c0 0x0017e741
+src/menu/options.cpp
+    .text 0x0017e750 0x0018050e
+    .data 0x00429dc0 0x00429df2
+    .data 0x00da4260 0x00da4768
+    .data 0x00da4774 0x00da4778
+    .data 0x00da4978 0x00da497c
+src/menu/level_flags.cpp
+    .text 0x00180510 0x001805bf
+src/menu/inventory.cpp
+    .text 0x001805c0 0x001823d3
+    .data 0x00da3cdc 0x00da3cdd
+    .data 0x00da3d7e 0x00da3d80
+    .data 0x00da3f86 0x00da3f87
+    .data 0x00da4818 0x00da4819
+    .data 0x00da4860 0x00da4861
+src/menu/inventory_draw.cpp
+    .text 0x001823e0 0x00183bc0
+    .data 0x00809900 0x00809940
+src/menu/item_use.cpp
+    .text 0x00183bc0 0x0018435a
+src/menu/inventory_cursor.cpp
+    .text 0x00184360 0x00184788
+    .data 0x00da3d40 0x00da3d44
+src/menu/stage_voice.cpp
+    .text 0x00184790 0x00184882
+    .data 0x00428f98 0x00429128
+src/menu/shop.cpp
+    .text 0x00184890 0x00185f0f
+    .data 0x0042a924 0x0042a930
+    .data 0x008f8564 0x008f8568
+    .data 0x008f85a0 0x008f85a1
+    .data 0x00da2a64 0x00da2a68
+    .data 0x00da2d22 0x00da2d24
+    .data 0x00da39e0 0x00da3a10
+    .data 0x00da3a20 0x00da3a50
+    .data 0x00da3a54 0x00da3a58
+    .data 0x00da3d88 0x00da3d89
+    .data 0x00da3da0 0x00da3e00
+    .data 0x00da3e60 0x00da3e90
+    .data 0x00da3f80 0x00da3f84
+    .data 0x00da4240 0x00da4258
+    .data 0x00da425c 0x00da4260
+    .data 0x00da4944 0x00da4947
+    .data 0x00da4960 0x00da4978
+src/menu/shop_stock.cpp
+    .text 0x00185f10 0x00186d0f
+    .data 0x0042a930 0x0042a954
+    .data 0x00da39c0 0x00da39d8
+    .data 0x00da4120 0x00da4170
+src/menu/shop_remark.cpp
+    .text 0x00186d10 0x00186daf
+src/menu/save_menu.cpp
+    .text 0x00186db0 0x00188050
+    .text 0x00379fe0 0x00379ffa
+    .rdata 0x003fbe74 0x003fbe78
+    .rdata 0x004040cc 0x004040e4
+    .data 0x00452934 0x00452974
+    .data 0x0045a9cc 0x0045a9f6
+    .data 0x00bbba44 0x00bbba48
+    .data 0x00c07698 0x00c077f8
+src/menu/movie_viewer.cpp
+    .text 0x00188050 0x001883f9
+    .data 0x0042a1c0 0x0042a280
+    .data 0x008dafc8 0x008daff0
+src/menu/code_menu.cpp
+    .text 0x00188400 0x00188aab
+    .data 0x0042a954 0x0042a9df
+    .data 0x00bcdf60 0x00bcdf62
+    .data 0x00da2c80 0x00da2c8c
+    .data 0x00da3ac0 0x00da3cdc
+    .data 0x00da3ee4 0x00da3ee7
+    .data 0x00da4020 0x00da402c
+    .data 0x00da4940 0x00da4941
+src/motion/commands.cpp
+    .text 0x00188ab0 0x00189ea4
+    .data 0x0042a9e0 0x0042aa80
+    .data 0x00da28f0 0x00da2904
+src/motion/place.cpp
+    .text 0x00189eb0 0x0018d285
+    .data 0x0042aa80 0x0042ab00
+    .data 0x00809940 0x008a2d80
+src/motion/pose.cpp
+    .text 0x0018d290 0x00190dd8
+    .rdata 0x003e9dc4 0x003e9de0
+    .data 0x0042ab00 0x0042ab0c
+src/motion/track.cpp
+    .text 0x00190de0 0x0019132d
+    .data 0x0042ab0c 0x0042ab2c
+src/motion/motion.cpp
+    .text 0x00191330 0x00191d32
+    .data 0x0042ab30 0x0042ab80
+src/character/step_task.cpp
+    .text 0x00191d40 0x00191d83
+src/character/move_rules.cpp
+    .text 0x00191d90 0x00192984
+src/math/yaw_toward.cpp
+    .text 0x00192990 0x00192a60
+src/character/arc.cpp
+    .text 0x00192a60 0x00192c55
+src/character/surface.cpp
+    .text 0x00192c60 0x00193364
+src/math/matrices_differ.cpp
+    .text 0x00193370 0x001933a4
+src/unit/hang.cpp
+    .text 0x001933b0 0x00193528
+src/unit/axes.cpp
+    .text 0x00193530 0x001936c0
+src/unit/held.cpp
+    .text 0x001936c0 0x0019395d
+    .data 0x008a2db0 0x008a2df0
+src/unit/place_on.cpp
+    .text 0x00193960 0x00193de6
+src/unit/offset.cpp
+    .text 0x00193df0 0x00193f70
+src/character/action_move.cpp
+    .text 0x00193f70 0x0019690d
+    .data 0x00da28e0 0x00da28e8
+src/character/follow.cpp
+    .text 0x00196910 0x00196b61
+src/character/step.cpp
+    .text 0x00196b70 0x00198c80
+    .data 0x008a2d80 0x008a2db0
+    .data 0x008a2df0 0x008a3c10
+    .data 0x00da28ec 0x00da28f0
+src/character/turn.cpp
+    .text 0x00198c80 0x001999a5
+src/character/move_point.cpp
+    .text 0x001999b0 0x0019a5a2
+src/movie/play.cpp
+    .text 0x0019a5b0 0x0019a948
+    .rdata 0x00404184 0x0040418d
+    .data 0x0042ab80 0x0042aff0
+    .data 0x0044d440 0x0044d444
+    .data 0x009c25fc 0x009c2600
+    .data 0x00c060e0 0x00c060e4
+src/movie/cues.cpp
+    .text 0x0019a950 0x0019aa66
+src/stage/piece/flock.cpp
+    .text 0x0019aa70 0x0019bf85
+    .data 0x0042aff0 0x0042affc
+    .data 0x008a3c10 0x008a4830
+src/stage/piece/flare.cpp
+    .text 0x0019bf90 0x0019ca97
+    .text 0x001b7180 0x001b7301
+    .data 0x0042b000 0x0042b320
+src/stage/find.cpp
+    .text 0x0019caa0 0x0019cb18
+    .text 0x002f6540 0x002f6569
+src/stage/piece/shown.cpp
+    .text 0x0019cb20 0x0019d0b0
+    .text 0x001b2890 0x001b2d2d
+    .text 0x001b3770 0x001b39f7
+    .text 0x001babc0 0x001bb2ef
+    .data 0x0042c870 0x0042c8b0
+    .data 0x008b3e7c 0x008b3e80
+    .data 0x00bcbee0 0x00bcbee4
+    .data 0x00bce404 0x00bce406
+src/stage/piece/glow.cpp
+    .text 0x0019d0b0 0x0019dbf0
+    .text 0x001b0b90 0x001b0fd7
+    .text 0x001b3a00 0x001b41a3
+src/stage/piece/fade.cpp
+    .text 0x0019dbf0 0x0019df49
+    .text 0x001b6180 0x001b6215
+src/stage/piece.cpp
+    .text 0x0019df50 0x0019e01c
+    .text 0x001a0d00 0x001a0ef9
+    .data 0x0042bc20 0x0042bf80
+    .data 0x00d8d4e0 0x00da28e0
+src/stage/piece/wave.cpp
+    .text 0x0019e020 0x0019edab
+    .data 0x008a4830 0x008a4848
+src/stage/piece/ripples.cpp
+    .text 0x0019edb0 0x0019fbd6
+    .data 0x0042bba0 0x0042bc14
+    .data 0x008a4848 0x008a5650
+src/stage/piece/glare.cpp
+    .text 0x0019fbe0 0x001a0d00
+    .data 0x0042bc14 0x0042bc20
+    .data 0x008a5650 0x008a5dd0
+    .data 0x00bbba54 0x00bbba60
+src/stage/piece/bubbles.cpp
+    .text 0x001a0f00 0x001a29d9
+    .data 0x0042bf80 0x0042c09c
+    .data 0x008a5dd0 0x008a5de8
+    .data 0x00bbba60 0x00bcbb60
+src/stage/piece/slide.cpp
+    .text 0x001a29e0 0x001a2d6e
+    .data 0x008a5de8 0x008a5dfc
+src/stage/piece/motion.cpp
+    .text 0x001a2d70 0x001a33b7
+    .text 0x001b2d30 0x001b3259
+    .text 0x001b6f30 0x001b7177
+    .data 0x0045a9f8 0x0045a9fc
+    .data 0x008b3e74 0x008b3e75
+src/stage/piece/flakes.cpp
+    .text 0x001a33c0 0x001a499d
+    .data 0x0042c09c 0x0042c0cc
+    .data 0x008a5e00 0x008afe00
+src/stage/piece/ocp2.cpp
+    .text 0x001a49a0 0x001a4e55
+    .data 0x0042c0cc 0x0042c13c
+    .data 0x00bcbb60 0x00bcbb80
+src/stage/piece/signal.cpp
+    .text 0x001a4e60 0x001a5fdf
+    .data 0x0042c13c 0x0042c170
+    .data 0x008afe00 0x008afe28
+src/stage/piece/weather.cpp
+    .text 0x001a5fe0 0x001aa86d
+    .rdata 0x003e9de0 0x003e9e08
+    .data 0x0042c170 0x0042c7f0
+    .data 0x004529f0 0x004529f8
+    .data 0x008afe28 0x008b3e70
+    .data 0x00bcbb80 0x00bcbb84
+    .data 0x00c0eb70 0x00c0eb74
+src/stage/piece/fs01.cpp
+    .text 0x001aa870 0x001ac90a
+    .data 0x0042c7f0 0x0042c864
+    .data 0x008b3e70 0x008b3e74
+    .data 0x00bcbb90 0x00bcbbf8
+src/stage/piece/flecks.cpp
+    .text 0x001ac910 0x001ad4bb
+    .data 0x00bcbbf8 0x00bcbc50
+src/stage/piece/swirls.cpp
+    .text 0x001ad4c0 0x001adfda
+src/stage/piece/sprites.cpp
+    .text 0x001adfe0 0x001aec58
+    .data 0x00bcbc50 0x00bcbcd8
+src/stage/piece/jets.cpp
+    .text 0x001aec60 0x001afdfe
+src/stage/piece/store.cpp
+    .text 0x001afe00 0x001b0262
+    .text 0x001b03d0 0x001b0534
+    .text 0x001b0930 0x001b0b81
+    .text 0x001b0fe0 0x001b1340
+    .text 0x001b8b40 0x001ba8e9
+    .data 0x0042c864 0x0042c868
+    .data 0x008b3e80 0x008b3e84
+    .data 0x008b3eb4 0x008b3eb8
+    .data 0x00bcbed8 0x00bcbee0
+src/stage/piece/billboard.cpp
+    .text 0x001b0270 0x001b03d0
+    .text 0x001b0540 0x001b092d
+    .text 0x001b6220 0x001b6f2e
+src/stage/piece/beam.cpp
+    .text 0x001b1340 0x001b192c
+    .text 0x001b5480 0x001b5b3e
+src/stage/piece/facing.cpp
+    .text 0x001b1930 0x001b2887
+src/stage/piece/levels.cpp
+    .text 0x001b3260 0x001b376c
+src/stage/piece/bend.cpp
+    .text 0x001b41b0 0x001b547d
+src/stage/piece/tint.cpp
+    .text 0x001b5b40 0x001b617b
+src/stage/piece/stencil.cpp
+    .text 0x001b7310 0x001b79d1
+    .data 0x008b3e84 0x008b3eac
+src/stage/piece/watch.cpp
+    .text 0x001b79e0 0x001b849c
+    .data 0x008b3eb0 0x008b3eb4
+src/stage/piece/scroll.cpp
+    .text 0x001b84a0 0x001b8b39
+    .data 0x0043ddde 0x0043dddf
+    .data 0x00bcbcd8 0x00bcbed8
+src/stage/piece/fog_thin.cpp
+    .text 0x001ba8f0 0x001babba
+    .data 0x008b3e78 0x008b3e7c
+    .data 0x008b3eac 0x008b3eb0
+src/model/cloth.cpp
+    .text 0x001bb2f0 0x001bbc7e
+    .text 0x001bbd10 0x001bd7e1
+    .rdata 0x00404340 0x00404350
+    .data 0x0042c8b0 0x0042c8b4
+src/model/cloth_hold.cpp
+    .text 0x001bbc80 0x001bbd05
+src/camera/fade.cpp
+    .text 0x001bd7f0 0x001bde21
+    .data 0x0042c8b4 0x0042c8cc
+    .data 0x008b3eb8 0x008b3ef8
+src/unit/routine.cpp
+    .text 0x001bde30 0x001befbd
+    .data 0x0042c8d0 0x0042ca70
+    .data 0x008b3ef8 0x008b4af8
+src/unit/look.cpp
+    .text 0x001befc0 0x001bfe4d
+    .data 0x008b4b00 0x008b4b40
+    .data 0x00d7d4c0 0x00d8d4c0
+src/lighting/lighting.cpp
+    .text 0x001c0610 0x001c1e21
+    .text 0x001c5980 0x001c5b1c
+    .data 0x0042ca70 0x0042ca80
+    .data 0x008b4c90 0x008b4d10
+    .data 0x008b4d34 0x008b4d38
+    .data 0x008b4ff0 0x008b5072
+    .data 0x008b50b0 0x008b5138
+    .data 0x008b513c 0x008b5140
+    .data 0x008b514c 0x008b5190
+    .data 0x008b51a8 0x008b53e8
+    .data 0x008bf550 0x008bf551
+    .data 0x008bf558 0x008c0c30
+    .data 0x008c0c40 0x008c0c80
+    .data 0x008c0ce0 0x008c0d20
+    .data 0x008c0d30 0x008c0dc8
+    .data 0x008c0dd8 0x008c1558
+src/lighting/light_fade.cpp
+    .text 0x001c1e30 0x001c2df9
+src/lighting/lighting_file.cpp
+    .text 0x001c2e00 0x001c2fdc
+src/lighting/node_light.cpp
+    .text 0x001c2fe0 0x001c5974
+    .data 0x008b4d10 0x008b4d18
+    .data 0x008b4d70 0x008b4ff0
+    .data 0x008b5138 0x008b513c
+    .data 0x008b5140 0x008b514c
+    .data 0x008b5190 0x008b51a4
+    .data 0x008b5550 0x008bf550
+    .data 0x008bf554 0x008bf558
+    .data 0x008c0dc8 0x008c0dd4
+src/lighting/light_kinds.cpp
+    .text 0x001c5b20 0x001c7909
+    .data 0x008c0c30 0x008c0c3c
+    .data 0x008c0c90 0x008c0cd0
+src/lighting/lighting_box.cpp
+    .text 0x001c7910 0x001c9356
+    .data 0x008b4d1c 0x008b4d34
+    .data 0x008b4d40 0x008b4d70
+    .data 0x008b5080 0x008b50b0
+    .data 0x008c0d20 0x008c0d30
+src/lighting/effect_light.cpp
+    .text 0x001c9360 0x001c96c5
+src/lighting/rules.cpp
+    .text 0x001c96d0 0x001c9997
+    .data 0x008c0c80 0x008c0c90
+src/model/unit_morph.cpp
+    .text 0x001c99a0 0x001ca78a
+    .data 0x00bcbef0 0x00bcd2f0
+src/render/draw_task.cpp
+    .text 0x001ca790 0x001ca822
+src/render/mesh_queue.cpp
+    .text 0x001ca830 0x001cb99e
+    .data 0x008c1558 0x008c4958
+    .data 0x00bcd2f0 0x00bcd300
+src/render/frame_task.cpp
+    .text 0x001cb9a0 0x001cc8f4
+    .data 0x008c4958 0x008c495c
+    .data 0x00d8d4c0 0x00d8d4c4
+src/model/command.cpp
+    .text 0x001cc900 0x001ccb13
+src/unit/parts.cpp
+    .text 0x001ccb20 0x001cccf2
+src/model/swing.cpp
+    .text 0x001ccd00 0x001ce377
+    .data 0x008c4960 0x008c5060
+src/model/tilt.cpp
+    .text 0x001ce380 0x001cec1c
+    .data 0x008c5060 0x008c56e0
+    .data 0x00bcd30c 0x00bcd310
+src/model/aim.cpp
+    .text 0x001cec20 0x001d0f15
+    .data 0x00bcd310 0x00bcd4e8
+src/model/extra_nodes.cpp
+    .text 0x001d0f20 0x001d35b3
+    .data 0x0042ca80 0x0042cc80
+    .data 0x00bcd4e8 0x00bcdec4
+src/shadow/receivers.cpp
+    .text 0x001d35c0 0x001d3912
+    .text 0x001d63a0 0x001d7963
+    .data 0x0042d2ac 0x0042d2ec
+    .data 0x0042d2fc 0x0042d32c
+    .data 0x008c5a58 0x008cda58
+    .data 0x008ce044 0x008ce048
+    .data 0x008ce5b8 0x008d0db8
+    .data 0x00bcdf08 0x00bcdf0c
+    .data 0x00c077f8 0x00c078b8
+    .data 0x00c08b80 0x00c08c80
+    .data 0x00c08d80 0x00c08dc0
+src/shadow/buffer.cpp
+    .text 0x001d3920 0x001d606d
+    .text 0x001d6180 0x001d63a0
+    .data 0x0042cca0 0x0042d2ac
+    .data 0x0042d2ec 0x0042d2fc
+    .data 0x0042d32c 0x0042d330
+    .data 0x008c56e4 0x008c5738
+    .data 0x008c5790 0x008c5a54
+    .data 0x008cda5c 0x008cdd8c
+    .data 0x008cddb0 0x008cddf0
+    .data 0x008cddf4 0x008cddf8
+    .data 0x008cde10 0x008cde30
+    .data 0x008cde40 0x008cdfac
+    .data 0x008cdfc0 0x008cdfc8
+    .data 0x008cdfe0 0x008ce020
+    .data 0x008ce030 0x008ce044
+    .data 0x008ce048 0x008ce5b4
+    .data 0x008d0dd0 0x008d0de0
+    .data 0x008d0df0 0x008d0e00
+    .data 0x00bcdec8 0x00bcdecc
+    .data 0x00bcded0 0x00bcdf08
+    .data 0x00bcdf0c 0x00bcdf20
+    .data 0x00bce778 0x00bce77c
+    .data 0x00c078b8 0x00c078f8
+    .data 0x00c08b38 0x00c08b80
+    .data 0x00c08c80 0x00c08d80
+src/shadow/volume.cpp
+    .text 0x001d6070 0x001d6174
+    .text 0x001d7970 0x001d7cad
+    .data 0x008c56e0 0x008c56e4
+    .data 0x008c5740 0x008c5790
+src/shadow/light.cpp
+    .text 0x001d7cb0 0x001d960a
+    .data 0x008cdda0 0x008cddb0
+    .data 0x008cde00 0x008cde10
+    .data 0x008cde30 0x008cde40
+    .data 0x008cdfd0 0x008cdfe0
+    .data 0x008ce020 0x008ce030
+    .data 0x008d0db8 0x008d0dd0
+    .data 0x008d0de0 0x008d0df0
+    .data 0x00bcdf20 0x00bcdf24
+src/model/joint.cpp
+    .text 0x001d9610 0x001d9fa1
+    .data 0x0042d330 0x0042d3a0
+src/save/save_list.cpp
+    .text 0x001d9fb0 0x001da687
+    .text 0x00379f40 0x00379f52
+    .rdata 0x0040435c 0x004043a2
+    .data 0x00c08dc0 0x00c0cab8
+src/save/system_save.cpp
+    .text 0x001da690 0x001db830
+    .rdata 0x004043a4 0x004043b4
+    .data 0x0042d3a0 0x0042d489
+    .data 0x0044d444 0x0044d448
+    .data 0x0044d454 0x0044d45c
+    .data 0x0044d460 0x0044d464
+    .data 0x00d7d2c0 0x00d7d2c4
+src/save/progress.cpp
+    .text 0x001db830 0x001db9a0
+src/file/scene_relocate.cpp
+    .text 0x001db9a0 0x001db9f9
+src/scene/list.cpp
+    .text 0x001dba00 0x001dbed8
+    .data 0x0042d48c 0x0042d494
+    .data 0x0042d654 0x00430810
+    .data 0x008d3a50 0x008d3a52
+    .data 0x008d3a60 0x008d3a66
+src/save/commons.c
+    .data 0x00db9380 0x00db9888
+    .data 0x00db9ac8 0x00db9acc
+src/scene/scene.cpp
+    .text 0x001dbee0 0x001dd84f
+    .data 0x0042d498 0x0042d654
+    .data 0x007d2920 0x007d2921
+    .data 0x008cda58 0x008cda5c
+    .data 0x008cddf0 0x008cddf4
+    .data 0x008d0e00 0x008d0e04
+    .data 0x008d0e08 0x008d0f90
+    .data 0x008d3794 0x008d3798
+    .data 0x008d37a8 0x008d37ac
+    .data 0x008d39c0 0x008d39c4
+    .data 0x008d39d0 0x008d3a4c
+    .data 0x008d3a52 0x008d3a56
+    .data 0x008d3a5c 0x008d3a60
+    .data 0x008d3a66 0x008d3ab8
+    .data 0x0094c208 0x0094c24c
+    .data 0x00bcdecc 0x00bcded0
+    .data 0x00bcdf28 0x00bcdf2c
+    .data 0x00c05e0c 0x00c05e0d
+    .data 0x00d52b3d 0x00d52b3e
+    .data 0x00d7d2bd 0x00d7d2be
+src/scene/commands_cast.cpp
+    .text 0x001dd850 0x001deb08
+    .data 0x008d0f90 0x008d3793
+    .data 0x008d3798 0x008d37a8
+    .data 0x008d37b0 0x008d39c0
+    .data 0x008d39c4 0x008d39d0
+src/scene/commands_screen.cpp
+    .text 0x001deb10 0x001df0cc
+src/scene/commands_units.cpp
+    .text 0x001df0d0 0x001dfe8c
+src/scene/commands_stage.cpp
+    .text 0x001dfe90 0x001e0421
+    .data 0x006ccb10 0x006ccb14
+    .data 0x008b53e8 0x008b554c
+    .data 0x008d0e04 0x008d0e08
+    .data 0x00bb4c04 0x00bb4c08
+    .data 0x00bb4c44 0x00bb4c48
+src/scene/commands_parts.cpp
+    .text 0x001e0430 0x001e1655
+src/character/item_hit.cpp
+    .text 0x001e1660 0x001e1992
+    .data 0x00d7d2b0 0x00d7d2bd
+src/character/vitals.cpp
+    .text 0x001e19a0 0x001e1c9c
+src/character/health.cpp
+    .text 0x001e1ca0 0x001e21c3
+src/character/vitals_raise.cpp
+    .text 0x001e21d0 0x001e24ec
+src/item/drop_start.cpp
+    .text 0x001e24f0 0x001e2f93
+    .data 0x00430828 0x00430914
+src/sound/play.cpp
+    .text 0x001e2fa0 0x001e3355
+    .data 0x0044d45c 0x0044d460
+    .data 0x0044d464 0x0044d468
+    .data 0x0044d478 0x0044d928
+    .data 0x008d3ad0 0x008d4438
+    .data 0x00bb4c14 0x00bb4c18
+    .data 0x00c060f0 0x00c060f4
+    .data 0x00c06100 0x00c06104
+    .data 0x00d7d2a0 0x00d7d2a1
+src/sound/playing.cpp
+    .text 0x001e3360 0x001e33f8
+src/sound/channel_use.cpp
+    .text 0x001e3400 0x001e3c56
+src/sound/table.cpp
+    .text 0x001e3c60 0x001e3f2d
+src/sound/pick_grid.cpp
+    .text 0x001e3f30 0x001e42dd
+src/sound/table_sounds.cpp
+    .text 0x001e42e0 0x001e4ae5
+    .data 0x008d3ab8 0x008d3ad0
+src/sound/hit.cpp
+    .text 0x001e4af0 0x001e5428
+    .data 0x00430a30 0x00430a3a
+src/sound/hooks.cpp
+    .text 0x001e5430 0x001e5878
+    .data 0x00430918 0x00430a30
+    .data 0x00ad9fe0 0x00bb37e0
+    .data 0x00c060ec 0x00c060f0
+    .data 0x00c060f4 0x00c06100
+    .data 0x00c06104 0x00c06114
+src/text/font_map.cpp
+    .text 0x001e5880 0x001e5c61
+    .text 0x0037a000 0x0037a04a
+    .text 0x0037a3c0 0x0037a3c1
+    .data 0x00430a40 0x00431158
+    .data 0x004529f8 0x00452a40
+    .data 0x008d4438 0x008d8444
+    .data 0x00bcdf30 0x00bcdf40
+    .data 0x00c0cab8 0x00c0cab9
+src/screen/shade.cpp
+    .text 0x001e5cb0 0x001e6966
+    .text 0x0037a050 0x0037a07c
+    .text 0x0037a3d0 0x0037a3e1
+    .data 0x00431160 0x004316e0
+    .data 0x00c0cab9 0x00c0cf00
+src/text/texts.cpp
+    .text 0x001e6970 0x001e6b4d
+    .data 0x004316e0 0x00434458
+    .data 0x00435998 0x00436282
+    .data 0x00bcdf40 0x00bcdf44
+    .data 0x00d6b2a0 0x00d6ba54
+src/ui/label_text.cpp
+    .text 0x001e6b50 0x001e6d27
+src/ui/label.cpp
+    .text 0x001e6d30 0x001e8f90
+    .rdata 0x0040d6a0 0x0040d6a4
+    .data 0x00436290 0x00436368
+    .data 0x0043882c 0x00438848
+    .data 0x0043b494 0x0043b498
+    .data 0x00bcdf44 0x00bcdf48
+    .data 0x00bce030 0x00bce031
+src/ui/message_window.cpp
+    .text 0x001e8f90 0x001e9544
+    .data 0x008d8444 0x008d8460
+    .data 0x008fad70 0x008fad74
+src/ui/digits.cpp
+    .text 0x001e9550 0x001e9f7a
+src/ui/number.cpp
+    .text 0x001e9f80 0x001ea093
+src/ui/technique_list.cpp
+    .text 0x001ea0a0 0x001eba89
+    .data 0x00436368 0x0043882c
+    .data 0x00438848 0x00438994
+    .data 0x008d8460 0x008d8488
+    .data 0x00bcdf48 0x00bcdf50
+src/ui/sprite_animation.cpp
+    .text 0x001eba90 0x001ec2a0
+    .data 0x008d8488 0x008daeb8
+src/menu/choice_screen.cpp
+    .text 0x001ec2f0 0x001ecdee
+    .data 0x0043899c 0x004389c0
+    .data 0x008daef4 0x008daef8
+    .data 0x008daf10 0x008daf14
+    .data 0x008daf2c 0x008daf46
+    .data 0x008dafc4 0x008dafc8
+src/ui/chapter_number.cpp
+    .text 0x001ecdf0 0x001ece02
+src/ui/results.cpp
+    .text 0x001ece10 0x001f1ffa
+    .rdata 0x0040d3bc 0x0040d3c4
+    .rdata 0x0040fbc4 0x0040fbc6
+    .data 0x00438994 0x00438995
+    .data 0x0043a0c0 0x0043a0ec
+    .data 0x00452a40 0x0045a7c8
+    .data 0x008daeb8 0x008daeec
+    .data 0x008daef0 0x008daef4
+    .data 0x008daf08 0x008daf0a
+    .data 0x008daf18 0x008daf1c
+    .data 0x008daf20 0x008daf24
+    .data 0x008daf48 0x008daf60
+    .data 0x008daf64 0x008daf6c
+    .data 0x008daf70 0x008daf84
+    .data 0x008dafbc 0x008dafc0
+    .data 0x008daff4 0x008daff8
+    .data 0x008db01c 0x008db020
+    .data 0x008db024 0x008db028
+    .data 0x008db02c 0x008db038
+    .data 0x008db040 0x008db048
+    .data 0x00d6af00 0x00d6af04
+src/ui/results_rank.cpp
+    .text 0x001f2000 0x001f3760
+src/ui/chapter_screen.cpp
+    .text 0x001f3760 0x001f37a7
+    .data 0x008daeec 0x008daef0
+    .data 0x008daf1c 0x008daf1e
+    .data 0x008daf24 0x008daf28
+    .data 0x008db010 0x008db016
+    .data 0x008db028 0x008db02c
+src/ui/chapter_screen_state.cpp
+    .text 0x001f37b0 0x001f3ad0
+src/ui/chapter_screen_step.cpp
+    .text 0x001f3ad0 0x001f3ed0
+src/ui/chapter_screen_draw.cpp
+    .text 0x001f3ed0 0x001f5f3e
+src/menu/boot_screens.cpp
+    .text 0x001f5f40 0x001f6655
+    .data 0x008daf60 0x008daf64
+    .data 0x008dafc0 0x008dafc4
+    .data 0x00bcdf50 0x00bcdf58
+src/menu/code_menu_draw.cpp
+    .text 0x001f6660 0x001f6f30
+src/menu/pad_diagram.cpp
+    .text 0x001f6f30 0x001f81dd
+src/menu/viewer_grid.cpp
+    .text 0x001f81e0 0x001f9101
+    .data 0x00438998 0x0043899a
+    .data 0x0043a0b0 0x0043a0c0
+    .data 0x008daf14 0x008daf16
+    .data 0x008daf84 0x008daf86
+    .data 0x008daff0 0x008daff2
+    .data 0x008db018 0x008db01c
+    .data 0x008db020 0x008db024
+    .data 0x008db048 0x008db04a
+src/ui/message_box.cpp
+    .text 0x001f9110 0x001f92a6
+    .data 0x008daf04 0x008daf08
+    .data 0x008daf0c 0x008daf10
+    .data 0x008daf28 0x008daf2c
+    .data 0x008daf6c 0x008daf70
+    .data 0x008db038 0x008db040
+src/ui/message_box_draw.cpp
+    .text 0x001f92b0 0x001f97e4
+src/ui/loading_mark_at.cpp
+    .text 0x001f97f0 0x001f9bf7
+src/render/color_blend.cpp
+    .text 0x001f9c00 0x001f9d81
+src/hud/hud.cpp
+    .text 0x001f9d90 0x001fa316
+    .rdata 0x0040fbc8 0x0040fbcf
+    .data 0x00438a34 0x00438a38
+    .data 0x008db078 0x008db0f4
+    .data 0x008db10c 0x008db134
+    .data 0x008db14c 0x008db15a
+    .data 0x008db164 0x008db168
+    .data 0x008db194 0x008db196
+    .data 0x008db198 0x008db1ac
+    .data 0x008db1d0 0x008db248
+    .data 0x008db2a8 0x008db2c8
+    .data 0x008db2cc 0x008db2ce
+    .data 0x008db6d4 0x008db6d6
+    .data 0x00bcdf70 0x00bcdfa8
+    .data 0x00bcdfd8 0x00bcdfdc
+    .data 0x00d6af1a 0x00d6af24
+    .data 0x00d6af40 0x00d6b298
+src/hud/life_meter.cpp
+    .text 0x001fa320 0x001fbe01
+    .rdata 0x003e9ea0 0x003e9f0c
+    .data 0x00438a48 0x00438aa0
+    .data 0x00438ab0 0x00438ad0
+    .data 0x00bcdfec 0x00bcdff0
+src/hud/air_gauge.cpp
+    .text 0x001fbe10 0x001fcb09
+    .data 0x00bcdfc0 0x00bcdfc4
+src/hud/unit_bars.cpp
+    .text 0x001fcb10 0x001fd5cc
+    .data 0x00438ad0 0x00438ad4
+src/hud/combo.cpp
+    .text 0x001fd5d0 0x001fe348
+src/hud/combo_draw.cpp
+    .text 0x001fe350 0x001fea01
+src/hud/combo_milestones.cpp
+    .text 0x001fea10 0x001feb2d
+src/hud/item_get_resume.cpp
+    .text 0x001feb30 0x001fec2e
+src/hud/item_get.cpp
+    .text 0x001fec30 0x00200c12
+    .data 0x00438a38 0x00438a3a
+    .data 0x008db050 0x008db051
+    .data 0x008db058 0x008db06e
+    .data 0x008db0f4 0x008db108
+    .data 0x008db170 0x008db184
+    .data 0x008db188 0x008db192
+    .data 0x008db196 0x008db197
+    .data 0x008db1ac 0x008db1cc
+    .data 0x008db290 0x008db2a4
+    .data 0x00bcdfc4 0x00bcdfd6
+src/hud/stage_title.cpp
+    .text 0x00200c20 0x00201d51
+    .data 0x004389c0 0x00438a34
+    .data 0x008db04c 0x008db050
+    .data 0x008db070 0x008db074
+    .data 0x008db15c 0x008db15e
+    .data 0x008db24c 0x008db250
+    .data 0x008db270 0x008db276
+    .data 0x008db28c 0x008db290
+    .data 0x008db2c8 0x008db2cc
+src/hud/item_display.cpp
+    .text 0x00201d60 0x002022ca
+    .data 0x008db278 0x008db28c
+src/ui/time.cpp
+    .text 0x002022d0 0x00202385
+src/menu/end_prompt.cpp
+    .text 0x00202390 0x00203351
+    .data 0x00438aa0 0x00438ab0
+    .data 0x0043b4a0 0x0043b4a4
+    .data 0x008db138 0x008db14a
+    .data 0x008db250 0x008db270
+src/ui/notice.cpp
+    .text 0x00203360 0x00203a45
+    .data 0x008db2d0 0x008db6b8
+    .data 0x008db6bc 0x008db6d4
+    .data 0x00bcdfe8 0x00bcdfec
+src/ui/loading_mark.cpp
+    .text 0x00203a50 0x00203f9a
+    .data 0x008db2a4 0x008db2a6
+src/menu/install_screen.cpp
+    .text 0x00203fa0 0x0020557e
+    .data 0x00438a3c 0x00438a44
+    .data 0x008db054 0x008db058
+    .data 0x008db134 0x008db136
+    .data 0x008db160 0x008db164
+    .data 0x008db168 0x008db170
+    .data 0x008db1cc 0x008db1ce
+    .data 0x008db248 0x008db24c
+    .data 0x008db6b8 0x008db6bc
+    .data 0x00bcdfdc 0x00bcdfe8
+src/menu/revive_screen.cpp
+    .text 0x00205580 0x00205f5e
+    .data 0x008db108 0x008db10a
+    .data 0x008db184 0x008db186
+src/ui/side_banner.cpp
+    .text 0x00205f60 0x002061f4
+src/game/screens.cpp
+    .text 0x00206200 0x00206a95
+    .data 0x0043b4a4 0x0043b4c0
+    .data 0x008db6d6 0x008db6d7
+    .data 0x00bcdff0 0x00bcdff4
+src/hud/score_panel.cpp
+    .text 0x00206aa0 0x00206c5e
+    .data 0x008db6d8 0x008db75c
+src/hud/score_tally.cpp
+    .text 0x00206c60 0x00206e40
+src/hud/score_settle.cpp
+    .text 0x00206e40 0x00206fb0
+src/hud/score_tally_settle.cpp
+    .text 0x00206fb0 0x00206fee
+src/hud/score_panel_step.cpp
+    .text 0x00206ff0 0x00207e18
+    .data 0x00438ad4 0x00438b3c
+src/hud/score_panel_draw.cpp
+    .text 0x00207e20 0x0020995f
+    .rdata 0x003e9f0c 0x003e9f10
+    .data 0x0045a9fc 0x0045aa00
+    .data 0x00c0eb74 0x00c0eb7c
+src/hud/score_mark.cpp
+    .text 0x00209960 0x002099e5
+src/menu/map_view.cpp
+    .text 0x002099f0 0x0020a6f5
+    .data 0x00438b40 0x00439fec
+    .data 0x008db790 0x008db7a0
+src/menu/menu_backdrop.cpp
+    .text 0x0020a700 0x0020c5ed
+    .rdata 0x0040d358 0x0040d360
+    .rdata 0x0040fbd0 0x0040fbe7
+    .data 0x00439fec 0x0043a034
+    .data 0x008db7a0 0x008db83c
+    .data 0x008db840 0x008db87c
+    .data 0x008db880 0x008db8b4
+    .data 0x008db8c0 0x008db900
+    .data 0x008db934 0x008db9c0
+    .data 0x008db9c4 0x008dba14
+    .data 0x00bce004 0x00bce008
+    .data 0x00d6a7cc 0x00d6a7d4
+    .data 0x00d6a80c 0x00d6a814
+    .data 0x00d6aaa8 0x00d6aaaa
+    .data 0x00d6abec 0x00d6abee
+src/menu/tabs.cpp
+    .text 0x0020c5f0 0x0020d618
+    .data 0x0043a034 0x0043a044
+    .data 0x008db87c 0x008db87e
+    .data 0x008db8b4 0x008db8b6
+    .data 0x008db9c0 0x008db9c2
+    .data 0x008dba14 0x008dba16
+src/menu/list_page.cpp
+    .text 0x0020d620 0x0020e269
+    .data 0x0043a0a0 0x0043a0a2
+    .data 0x008db8b8 0x008db8ba
+    .data 0x008db900 0x008db934
+src/menu/text_cards.cpp
+    .text 0x0020e270 0x0020f7c8
+    .rdata 0x003e9f20 0x003e9f5c
+src/menu/map_page.cpp
+    .text 0x0020f7d0 0x002109e2
+src/item/current.c
+    .data 0x00db5a69 0x00db5a70
+    .data 0x00db5e00 0x00db5e01
+    .data 0x00db5e2c 0x00db5e34
+src/menu/item_view.cpp
+    .text 0x002109f0 0x002122ac
+    .data 0x008db83c 0x008db83e
+src/menu/band.cpp
+    .text 0x002122b0 0x00212fbb
+    .data 0x0043a044 0x0043a050
+src/menu/list_rows.cpp
+    .text 0x00212fc0 0x00213cd3
+    .data 0x0043a0ec 0x0043a0f4
+src/menu/status.cpp
+    .text 0x00213ce0 0x00214e49
+    .data 0x00bce008 0x00bce012
+    .data 0x00d6a7a0 0x00d6a7cc
+    .data 0x00d6aac0 0x00d6aaec
+src/menu/status_counts.cpp
+    .text 0x00214e50 0x00214e73
+src/menu/collection.cpp
+    .text 0x00214e80 0x00216a44
+    .data 0x0043a050 0x0043a09e
+    .data 0x00d6a6c8 0x00d6a6cc
+    .data 0x00d6a6e0 0x00d6a70c
+    .data 0x00d6a748 0x00d6a74c
+    .data 0x00d6a760 0x00d6a78c
+    .data 0x00d6a814 0x00d6a816
+    .data 0x00d6a860 0x00d6a9ec
+    .data 0x00d6aa40 0x00d6aa6c
+    .data 0x00d6aa80 0x00d6aaa8
+    .data 0x00d6ab00 0x00d6ab2c
+    .data 0x00d6ab60 0x00d6ab78
+    .data 0x00d6ac28 0x00d6ac2c
+    .data 0x00d6ae00 0x00d6ae2c
+src/menu/item_level_up.cpp
+    .text 0x00216a50 0x00217695
+    .data 0x00d6a720 0x00d6a748
+    .data 0x00d6a7e0 0x00d6a80c
+    .data 0x00d6a820 0x00d6a848
+    .data 0x00d6aa00 0x00d6aa2c
+    .data 0x00d6ab80 0x00d6abac
+    .data 0x00d6abc0 0x00d6abec
+    .data 0x00d6ac00 0x00d6ac28
+    .data 0x00d6ac40 0x00d6adf8
+    .data 0x00d6ae40 0x00d6ae6c
+src/menu/mission_end.cpp
+    .text 0x002176a0 0x00218d03
+    .rdata 0x003e9f60 0x003ea0f0
+    .rdata 0x0040fbe8 0x0040fbf7
+    .data 0x0043a0f4 0x0043a104
+    .data 0x0045aa00 0x0045aa58
+    .data 0x00bce014 0x00bce018
+    .data 0x00c0eb7c 0x00c0eb7e
+src/ui/item_slots.cpp
+    .text 0x00218d10 0x00219ce8
+    .data 0x0043a104 0x0043b2c8
+    .data 0x008dba20 0x008dbaa0
+    .data 0x008de3e8 0x008de408
+src/ui/key_slots.cpp
+    .text 0x00219cf0 0x0021a952
+    .data 0x0043b2c8 0x0043b460
+    .data 0x008dba18 0x008dba20
+    .data 0x008dbaa0 0x008dbb28
+    .data 0x008de3d8 0x008de3e8
+src/ui/image_bank.cpp
+    .text 0x0021a960 0x0021ac19
+    .data 0x008dbb28 0x008de3d8
+src/menu/options_draw.cpp
+    .text 0x0021ac20 0x0021c37c
+    .data 0x0043b460 0x0043b470
+    .data 0x0043b47c 0x0043b486
+    .data 0x008de408 0x008de498
+    .data 0x008de4cc 0x008de550
+    .data 0x00bce018 0x00bce028
+src/menu/options_pages.cpp
+    .text 0x0021c380 0x00220a5a
+    .rdata 0x0040fbf8 0x0040fc2e
+    .data 0x0043b470 0x0043b47c
+    .data 0x0043b488 0x0043b48e
+    .data 0x008de498 0x008de4cc
+    .data 0x00bce028 0x00bce030
+src/menu/caption_step.cpp
+    .text 0x00220a60 0x00220c67
+src/menu/gauge.cpp
+    .text 0x00220c70 0x00221032
+src/ui/draw_list.cpp
+    .text 0x00221040 0x0022317a
+    .text 0x00379f10 0x00379f3a
+    .text 0x00379f60 0x00379fab
+    .text 0x0037a080 0x0037a0a0
+    .text 0x0037a3f0 0x0037a415
+    .data 0x0043b490 0x0043b494
+    .data 0x0043b498 0x0043b4a0
+    .data 0x0043b4c0 0x0043b4c8
+    .data 0x008de550 0x008f7e28
+    .data 0x00c0cf10 0x00c0cf1c
+src/ui/script.cpp
+    .text 0x00223180 0x00223760
+    .rdata 0x003ea0f0 0x003ec064
+    .data 0x008f7e28 0x008f8028
+src/ui/script_draw.cpp
+    .text 0x00223760 0x0022378b
+src/menu/shop_screen.cpp
+    .text 0x00223790 0x00227282
+    .rdata 0x0040fc54 0x0040fc5e
+    .data 0x0043b4c8 0x0043b4cc
+    .data 0x008f8028 0x008f8562
+    .data 0x008f8568 0x008f85a0
+    .data 0x00bce034 0x00bce038
+src/menu/saves_screen.cpp
+    .text 0x00227290 0x00229858
+    .data 0x0043b4d0 0x0043b5f0
+    .data 0x0043b608 0x0043b60c
+    .data 0x008f85a4 0x008f85d0
+    .data 0x008f85d4 0x008f862a
+    .data 0x008f946c 0x008f9484
+    .data 0x00bce038 0x00bce03c
+src/menu/saves_steps.cpp
+    .text 0x00229860 0x00229b76
+    .data 0x008f85d0 0x008f85d2
+    .data 0x008f9440 0x008f9442
+src/menu/save_pictures.cpp
+    .text 0x00229b80 0x0022a27c
+src/menu/save_texts.cpp
+    .text 0x0022a280 0x0022ad4b
+    .rdata 0x0040fc60 0x0040fc74
+    .data 0x0043b5f0 0x0043b608
+src/menu/save_rows.cpp
+    .text 0x0022ad50 0x0022b334
+src/menu/backdrop.cpp
+    .text 0x0022b340 0x0022d24b
+    .text 0x0037a0a0 0x0037a0aa
+    .data 0x0043b610 0x0043b6c0
+    .data 0x0045a7c8 0x0045a810
+    .data 0x0045aab0 0x0045aae8
+    .data 0x00c0cf20 0x00c0d040
+    .data 0x00c0eb80 0x00c0eb8e
+    .data 0x00c0ebe8 0x00c0ebf0
+src/online/screen_draw.cpp
+    .text 0x0022d250 0x0023097f
+    .rdata 0x004101dc 0x004101f5
+    .data 0x0043b6c0 0x0043b6e0
+    .data 0x008f9484 0x008f9492
+    .data 0x008f94c8 0x008f94d4
+    .data 0x008f94ec 0x008f9510
+    .data 0x00bce03c 0x00bce040
+src/online/rank_rows.cpp
+    .text 0x00230980 0x002311c3
+    .data 0x0043b6e0 0x0043b6e8
+src/ui/text_box.cpp
+    .text 0x002311d0 0x00232e6c
+    .rdata 0x004101f8 0x0041020a
+    .data 0x00434458 0x00435998
+    .data 0x008f9510 0x008fad70
+    .data 0x008fad74 0x008fadc4
+    .data 0x00bce04c 0x00bce055
+src/stage/set/boff.cpp
+    .text 0x00232e70 0x002350a9
+    .data 0x0043b710 0x0043bc04
+    .data 0x008fadd0 0x008fade6
+    .data 0x00bce055 0x00bce360
+src/stage/set/cave.cpp
+    .text 0x002350b0 0x00237d1a
+    .data 0x0043bc04 0x0043c9ac
+    .data 0x0045aae8 0x0045ab80
+    .data 0x008fade8 0x008fae24
+    .data 0x008fae28 0x008fae2c
+    .data 0x00bce360 0x00bce379
+    .data 0x00c0eb90 0x00c0eb94
+src/stage/set/cave_jets.cpp
+    .text 0x00237d20 0x00239740
+    .data 0x0043c9b0 0x0043cc30
+src/render/z_bias.cpp
+    .text 0x00239740 0x00239814
+    .data 0x008fae24 0x008fae28
+src/stage/set/cave_02_04.cpp
+    .text 0x00239820 0x0023ae9b
+    .data 0x0043cc30 0x0043cce8
+    .data 0x00bce37c 0x00bce380
+src/stage/set/cave_99.cpp
+    .text 0x0023aea0 0x0024278b
+    .data 0x00bce380 0x00bce38c
+src/stage/set/church.cpp
+    .text 0x00242790 0x002432e2
+    .data 0x0043cd00 0x0043ce00
+    .data 0x008fae34 0x008fae38
+    .data 0x008fae3c 0x008fae40
+    .data 0x008fae44 0x008fae48
+    .data 0x008fbe7c 0x008fbe80
+    .data 0x008fbe8c 0x008fbe90
+    .data 0x008fbeb0 0x008fbeb4
+    .data 0x008fbed4 0x008fbed8
+    .data 0x008fbedc 0x008fbee0
+    .data 0x008fbf18 0x008fbf1c
+src/stage/set/church_keys.cpp
+    .text 0x002432f0 0x00243f9f
+    .text 0x0037a0b0 0x0037a160
+    .data 0x0043cce8 0x0043cd00
+    .data 0x0043ce00 0x0043cea0
+    .data 0x008fae48 0x008fae49
+    .data 0x008fae58 0x008fae5c
+    .data 0x008fbd68 0x008fbd7c
+    .data 0x008fbd80 0x008fbd84
+    .data 0x008fbe90 0x008fbe94
+    .data 0x008fbee0 0x008fbf04
+    .data 0x008fbf14 0x008fbf18
+    .data 0x008fbf1c 0x008fbf20
+    .data 0x008fbf30 0x008fbf34
+    .data 0x00bce38c 0x00bce390
+    .data 0x00c0d040 0x00c0d0a0
+src/stage/set/church_nodes.cpp
+    .text 0x00243fa0 0x00245038
+    .data 0x0043cea0 0x0043cee0
+    .data 0x008fbea4 0x008fbeb0
+    .data 0x008fbeb4 0x008fbed4
+    .data 0x008fbf04 0x008fbf10
+    .data 0x008fbf20 0x008fbf2c
+    .data 0x008fbf40 0x008fbf70
+    .data 0x00bce390 0x00bce394
+src/stage/set/church_03.cpp
+    .text 0x00245040 0x0024846f
+    .data 0x0043cee0 0x0043cf64
+    .data 0x008fae2c 0x008fae34
+    .data 0x008fae38 0x008fae3c
+    .data 0x008fae40 0x008fae44
+    .data 0x008fae4c 0x008fae58
+    .data 0x008fae60 0x008fbd68
+    .data 0x008fbd7c 0x008fbd80
+    .data 0x008fbd88 0x008fbe7c
+    .data 0x008fbe80 0x008fbe8c
+    .data 0x008fbe94 0x008fbea4
+    .data 0x008fbed8 0x008fbedc
+    .data 0x008fbf10 0x008fbf14
+    .data 0x008fbf2c 0x008fbf30
+    .data 0x008fbf34 0x008fbf38
+src/stage/set/hell.cpp
+    .text 0x00248470 0x00249a89
+    .data 0x0043cf64 0x0043d1a0
+    .data 0x0045ab80 0x0045b082
+    .data 0x008fbf70 0x008fbf74
+    .data 0x00bce394 0x00bce398
+src/stage/set/hori_dial.asm
+    .data 0x0043d1a0 0x0043d220
+src/stage/set/hori.cpp
+    .text 0x00249a90 0x0024b3c3
+    .rdata 0x003ec080 0x003ec094
+    .data 0x0043d220 0x0043d900
+    .data 0x008fbf74 0x008fbfb0
+    .data 0x008fc3e8 0x008fc3f4
+    .data 0x008fc3f8 0x008fc404
+    .data 0x008fd6c4 0x008fd6d0
+    .data 0x00bce398 0x00bce3ac
+src/stage/set/makai.cpp
+    .text 0x0024b3d0 0x0024d615
+    .text 0x0024dbe0 0x0024dfb6
+    .data 0x0043d900 0x0043d985
+    .data 0x0045b098 0x0045b0f6
+    .data 0x008fbfb0 0x008fbfb4
+    .data 0x008fbfc0 0x008fbfc4
+    .data 0x008fbfdc 0x008fbfe0
+    .data 0x008fbff0 0x008fc018
+    .data 0x00bce3ac 0x00bce3fc
+    .data 0x00c0eb94 0x00c0eb9c
+src/render/segment_strip.cpp
+    .text 0x0024d620 0x0024dbd4
+src/stage/set/makai_scenes.cpp
+    .text 0x0024dfc0 0x002535b9
+    .data 0x0043d990 0x0043dc90
+    .data 0x0045b084 0x0045b094
+    .data 0x00bce3fc 0x00bce400
+src/stage/set/makai_11.cpp
+    .text 0x002535c0 0x00254d6c
+    .data 0x008fbfb4 0x008fbfc0
+    .data 0x008fbfc4 0x008fbfdc
+    .data 0x008fbfe0 0x008fbff0
+    .data 0x008fc020 0x008fc054
+src/stage/set/pyramid.cpp
+    .text 0x00254d70 0x0025784d
+    .rdata 0x00415790 0x004157a4
+    .data 0x0043dc90 0x0043ddde
+    .data 0x0043dde0 0x0043de30
+    .data 0x008fc054 0x008fc214
+    .data 0x00bce400 0x00bce404
+    .data 0x00bce406 0x00bce410
+src/stage/set/rail.cpp
+    .text 0x00257850 0x00257a45
+    .data 0x0045b0f8 0x0045b48a
+src/stage/set/rail_frame.cpp
+    .text 0x00257a50 0x00257ae9
+src/stage/set/rail_nodes.cpp
+    .text 0x00257af0 0x00258484
+    .text 0x00258850 0x002598aa
+    .data 0x0043de50 0x0043e0f0
+    .data 0x008fc214 0x008fc228
+    .data 0x008fc230 0x008fc278
+    .data 0x00bce424 0x00bce42c
+src/render/billboard.cpp
+    .text 0x00258490 0x0025884f
+src/stage/set/rail_13.cpp
+    .text 0x002598b0 0x0025aca0
+    .data 0x0043e0f0 0x0043e110
+    .data 0x00bce418 0x00bce421
+src/stage/set/rm_rail.cpp
+    .text 0x0025aca0 0x0025e21a
+    .data 0x0043de30 0x0043de48
+    .data 0x0043e110 0x0043e23c
+    .data 0x008fc228 0x008fc22c
+src/stage/set/ssato.cpp
+    .text 0x0025e220 0x002602e9
+    .data 0x0043e23c 0x0043ea34
+    .data 0x008fc2a0 0x008fc2cc
+    .data 0x00bce42c 0x00bce434
+src/file/loaded.c
+    .data 0x00db98a0 0x00db9ac0
+src/input/commons.c
+    .data 0x00d219a0 0x00d21bf8
+    .data 0x00db932e 0x00db9330
+src/stage/set/stadium.cpp
+    .text 0x002602f0 0x00263372
+    .data 0x0043ea34 0x0043eba4
+    .data 0x0045b48c 0x0045b4ae
+    .data 0x008fc2d0 0x008fc304
+    .data 0x00bce440 0x00bce664
+src/stage/set/rm_tailon_a_03.cpp
+    .text 0x00263380 0x002641a3
+    .data 0x0043eba8 0x0043ecc8
+    .data 0x00bce670 0x00bce700
+src/stage/set/suiro.cpp
+    .text 0x002641b0 0x002658c8
+    .data 0x0043ecc8 0x0043fb0c
+    .data 0x008fc304 0x008fc310
+    .data 0x00bce700 0x00bce718
+src/stage/set/tailon_a.cpp
+    .text 0x002658d0 0x0026a73a
+    .data 0x0043fb3c 0x0043fd30
+    .data 0x0043fde4 0x0043ffc0
+    .data 0x0045b4b0 0x0045b570
+    .data 0x008fc310 0x008fc31c
+    .data 0x008fc320 0x008fc32c
+    .data 0x008fc3f4 0x008fc3f6
+    .data 0x008fc870 0x008fc87c
+    .data 0x008fc8d8 0x008fc8e4
+    .data 0x008fc8f8 0x008fc904
+    .data 0x008fc920 0x008fc92c
+    .data 0x008fc934 0x008fc944
+    .data 0x008fc970 0x008fc980
+    .data 0x008fc9b8 0x008fc9bc
+    .data 0x008fca70 0x008fca7c
+    .data 0x008fca8c 0x008fca90
+    .data 0x008fca9c 0x008fcaa4
+    .data 0x008fcae0 0x008fcb0c
+    .data 0x008fd6d0 0x008fd730
+    .data 0x008fd770 0x008fd7f0
+    .data 0x008fd978 0x008fd988
+src/stage/set/tailon_a_pulses.cpp
+    .text 0x0026a740 0x0026c6d6
+    .data 0x0043ffc0 0x00440590
+    .data 0x008fc330 0x008fc370
+    .data 0x008fc37c 0x008fc3a5
+    .data 0x008fc8a4 0x008fc8d8
+    .data 0x008fc904 0x008fc914
+    .data 0x008fc9e8 0x008fca70
+    .data 0x008fcb1c 0x008fcb3e
+    .data 0x008fd800 0x008fd868
+src/stage/set/tailon_a_scenes.cpp
+    .text 0x0026c6e0 0x0026ec3a
+    .data 0x0043fb0c 0x0043fb3c
+    .data 0x0043fd30 0x0043fde4
+    .data 0x00440590 0x00440750
+    .data 0x008fc31c 0x008fc320
+    .data 0x008fc370 0x008fc37c
+    .data 0x008fc3f6 0x008fc3f7
+    .data 0x008fc8e4 0x008fc8e8
+    .data 0x008fc914 0x008fc920
+    .data 0x008fc92c 0x008fc934
+    .data 0x008fc968 0x008fc970
+    .data 0x008fc9c0 0x008fc9dc
+    .data 0x008fca7c 0x008fca80
+    .data 0x008fca88 0x008fca8c
+    .data 0x008fcb0c 0x008fcb1c
+    .data 0x008fcb7c 0x008fd300
+    .data 0x008fd6c0 0x008fd6c4
+    .data 0x008fd868 0x008fd910
+src/stage/set/tailon_a_orbiters.cpp
+    .text 0x0026ec40 0x00273487
+    .data 0x00440750 0x00440870
+    .data 0x008fc3ac 0x008fc3e8
+    .data 0x008fc410 0x008fc870
+    .data 0x008fc8ec 0x008fc8f8
+    .data 0x008fc9e0 0x008fc9e8
+    .data 0x008fca84 0x008fca88
+    .data 0x008fca90 0x008fca9c
+    .data 0x008fcaa4 0x008fcae0
+    .data 0x008fcb40 0x008fcb7c
+    .data 0x008fd300 0x008fd6c0
+    .data 0x00bce718 0x00bce720
+src/stage/set/tailon_a_rooms.cpp
+    .text 0x00273490 0x00276f3e
+    .data 0x008fc3a8 0x008fc3ac
+    .data 0x008fc87c 0x008fc8a4
+    .data 0x008fc8e8 0x008fc8ec
+    .data 0x008fc944 0x008fc968
+    .data 0x008fc980 0x008fc9b8
+    .data 0x008fca80 0x008fca84
+    .data 0x008fd730 0x008fd764
+    .data 0x008fd7f0 0x008fd800
+    .data 0x008fd910 0x008fd978
+src/stage/set/tailon_b.cpp
+    .text 0x00276f40 0x00279ff5
+    .data 0x00440870 0x00440ea0
+    .data 0x004410e0 0x00441274
+    .data 0x008fea70 0x008feaac
+    .data 0x008feb00 0x008feb40
+    .data 0x00900310 0x00900314
+    .data 0x00900318 0x0090031c
+    .data 0x009004ac 0x009004b0
+    .data 0x009004b4 0x009004d4
+    .data 0x00900590 0x00900598
+    .data 0x009005ac 0x009005b0
+    .data 0x009005b4 0x009005f0
+    .data 0x00900a18 0x00900a98
+    .data 0x00900ad0 0x00900ae4
+    .data 0x00900af4 0x00900af8
+    .data 0x00900b00 0x00900b5c
+    .data 0x00901364 0x0090136c
+    .data 0x0090138c 0x00901394
+src/stage/set/tailon_b_drifters.cpp
+    .text 0x0027a000 0x0027d2f8
+    .data 0x00440ea0 0x004410e0
+    .data 0x008feb40 0x008ff1d4
+    .data 0x00900314 0x00900318
+    .data 0x009004a8 0x009004ac
+    .data 0x0090058c 0x00900590
+    .data 0x009005a8 0x009005ac
+    .data 0x009005b0 0x009005b4
+    .data 0x009005f0 0x00900888
+    .data 0x00900940 0x00900a08
+    .data 0x00900a14 0x00900a18
+    .data 0x00900af0 0x00900af4
+    .data 0x00900af8 0x00900afc
+    .data 0x00900b60 0x00901364
+src/stage/set/tailon_b_nodes.cpp
+    .text 0x0027d300 0x00280bb3
+    .data 0x00441280 0x00441364
+    .data 0x008fd990 0x008fea70
+    .data 0x008feab0 0x008feb00
+    .data 0x008ff1e0 0x008ff5a0
+    .data 0x009002c0 0x00900310
+    .data 0x0090031c 0x009004a8
+    .data 0x009004b0 0x009004b4
+    .data 0x009004d8 0x0090058c
+    .data 0x00900598 0x009005a8
+    .data 0x00900888 0x0090093c
+    .data 0x00900a08 0x00900a14
+    .data 0x00900aa0 0x00900ad0
+    .data 0x00900ae4 0x00900af0
+    .data 0x0090136c 0x0090138c
+    .data 0x009013a0 0x00901760
+    .data 0x00bce720 0x00bce724
+src/stage/set/tomb.cpp
+    .text 0x00280bc0 0x002813d0
+    .data 0x00441434 0x00441452
+    .data 0x00441468 0x004414b1
+    .data 0x0045b570 0x0045b590
+    .data 0x00903560 0x0090357c
+    .data 0x009047c8 0x009047cc
+    .data 0x00904b00 0x00904b0c
+    .data 0x00904b20 0x00904b28
+    .data 0x00904bc8 0x00904bcc
+    .data 0x009053ec 0x009053f0
+    .data 0x00907a0c 0x00907a0d
+    .data 0x00bce724 0x00bce746
+src/stage/set/tomb_spores.cpp
+    .text 0x002813d0 0x00283476
+    .text 0x002836f0 0x00283711
+    .data 0x00441364 0x004413dc
+    .data 0x00441454 0x00441468
+    .data 0x004414b4 0x004414c4
+    .data 0x00903580 0x00903e50
+    .data 0x00904738 0x009047c4
+    .data 0x00905474 0x00905478
+    .data 0x00907a04 0x00907a06
+src/render/camera_plane.cpp
+    .text 0x00283480 0x002836e3
+src/stage/set/tomb_12.cpp
+    .text 0x00283720 0x00284a54
+    .data 0x004413e0 0x00441434
+    .data 0x00905370 0x009053ec
+    .data 0x0090547c 0x00905480
+    .data 0x00907a10 0x00907a14
+src/stage/set/tomb_shadows.cpp
+    .text 0x00284a60 0x002855b5
+    .data 0x00904170 0x00904178
+    .data 0x009047c4 0x009047c8
+    .data 0x00904b10 0x00904b20
+    .data 0x00904be0 0x00904be4
+    .data 0x009053f4 0x009053f8
+    .data 0x00907a08 0x00907a0c
+src/stage/set/tomb_01.cpp
+    .text 0x002855c0 0x002865e6
+    .rdata 0x003ec098 0x003ec10c
+    .data 0x00901760 0x00903560
+    .data 0x00907a18 0x00907bf8
+src/stage/set/tomb_wisps.cpp
+    .text 0x002865f0 0x00288aa3
+    .data 0x004414c4 0x00441500
+    .data 0x00441520 0x00441534
+    .data 0x00903e50 0x00904170
+    .data 0x00904180 0x00904734
+    .data 0x009047cc 0x00904af8
+    .data 0x00904b28 0x00904bc8
+    .data 0x009053f0 0x009053f4
+    .data 0x009053f8 0x00905474
+    .data 0x00905478 0x0090547c
+    .data 0x00905480 0x00907a04
+    .data 0x00907bf8 0x00907bfc
+src/stage/set/rm_tomb_01.cpp
+    .text 0x00288ab0 0x0028a431
+src/stage/set/tomb_wisps_steered.cpp
+    .text 0x0028a440 0x0028c42f
+    .data 0x00441500 0x00441520
+src/stage/set/tomb_wisps_drift.cpp
+    .text 0x0028c430 0x0028f4a9
+    .data 0x00441540 0x00441560
+    .data 0x00904bf0 0x00905370
+src/stage/set/tomb_stages.cpp
+    .text 0x0028f4b0 0x002907d7
+    .data 0x00441560 0x00441d60
+    .data 0x00904af8 0x00904afc
+    .data 0x00904bcc 0x00904be0
+src/stage/set/tower.cpp
+    .text 0x002907e0 0x002908bd
+src/stage/set/tower_spawns.cpp
+    .text 0x002908c0 0x00291f18
+    .data 0x00441d60 0x00442050
+    .data 0x0045b590 0x0045b600
+    .data 0x00907c00 0x00907c70
+    .data 0x00bce748 0x00bce754
+src/stage/set/yasiki.cpp
+    .text 0x00291f20 0x00293aef
+    .data 0x0042b320 0x0042bb9c
+    .data 0x00442050 0x004423e0
+    .data 0x00907c70 0x00907ce0
+    .data 0x00c0eb9c 0x00c0eba0
+src/stage/set/yasiki_00.cpp
+    .text 0x00293af0 0x00295a70
+    .text 0x0037a160 0x0037a1dd
+    .rdata 0x003ec120 0x003ec1a0
+    .data 0x004423e0 0x00442460
+    .data 0x00c0d0a0 0x00c0e9a0
+src/stage/set/zeppelin.cpp
+    .text 0x00295a70 0x00297115
+    .data 0x00442460 0x00442948
+    .data 0x00907ce0 0x009084f4
+    .data 0x00bce754 0x00bce774
+src/model/stage_mesh.cpp
+    .text 0x00297120 0x0029724c
+    .text 0x002984f0 0x0029887c
+src/stage/dispatch.cpp
+    .text 0x00297250 0x00297f73
+    .data 0x00442a38 0x00444f00
+    .data 0x00bce774 0x00bce775
+    .data 0x00d6a140 0x00d6a6c8
+src/stage/push.cpp
+    .text 0x00297f80 0x002984e9
+    .data 0x0045b600 0x0045b640
+    .data 0x00c0eba0 0x00c0ebac
+src/model/node_slot.cpp
+    .text 0x00298880 0x00298974
+    .data 0x009084f8 0x00909cf8
+src/shadow/projector.cpp
+    .text 0x00298980 0x00298af0
+src/stage/zone.cpp
+    .text 0x00298af0 0x002992ac
+src/stage/block.cpp
+    .text 0x002992b0 0x002999ec
+src/stage/block_emitter.cpp
+    .text 0x002999f0 0x0029a99b
+src/stage/block_distortion.cpp
+    .text 0x0029a9a0 0x0029c410
+    .data 0x00442948 0x00442a38
+    .data 0x0045b640 0x0045b6d8
+src/stage/block_attach.cpp
+    .text 0x0029c410 0x0029c9ed
+src/object/command.cpp
+    .text 0x0029c9f0 0x0029d9cb
+    .data 0x00444f00 0x00444f10
+    .data 0x00909d00 0x00909d20
+src/object/part_drive.cpp
+    .text 0x0029d9d0 0x0029e8af
+    .data 0x00444f10 0x00444f48
+    .data 0x00909d20 0x00909d24
+src/object/queue.cpp
+    .text 0x0029e8b0 0x0029f097
+    .data 0x00444f50 0x00445280
+    .data 0x00909d24 0x00909d28
+src/object/queue_skinned.cpp
+    .text 0x0029f0a0 0x0029f0b3
+src/object/feature.cpp
+    .text 0x0029f0c0 0x0029f88b
+    .data 0x00445280 0x004458bc
+src/object/part_commands.cpp
+    .text 0x0029f890 0x002a0d68
+    .data 0x004458c0 0x004459e8
+src/object/part_steps.cpp
+    .text 0x002a0d70 0x002a4d82
+    .data 0x004459f0 0x00445c20
+    .data 0x00909d28 0x00909e50
+    .data 0x00bce780 0x00bce7a0
+src/object/drive.cpp
+    .text 0x002a4d90 0x002a7274
+    .data 0x00445c20 0x00445d60
+    .data 0x00909e50 0x00914860
+    .data 0x00bce7a0 0x00be90b0
+src/object/range.cpp
+    .text 0x002a7280 0x002a833e
+src/debris/set.cpp
+    .text 0x002a8340 0x002a899b
+    .data 0x00445d60 0x00445ed0
+    .data 0x00be90c0 0x00bfb1c0
+src/debris/spin.cpp
+    .text 0x002a89a0 0x002a8be3
+src/debris/kinds_0_4.cpp
+    .text 0x002a8bf0 0x002aa71e
+src/debris/kinds_5_9.cpp
+    .text 0x002aa720 0x002adfe0
+    .text 0x0037a1e0 0x0037a211
+    .data 0x00c0e9a0 0x00c0e9a8
+src/debris/topple.cpp
+    .text 0x002adfe0 0x002afd7b
+src/debris/kinds_12_14.cpp
+    .text 0x002afd80 0x002b2164
+    .data 0x00bfb1c0 0x00bfb1d0
+src/debris/flat.cpp
+    .text 0x002b2170 0x002b3650
+src/debris/kinds_16_18.cpp
+    .text 0x002b3650 0x002b51d0
+src/debris/kinds_19_20.cpp
+    .text 0x002b51d0 0x002b6af4
+    .data 0x00bfb1d0 0x00bfb1d8
+src/object/channel_fade.cpp
+    .text 0x002b6b00 0x002b6c9c
+src/debris/kinds_21_22.cpp
+    .text 0x002b6ca0 0x002b7005
+src/object/mesh_set.cpp
+    .text 0x002b7010 0x002b8f03
+    .data 0x00445ed0 0x00445ee0
+    .data 0x00bfb1e0 0x00c052e0
+src/object/feature_skip.cpp
+    .text 0x002b8f10 0x002b8f48
+src/object/drift.cpp
+    .text 0x002b8f50 0x002b9d1a
+    .data 0x00445ee0 0x00445f70
+    .data 0x00914860 0x00914870
+src/object/drift_points.cpp
+    .text 0x002b9d20 0x002b9e7a
+src/object/mesh_features.cpp
+    .text 0x002b9e80 0x002bac89
+    .data 0x00445f70 0x00445fbc
+    .data 0x00914870 0x0091494c
+src/object/echo.cpp
+    .text 0x002bac90 0x002bb81e
+    .data 0x00445fbc 0x00446010
+    .data 0x00c052f0 0x00c058f8
+src/object/lights.cpp
+    .text 0x002bb820 0x002bc292
+    .data 0x00c058f8 0x00c05ab8
+src/object/bursts.cpp
+    .text 0x002bc2a0 0x002befc8
+    .text 0x0037a220 0x0037a2c6
+    .rdata 0x003ec1f0 0x003ec240
+    .rdata 0x003ec24c 0x003ec268
+    .data 0x00446010 0x00446154
+    .data 0x0045b6d8 0x0045b6e0
+    .data 0x0091494c 0x00917f50
+    .data 0x00c0e9a8 0x00c0e9f4
+src/object/swarm.cpp
+    .text 0x002befd0 0x002c0548
+    .data 0x00446154 0x00446170
+src/object/spread.cpp
+    .text 0x002c0550 0x002c1aba
+    .data 0x00917f50 0x00917fb0
+src/object/attachments.cpp
+    .text 0x002c1ac0 0x002c2b9b
+    .text 0x0037a2d0 0x0037a301
+    .rdata 0x003ec268 0x003ec284
+    .data 0x00446170 0x004461d0
+    .data 0x0045a8e0 0x0045a8f0
+    .data 0x00917fb0 0x00918178
+src/object/timeline.cpp
+    .text 0x002c2ba0 0x002c60ab
+    .rdata 0x003ec284 0x003ec330
+    .data 0x004461d0 0x004461f2
+    .data 0x00918178 0x009184bc
+src/object/elevator_gate.cpp
+    .text 0x002c60b0 0x002c6e6a
+    .data 0x009184c0 0x00918610
+src/object/part_face_camera.cpp
+    .text 0x002c6e70 0x002c71c2
+    .data 0x0045b6e0 0x0045b6e4
+src/object/hit_zones.cpp
+    .text 0x002c71d0 0x002c75b7
+    .text 0x0037a310 0x0037a39a
+    .rdata 0x003ec3d8 0x003ec400
+    .data 0x004461f2 0x00446220
+    .data 0x00c0e9f4 0x00c0ea12
+src/object/drive_kinds.cpp
+    .text 0x002c75c0 0x002cafee
+    .data 0x00446230 0x004463d0
+    .data 0x00918610 0x00918a18
+    .data 0x00c05ab8 0x00c05e00
+src/object/rules.cpp
+    .text 0x002caff0 0x002cb07c
+src/object/update.cpp
+    .text 0x002cb080 0x002cc5f5
+    .data 0x00918a18 0x00918b18
+src/object/state.cpp
+    .text 0x002cc600 0x002ccd05
+src/object/object.cpp
+    .text 0x002ccd10 0x002cd948
+    .data 0x00918b18 0x00918c20
+    .data 0x00db92c0 0x00db9320
+src/math/orthonormalize.cpp
+    .text 0x002cd950 0x002cd9eb
+src/object/part_nearest.cpp
+    .text 0x002cd9f0 0x002cdbbb
+src/object/link.cpp
+    .text 0x002cdbc0 0x002cf87e
+src/event/conditions.cpp
+    .text 0x002cf880 0x002d0ea2
+    .data 0x00946534 0x00946535
+    .data 0x009465c4 0x009465c5
+    .data 0x00d52cf0 0x00d52cf4
+    .data 0x00d53320 0x00d69f20
+src/event/condition_units.cpp
+    .text 0x002d0eb0 0x002d2ea3
+    .data 0x00d52ce0 0x00d52ce4
+    .data 0x00d6a10a 0x00d6a10b
+src/event/condition_player.cpp
+    .text 0x002d2eb0 0x002d3f80
+src/event/condition_world.cpp
+    .text 0x002d3f80 0x002d458c
+    .data 0x00d52ce8 0x00d52cec
+src/event/actions.cpp
+    .text 0x002d4590 0x002d8f33
+    .data 0x0091b820 0x0091e230
+    .data 0x00928180 0x00928181
+    .data 0x009283b1 0x00928438
+    .data 0x009284c0 0x0092ecc0
+    .data 0x00c05e00 0x00c05e04
+    .data 0x00d52b36 0x00d52b37
+    .data 0x00d52f40 0x00d52f4c
+    .data 0x00d532e0 0x00d532e7
+    .data 0x00d69f40 0x00d69f44
+    .data 0x00d69f48 0x00d69f4d
+    .data 0x00d69f54 0x00d69f55
+    .data 0x00d6a100 0x00d6a101
+    .data 0x00d6a115 0x00d6a116
+    .data 0x00d6a124 0x00d6a125
+src/event/template.cpp
+    .text 0x002d8f40 0x002db5fa
+    .text 0x002defe0 0x002df1ee
+    .data 0x00928290 0x00928390
+    .data 0x00d532f2 0x00d532f3
+src/event/action_map.cpp
+    .text 0x002db600 0x002dc56e
+    .data 0x0042cc80 0x0042cc9c
+    .data 0x00920a30 0x00920a90
+    .data 0x00928181 0x00928182
+    .data 0x0092ecc0 0x009464c0
+    .data 0x00bcdec4 0x00bcdec8
+    .data 0x00d69f60 0x00d69f64
+src/event/action_camera.cpp
+    .text 0x002dc570 0x002dded6
+src/event/action_sound.cpp
+    .text 0x002ddee0 0x002de1f1
+    .text 0x002ebfc0 0x002ebff2
+    .data 0x00d52b34 0x00d52b35
+    .data 0x00d52f2e 0x00d52f2f
+src/event/action_player.cpp
+    .text 0x002de200 0x002de80b
+src/event/action_play.cpp
+    .text 0x002de810 0x002defd8
+    .rdata 0x00410444 0x00410451
+    .data 0x00924d20 0x00924d80
+    .data 0x00db9894 0x00db9895
+src/text/section.cpp
+    .text 0x002df1f0 0x002df2e4
+    .data 0x00918c20 0x0091ac20
+src/event/run.cpp
+    .text 0x002df2f0 0x002df58e
+    .data 0x007f1b12 0x007f1b13
+    .data 0x009464e8 0x009464f8
+    .data 0x00d6a11e 0x00d6a11f
+src/map/task.cpp
+    .text 0x002df590 0x002e0308
+    .text 0x002e1c80 0x002e1dd6
+    .data 0x00428248 0x004282c8
+    .data 0x00d52b3c 0x00d52b3d
+    .data 0x00d52f2d 0x00d52f2e
+    .data 0x00d69f20 0x00d69f28
+    .data 0x00d69f50 0x00d69f54
+    .data 0x00d6a108 0x00d6a10a
+src/map/play.cpp
+    .text 0x002e0310 0x002e06d4
+    .text 0x002e1ba0 0x002e1c76
+    .text 0x002e1de0 0x002e2082
+    .text 0x002ee1c0 0x002ee241
+    .text 0x002fb240 0x002fb434
+    .text 0x002fc360 0x002fc3b1
+    .data 0x00d52e04 0x00d52e06
+    .data 0x00d52f24 0x00d52f28
+    .data 0x00d52f30 0x00d52f34
+src/map/end.cpp
+    .text 0x002e06e0 0x002e1b95
+    .text 0x002fe4c0 0x002fe4de
+    .data 0x004463dc 0x00446ba8
+    .data 0x00c0cf00 0x00c0cf10
+    .data 0x00d532ef 0x00d532f0
+src/map/start.cpp
+    .text 0x002e2090 0x002e23cb
+src/map/room.cpp
+    .text 0x002e23d0 0x002e478d
+    .text 0x002e79d0 0x002e7c9e
+    .text 0x002e7d10 0x002e869d
+    .data 0x0091ac20 0x0091b820
+    .data 0x00920d20 0x00924d20
+    .data 0x00924d80 0x00928180
+    .data 0x00928188 0x0092828b
+    .data 0x00928390 0x009283b1
+    .data 0x00928438 0x009284b8
+    .data 0x009464c0 0x009464c1
+    .data 0x00d52e03 0x00d52e04
+    .data 0x00d52f20 0x00d52f21
+    .data 0x00d6a11d 0x00d6a11e
+    .data 0x00db9c6b 0x00db9c6d
+src/map/placement.cpp
+    .text 0x002e4790 0x002e5b7f
+src/map/camera_area.cpp
+    .text 0x002e5b80 0x002e73c9
+    .text 0x002eb430 0x002eb442
+    .data 0x00920ca0 0x00920d18
+    .data 0x00d69f55 0x00d69f56
+    .data 0x00d6a10c 0x00d6a110
+    .data 0x00d6a118 0x00d6a11c
+src/map/music.cpp
+    .text 0x002e73d0 0x002e79cf
+src/map/room_query.cpp
+    .text 0x002e7ca0 0x002e7d09
+    .text 0x002e8760 0x002ea5d2
+    .text 0x002ea920 0x002ea936
+src/map/room_frame.cpp
+    .text 0x002e86a0 0x002e875b
+src/unit/bind.cpp
+    .text 0x002ea5e0 0x002ea91d
+src/unit/release.cpp
+    .text 0x002ea940 0x002ea9a2
+src/file/map_relocate.cpp
+    .text 0x002ea9b0 0x002eaa18
+src/character/player_slots.cpp
+    .text 0x002eaa20 0x002ead01
+src/map/suspend.cpp
+    .text 0x002ead10 0x002eae96
+    .text 0x002fd820 0x002fe0d5
+    .text 0x002fe460 0x002fe4be
+    .data 0x0094bfd0 0x0094c000
+    .data 0x00d52e00 0x00d52e01
+src/unit/remove_all.cpp
+    .text 0x002eaea0 0x002eb061
+src/character/drops.cpp
+    .text 0x002eb070 0x002eb427
+    .data 0x00d52f60 0x00d532e0
+src/map/stage_row.cpp
+    .text 0x002eb450 0x002eb47b
+src/map/data.cpp
+    .text 0x002eb480 0x002eb52b
+    .text 0x002ec050 0x002ec098
+    .text 0x002edf60 0x002ee006
+    .text 0x002fa5d0 0x002fa665
+    .text 0x002fb900 0x002fb991
+    .text 0x002fc8a0 0x002fca6f
+    .data 0x0044751c 0x00447520
+    .data 0x00d52b24 0x00d52b28
+    .data 0x00d52b30 0x00d52b34
+src/character/player_enabled.cpp
+    .text 0x002eb530 0x002eb575
+src/game/score_rank.cpp
+    .text 0x002eb580 0x002eb66c
+src/game/score.cpp
+    .text 0x002eb670 0x002ebf82
+    .data 0x00d532ec 0x00d532ee
+src/unit/tables_clear.cpp
+    .text 0x002ebf90 0x002ebfba
+src/character/player_down.cpp
+    .text 0x002ec000 0x002ec045
+src/game/mission_bonus.cpp
+    .text 0x002ec0a0 0x002ec1bd
+src/game/play_begin.cpp
+    .text 0x002ec1c0 0x002ec4aa
+    .data 0x00446e30 0x00446eed
+src/game/play_new.cpp
+    .text 0x002ec4b0 0x002ec6fb
+src/file/load_queue.c
+    .data 0x00da4fe0 0x00da5044
+    .data 0x00da5060 0x00db13e4
+    .data 0x00db33e0 0x00db53e4
+    .data 0x00db5400 0x00db5a04
+    .data 0x00db5a20 0x00db5a44
+src/character/moving.c
+    .data 0x00da28e8 0x00da28ea
+src/menu/level_state.c
+    .data 0x00da2904 0x00da2908
+    .data 0x00da2d20 0x00da2d22
+    .data 0x00da3aa0 0x00da3aa2
+    .data 0x00da41c0 0x00da4230
+src/menu/map_view_state.c
+    .data 0x00d6ae80 0x00d6aee8
+src/hud/levels.c
+    .data 0x00d6af04 0x00d6af18
+src/lighting/blocks.c
+    .data 0x00d7d2e0 0x00d7d444
+    .data 0x00d7d460 0x00d7d4b4
+src/game/play_reset.cpp
+    .text 0x002ec700 0x002ed0d5
+    .data 0x00446cc8 0x00446da0
+    .data 0x00d52b35 0x00d52b36
+    .data 0x00d52b4c 0x00d52b54
+    .data 0x00d52ce4 0x00d52ce5
+    .data 0x00d52cec 0x00d52ced
+    .data 0x00d52e01 0x00d52e02
+    .data 0x00d52f21 0x00d52f22
+    .data 0x00d52f28 0x00d52f2d
+    .data 0x00d532ea 0x00d532eb
+    .data 0x00d532ee 0x00d532ef
+    .data 0x00d532f0 0x00d532f2
+    .data 0x00d532f4 0x00d532f8
+    .data 0x00d532fc 0x00d53302
+    .data 0x00d69f30 0x00d69f40
+    .data 0x00d69f58 0x00d69f5d
+    .data 0x00d69f66 0x00d69f67
+    .data 0x00d6a107 0x00d6a108
+    .data 0x00d6a114 0x00d6a115
+    .data 0x00d6a11c 0x00d6a11d
+    .data 0x00d6a11f 0x00d6a124
+    .data 0x00d6a128 0x00d6a129
+    .data 0x00d7d2a8 0x00d7d2a9
+src/game/saved_game_reset.cpp
+    .text 0x002ed0e0 0x002ed1e3
+    .data 0x007f1ca0 0x00809100
+src/map/frame.cpp
+    .text 0x002ed1f0 0x002ed283
+    .text 0x002f1370 0x002f1443
+    .text 0x002fa670 0x002fb232
+    .data 0x004b4b80 0x004b4e00
+src/map/stage_load.cpp
+    .text 0x002ed290 0x002ed93c
+    .text 0x002edba0 0x002edc47
+    .text 0x002fb9a0 0x002fbb61
+    .text 0x002fc6f0 0x002fc89b
+    .data 0x00d69f80 0x00d6a100
+src/map/load_list.cpp
+    .text 0x002ed940 0x002edb9c
+    .text 0x002edc50 0x002edf51
+    .text 0x002ee010 0x002ee1b6
+    .text 0x002fa070 0x002fa227
+    .text 0x002fa280 0x002fa5ce
+    .data 0x00d52b60 0x00d52ce0
+    .data 0x00d52d00 0x00d52e00
+src/map/stream.cpp
+    .text 0x002ee250 0x002ef3ec
+    .text 0x002f0540 0x002f0760
+    .text 0x002f0ad0 0x002f0e7d
+    .text 0x002f1060 0x002f11c6
+    .data 0x00446da0 0x00446de8
+    .data 0x009464c1 0x009464e6
+    .data 0x009464f8 0x00946534
+    .data 0x00946535 0x00946556
+    .data 0x0094656e 0x009465c4
+    .data 0x009465c5 0x009465c6
+    .data 0x009465e0 0x0094660f
+src/map/switch.cpp
+    .text 0x002ef3f0 0x002f0540
+    .text 0x002f1da0 0x002f20d8
+    .text 0x002f2230 0x002f2777
+    .data 0x00946558 0x00946564
+    .data 0x009465d0 0x009465e0
+    .data 0x00949e68 0x00949e69
+    .data 0x00d52b28 0x00d52b30
+    .data 0x00d532f8 0x00d532f9
+src/map/stream_steps.cpp
+    .text 0x002f0760 0x002f0acc
+    .text 0x002f0e80 0x002f105a
+    .text 0x002f11d0 0x002f1363
+    .text 0x002f1450 0x002f1773
+src/map/memory.cpp
+    .text 0x002f1780 0x002f19de
+src/map/load.cpp
+    .text 0x002f19e0 0x002f1d93
+    .text 0x002f20e0 0x002f2223
+    .text 0x002fbb70 0x002fbd57
+    .data 0x00446de8 0x00446e30
+src/unit/by_keys.cpp
+    .text 0x002f2780 0x002f29ae
+src/scene/snapshot.cpp
+    .text 0x002f29b0 0x002f35f0
+    .data 0x00946564 0x0094656e
+    .data 0x00946610 0x00949e68
+    .data 0x00949e70 0x0094bfd0
+src/scene/loads.cpp
+    .text 0x002f35f0 0x002f3bd2
+src/game/play_end.cpp
+    .text 0x002f3be0 0x002f3d8b
+src/map/player_start.cpp
+    .text 0x002f3d90 0x002f45a0
+src/event/load.cpp
+    .text 0x002f45a0 0x002f46f0
+    .text 0x002fc320 0x002fc35f
+src/stage/build.cpp
+    .text 0x002f46f0 0x002f625e
+    .data 0x00554e50 0x00572f40
+src/system/task_load.cpp
+    .text 0x002f6260 0x002f6341
+src/unit/place_find.cpp
+    .text 0x002f6350 0x002f64d3
+src/item/left.cpp
+    .text 0x002f64e0 0x002f653c
+    .data 0x00d52e20 0x00d52f20
+src/unit/saved.cpp
+    .text 0x002f6570 0x002f7017
+src/unit/create.cpp
+    .text 0x002f7020 0x002f823f
+src/unit/setup.cpp
+    .text 0x002f8240 0x002f90a8
+src/unit/children.cpp
+    .text 0x002f90b0 0x002f9b39
+    .data 0x0091e230 0x00920a30
+    .data 0x00920a90 0x00920ca0
+    .data 0x00d52b40 0x00d52b4c
+    .data 0x00d6a104 0x00d6a107
+src/unit/pickup.cpp
+    .text 0x002f9b40 0x002fa063
+    .data 0x00d7d2aa 0x00d7d2b0
+src/unit/remove_carried.cpp
+    .text 0x002fa230 0x002fa280
+src/map/request.cpp
+    .text 0x002fb440 0x002fb554
+    .text 0x002fb890 0x002fb8f3
+    .text 0x002fd650 0x002fd718
+    .data 0x0043b6e8 0x0043b708
+    .data 0x008fadc4 0x008fadc8
+src/map/request_screen.cpp
+    .text 0x002fb560 0x002fb884
+    .data 0x00d69f44 0x00d69f48
+src/save/player_state.cpp
+    .text 0x002fbd60 0x002fc317
+src/item/carried.cpp
+    .text 0x002fc3c0 0x002fc6e9
+src/game/chapter.cpp
+    .text 0x002fca70 0x002fce3e
+    .data 0x00446ba8 0x00446c68
+    .data 0x00446ef0 0x004474b8
+    .data 0x00d52ac0 0x00d52b24
+    .data 0x00db9ad4 0x00db9ad5
+src/game/level.cpp
+    .text 0x002fce40 0x002fd19c
+    .data 0x00446c68 0x00446cc8
+src/game/requests.cpp
+    .text 0x002fd1a0 0x002fd644
+    .data 0x007a354c 0x007a354d
+    .data 0x009b19f4 0x009b19f5
+src/unit/room.cpp
+    .text 0x002fd720 0x002fd814
+src/unit/carry.cpp
+    .text 0x002fe0e0 0x002fe1cc
+src/system/task_yield.cpp
+    .text 0x002fe1d0 0x002fe28b
+src/system/kind_remap.cpp
+    .text 0x002fe290 0x002fe309
+    .data 0x00447520 0x00447540
+src/unit/rebuild.cpp
+    .text 0x002fe310 0x002fe453
+src/effect/wind.cpp
+    .text 0x002fe4e0 0x002fecfc
+    .data 0x00447540 0x00447574
+    .data 0x0094c000 0x0094c208
+    .data 0x0094c250 0x0094c294
+    .data 0x00d52aa0 0x00d52aa4
+src/input/rumble.cpp
+    .text 0x002fed00 0x002ff4df
+    .rdata 0x003ec410 0x003fbdf8
+    .data 0x00447578 0x00447a74
+    .data 0x00d52960 0x00d52990
+    .data 0x00d529a0 0x00d52aa0
+src/online/stats_request.cpp
+    .text 0x002ff4e0 0x002ff767
+    .rdata 0x003fbe30 0x003fbe38
+    .data 0x00447a88 0x00447b30
+src/online/screen.cpp
+    .text 0x002ff770 0x00300b76
+    .data 0x00447b30 0x00447ba8
+    .data 0x0094f3f1 0x0094f3f2
+    .data 0x0094f3f3 0x0094f3f4
+    .data 0x0094f439 0x0094f43b
+    .data 0x0094f508 0x00950118
+    .data 0x00d52780 0x00d52908
+    .data 0x00d5290a 0x00d5290d
+    .data 0x00d52934 0x00d52940
+    .data 0x00d52950 0x00d52951
+    .data 0x00d52952 0x00d5295a
+src/online/live.cpp
+    .text 0x00300b80 0x00300b97
+    .text 0x00300cf0 0x00301100
+    .text 0x00301200 0x003013fa
+    .text 0x00301480 0x00301552
+    .rdata 0x003fbdf8 0x003fbe30
+    .rdata 0x003fbe38 0x003fbe48
+    .rdata 0x00414454 0x0041445c
+    .data 0x00447a74 0x00447a88
+    .data 0x00447bac 0x00447bb8
+    .data 0x0094e430 0x0094e434
+    .data 0x0094ec34 0x0094ec40
+    .data 0x0094ec44 0x0094ec4c
+    .data 0x0094ec5c 0x0094f37c
+    .data 0x0094f3a4 0x0094f3bc
+    .data 0x0094f3ec 0x0094f3f0
+src/online/live_start.cpp
+    .text 0x00300ba0 0x00300ced
+    .text 0x00301100 0x003011f3
+    .text 0x00301400 0x00301480
+    .data 0x0094ec40 0x0094ec44
+    .data 0x0094ec4c 0x0094ec5c
+src/online/rankings.cpp
+    .text 0x00301560 0x0030217e
+    .text 0x0037a3a0 0x0037a3ac
+    .text 0x0037a420 0x0037a46e
+    .data 0x0094f3f0 0x0094f3f1
+    .data 0x0094f3f2 0x0094f3f3
+    .data 0x0094f3f4 0x0094f410
+    .data 0x0094f420 0x0094f439
+    .data 0x0094f43b 0x0094f488
+    .data 0x0094f4e8 0x0094f508
+    .data 0x00c0ea14 0x00c0ea3c
+    .data 0x00d52908 0x00d52909
+src/online/logon_screen.cpp
+    .text 0x00302180 0x00302a27
+    .rdata 0x0041445c 0x0041445e
+    .data 0x00950118 0x0095013c
+    .data 0x00c0ebb4 0x00c0ebd0
+    .data 0x00d52918 0x00d52934
+src/file/install.cpp
+    .text 0x00302a30 0x003036de
+    .rdata 0x00414460 0x0041446a
+    .data 0x00425b7c 0x00425b80
+    .data 0x00425b90 0x00425b98
+    .data 0x00447bb8 0x0044b348
+    .data 0x00d526a0 0x00d52774
+src/file/install_record.cpp
+    .text 0x003036e0 0x00303834
+src/math/curve_trace.cpp
+    .text 0x00303840 0x00303b97
+src/math/ease.cpp
+    .text 0x00303ba0 0x00303d51
+src/math/matrix.cpp
+    .text 0x00303d60 0x003047e8
+    .data 0x009501c0 0x00950240
+src/math/axis_angle.cpp
+    .text 0x003047f0 0x00304814
+src/math/matrix_blend.cpp
+    .text 0x00304820 0x00304ec7
+src/math/vector.cpp
+    .text 0x00304ed0 0x00305793
+    .rdata 0x004148c8 0x004148cc
+    .data 0x0044b350 0x0044b390
+    .data 0x00c05e10 0x00c05e20
+src/math/matrix_stack.cpp
+    .text 0x003057a0 0x003067d1
+    .data 0x00950140 0x009501c0
+    .data 0x009502c0 0x009504c0
+src/math/stack_rotate.cpp
+    .text 0x003067e0 0x00306dd6
+src/math/stack_rotate_axis.cpp
+    .text 0x00306de0 0x00306e35
+src/model/cloth_set.cpp
+    .text 0x00306e40 0x0030712e
+    .data 0x00c05e20 0x00c05e24
+src/model/node.cpp
+    .text 0x00307d70 0x00308223
+    .data 0x00c05e24 0x00c05e2c
+    .data 0x00d28680 0x00d52680
+src/model/material_fade_init.cpp
+    .text 0x00308230 0x0030826c
+src/render/pass_states_pool.cpp
+    .text 0x00308d80 0x00308e2d
+    .data 0x00c05e38 0x00c05e40
+    .data 0x00d21e80 0x00d28680
+src/model/alpha_fade.cpp
+    .text 0x00308e30 0x00309014
+    .data 0x0044b3bc 0x0044b3c0
+    .data 0x00954728 0x00955128
+    .data 0x00c05e40 0x00c05e44
+src/render/draw_queue.cpp
+    .text 0x00308aa0 0x00308d7b
+    .data 0x0044b3b8 0x0044b3bc
+    .data 0x00950a78 0x00954728
+    .data 0x00957100 0x00977100
+    .data 0x00977108 0x0097710c
+src/render/shader.cpp
+    .text 0x00309020 0x0030927b
+    .data 0x00c05e48 0x00c05fc8
+src/render/stencil.cpp
+    .text 0x00309280 0x003095cf
+    .data 0x00955128 0x0095512c
+src/model/morph.cpp
+    .text 0x003095d0 0x0030ac8a
+    .data 0x00955130 0x009570f0
+src/render/vertex_buffer_pool.cpp
+    .text 0x0030ac90 0x0030b24d
+    .data 0x00c05fc8 0x00c05fcc
+src/model/xpr.cpp
+    .text 0x0030b250 0x0030b7d8
+src/render/mesh_pass.cpp
+    .text 0x0030b7e0 0x0030c15a
+    .data 0x0044b3c0 0x0044b43c
+    .data 0x00c05fcc 0x00c05fd0
+    .data 0x00c0ebb0 0x00c0ebb4
+src/render/pass_states.cpp
+    .text 0x0030c160 0x0030c3ca
+    .data 0x0044b440 0x0044b750
+src/render/material_hooks.cpp
+    .text 0x0030c3d0 0x0030c6ec
+src/render/xpr.cpp
+    .text 0x0030c6f0 0x0030c8a8
+src/system/task.cpp
+    .text 0x0030c8b0 0x0030cb12
+    .data 0x009570f0 0x009570f4
+    .data 0x00d21e40 0x00d21e4c
+    .data 0x00d21e50 0x00d21e70
+src/game/systems_init.cpp
+    .text 0x0030cb20 0x0030cc42
+    .data 0x009b1890 0x009b18a4
+    .data 0x009b1910 0x009b1914
+    .data 0x009b1980 0x009b1984
+    .data 0x009b19f0 0x009b19f4
+    .data 0x00c0606c 0x00c06070
+src/render/graphics.cpp
+    .text 0x0030cc50 0x0030d322
+    .data 0x0044b76c 0x0044b788
+    .data 0x009570f4 0x009570f8
+    .data 0x00977100 0x00977104
+    .data 0x00977154 0x009776c4
+    .data 0x00c05fd0 0x00c05fd4
+src/render/clear_color.cpp
+    .text 0x0030d330 0x0030d378
+src/render/state_presets.cpp
+    .text 0x0030d380 0x0030d883
+    .data 0x0044b788 0x0044b878
+    .data 0x00977110 0x00977154
+src/input/gamepad.cpp
+    .text 0x0030d890 0x0030e043
+    .data 0x0044b878 0x0044ba0c
+    .data 0x00d21778 0x00d21984
+src/system/main.cpp
+    .text 0x0030e050 0x0030e8da
+    .data 0x0044b750 0x0044b76c
+    .data 0x0044ba0c 0x0044ba24
+    .data 0x004525cc 0x004527d8
+    .data 0x00977be8 0x00977ce0
+    .data 0x00c05fd4 0x00c05fe8
+src/save/blowfish.cpp
+    .text 0x0030e8e0 0x0030f4cd
+    .data 0x0044ba28 0x0044ca70
+src/save/twister.cpp
+    .text 0x0030f4d0 0x0030f5c3
+src/save/byte_stream.cpp
+    .text 0x0030f5d0 0x0030f644
+src/save/save_file.cpp
+    .text 0x0030f650 0x00310a78
+    .rdata 0x003fbe48 0x003fbe72
+    .rdata 0x003fbe78 0x003fbe98
+    .rdata 0x00414810 0x00414836
+    .data 0x00c05fe8 0x00c05fec
+src/save/range_coder.cpp
+    .text 0x00310a80 0x0031137b
+src/render/bump_shader.cpp
+    .text 0x00311f30 0x00312016
+    .data 0x00c05fec 0x00c05ff0
+src/render/skinned_shader.cpp
+    .text 0x00312020 0x00312a95
+    .data 0x0044ca70 0x0044d308
+    .data 0x00977e50 0x00977ee0
+    .data 0x00c05ff0 0x00c05ffc
+src/render/color_unit.cpp
+    .text 0x00312aa0 0x00312bb3
+src/render/swizzler.cpp
+    .text 0x00312bc0 0x00312c99
+src/screen/freeze.cpp
+    .text 0x00312ca0 0x00313e0f
+    .data 0x00977ee4 0x00977ef8
+    .data 0x00c05ffc 0x00c06000
+src/render/afterimage.cpp
+    .text 0x00313e10 0x00313fff
+src/render/color_unit_up.cpp
+    .text 0x00314000 0x00314106
+src/screen/filter.cpp
+    .text 0x00314110 0x00316c97
+    .data 0x0044d310 0x0044d3a0
+    .data 0x00977f10 0x00977f24
+    .data 0x00c06018 0x00c0604c
+src/render/texture_animation.cpp
+    .text 0x00316ca0 0x00317883
+    .data 0x00977f28 0x009abd70
+src/render/gamma.cpp
+    .text 0x00317c10 0x00317d0e
+    .data 0x009abd94 0x009ac0a0
+src/lighting/lights.cpp
+    .text 0x00317d10 0x003180c9
+    .data 0x0044d3a0 0x0044d430
+    .data 0x009ac0a0 0x009ac484
+src/render/point_set.cpp
+    .text 0x003180d0 0x003187d2
+    .data 0x009ac484 0x009b1890
+src/render/vertex_draw.cpp
+    .text 0x003187e0 0x003192e5
+src/screen/spin.cpp
+    .text 0x003192f0 0x0031ab7a
+    .data 0x009b19f8 0x009b1a0c
+src/screen/grid.cpp
+    .text 0x0031ab80 0x0031c433
+    .data 0x009b1a0c 0x009b1bf4
+src/file/directory.cpp
+    .text 0x0031c440 0x0031c595
+    .data 0x0044d430 0x0044d440
+    .data 0x00c0ea3c 0x00c0ea48
+src/file/install_copy.cpp
+    .text 0x0031c5a0 0x0031caca
+    .rdata 0x00414848 0x00414856
+    .data 0x009b1bf8 0x009b1c8c
+    .data 0x009b24a0 0x009c2528
+    .data 0x00c0608c 0x00c060a0
+    .data 0x00d21660 0x00d21668
+src/file/install_read.cpp
+    .text 0x0031cad0 0x0031cbdf
+    .rdata 0x00414838 0x00414848
+    .data 0x009b1c90 0x009b24a0
+src/file/install_write.cpp
+    .text 0x0031cbe0 0x0031ccc9
+src/file/install_stop.cpp
+    .text 0x0031ccd0 0x0031cd41
+src/file/archive.cpp
+    .text 0x0031cd50 0x0031d49a
+    .rdata 0x00414858 0x0041485e
+    .data 0x009c2528 0x009c2568
+    .data 0x00c060a0 0x00c060a4
+src/movie/player.cpp
+    .text 0x0031d4a0 0x0031ddd1
+    .rdata 0x00414860 0x0041486e
+    .data 0x0044d448 0x0044d450
+    .data 0x009c2568 0x009c25fc
+    .data 0x009c2600 0x009c271c
+    .data 0x009c2734 0x009c27d0
+    .data 0x009c2810 0x009c2868
+    .data 0x00c060b8 0x00c060d0
+src/movie/display.cpp
+    .text 0x0031dde0 0x0031e0cd
+src/movie/frame.cpp
+    .text 0x0031e0d0 0x0031e1d5
+    .data 0x009c271c 0x009c2734
+src/sound/system.cpp
+    .text 0x0031e1e0 0x0031e51c
+    .rdata 0x0041487c 0x004148a2
+    .data 0x009c2874 0x009c2878
+    .data 0x009c2880 0x009c2884
+    .data 0x009c3654 0x009c3660
+    .data 0x009c3664 0x009c3668
+src/sound/stream.cpp
+    .text 0x0031e520 0x0031f97f
+    .data 0x009c2868 0x009c2874
+    .data 0x009c2878 0x009c2880
+    .data 0x009c2888 0x009c2908
+    .data 0x009c2948 0x009c2968
+    .data 0x009c296c 0x009c29b8
+    .data 0x009c30e8 0x009c30f8
+    .data 0x009c3128 0x009c312c
+    .data 0x009c364c 0x009c3654
+    .data 0x009c3660 0x009c3664
+    .data 0x009c3668 0x00ad9fc0
+    .data 0x00bb37e0 0x00bb37f0
+    .data 0x00bb4bf0 0x00bb4c04
+    .data 0x00bb4c0c 0x00bb4c10
+    .data 0x00bb4c18 0x00bb4c40
+    .data 0x00bb4c48 0x00bb4c4c
+    .data 0x00bb4c6c 0x00bb4c74
+src/file/partition_wait.cpp
+    .text 0x0031f980 0x0031f9cc
+    .data 0x009c29c8 0x009c30e8
+src/file/partition.cpp
+    .text 0x0031f9d0 0x0031fd9c
+    .rdata 0x00414870 0x00414876
+    .data 0x0044d450 0x0044d454
+    .data 0x009c2908 0x009c2948
+    .data 0x009c2968 0x009c296c
+    .data 0x009c3130 0x009c364c
+    .data 0x00c060d8 0x00c060e0
+src/system/disc_error_show.cpp
+    .text 0x0031fda0 0x0031fdce
+src/sound/retry.cpp
+    .text 0x0031fdd0 0x0031feab
+src/sound/device.cpp
+    .text 0x0031feb0 0x0032062b
+    .rdata 0x004148a4 0x004148b0
+    .data 0x00ad9fc0 0x00ad9fc8
+    .data 0x00bb4c08 0x00bb4c0c
+    .data 0x00bb4c10 0x00bb4c14
+    .data 0x00bb4c40 0x00bb4c44
+    .data 0x00bb4c4c 0x00bb4c6c
+src/sound/channel.cpp
+    .text 0x00320630 0x00320a62
+    .data 0x00bb37f0 0x00bb4bf0
+src/sound/channel_free.cpp
+    .text 0x00320a70 0x00320bbe
+src/sound/mix.cpp
+    .text 0x00320bc0 0x00321335
+    .data 0x0044d468 0x0044d474
+    .data 0x0044d928 0x0044d9f4
+    .data 0x00c060e4 0x00c060ec
+src/screen/dissolve.cpp
+    .text 0x00321340 0x003214f8
+    .data 0x00bb4c74 0x00bb4cb0
+src/screen/overlay.cpp
+    .text 0x00321500 0x00322842
+    .data 0x00c0ea48 0x00c0eaf8
+src/render/distortion.cpp
+    .text 0x00322850 0x00323552
+    .data 0x0044d9f8 0x0044dba4
+    .data 0x00bb4cb0 0x00bb5660
+    .data 0x00c06114 0x00c0611c
+src/screen/tint.cpp
+    .text 0x00323560 0x00323aeb
+    .data 0x00bb5660 0x00bb5700
+    .data 0x00bb5778 0x00bb57c8
+src/screen/effects.cpp
+    .text 0x00323af0 0x00324227
+    .data 0x00bb5708 0x00bb5778
+src/screen/buffer.cpp
+    .text 0x00324230 0x00324b0a
+    .data 0x0045b6f8 0x0045b6fc
+    .data 0x00bb5700 0x00bb5704
+    .data 0x00bb57c8 0x00bb57cc
+    .data 0x00bb57e0 0x00bb58d0
+src/screen/quad.cpp
+    .text 0x00324b10 0x00325286
+    .data 0x0045b6e4 0x0045b6f8
+    .data 0x00bb57cc 0x00bb57dc
+    .data 0x00bb58d0 0x00bb58d8
+    .data 0x00c06120 0x00c06140
+src/render/primitives.cpp
+    .text 0x00325290 0x003273c5
+    .data 0x0045a820 0x0045a8d8
+    .data 0x0045b6fc 0x0045b704
+    .data 0x00bb59c8 0x00bb59d4
+    .data 0x00bb5a48 0x00bb5a68
+    .data 0x00c06140 0x00c06144
+src/system/disc_error.cpp
+    .text 0x003273d0 0x003277ee
+    .data 0x0042898c 0x00428990
+    .data 0x0044dba8 0x004523a8
+    .data 0x00bb58d8 0x00bb59c8
+    .data 0x00bb59d8 0x00bb5a48
+src/render/depth_replace_shader.cpp
+    .text 0x003277f0 0x00327a52
+    .data 0x004523a8 0x004525cc
+    .data 0x00c06144 0x00c06148
+    .data 0x00c0eaf8 0x00c0eb58
+src/file/relocate.cpp
+    .text 0x00327a60 0x00327b0b
+src/actor/sequence.cpp
+    .text 0x00327b10 0x00327cb2
+src/file/root_path.cpp
+    .text 0x00327cc0 0x00327df9
+    .text 0x0037a3b0 0x0037a3bc
+    .text 0x0037a470 0x0037a47d
+    .rdata 0x004148b0 0x004148b8
+    .data 0x00bb6668 0x00bb66a8
+src/system/heap.cpp
+    .text 0x00327e00 0x00327f0c
+src/file/slots.cpp
+    .text 0x00327f10 0x0032812c
+    .data 0x00d215c0 0x00d21660
+src/math/vector_matrix.cpp
+    .text 0x0032812c 0x00328232
+src/math/matrix_product.cpp
+    .text 0x00328232 0x00328330
+sdk/xapi/game_region.c
+    .text 0x00328330 0x00328358
+sdk/xapi/launch.c
+    .text 0x00328358 0x00328526
+    .rdata 0x003e1694 0x003e16a3
+sdk/xapi/meta_names.c
+    .rdata 0x003e16b0 0x003e1790
+sdk/xapi/disk_free_space.c
+    .text 0x00328526 0x0032861a
+sdk/xapi/utility_drive.c
+    .text 0x0032861a 0x003289f8
+    .rdata 0x003e1790 0x003e17c8
+    .data 0x004163a0 0x004163a8
+sdk/xapi/alternate_title.c
+    .text 0x003289f8 0x00328c18
+    .rdata 0x003e1808 0x003e1818
+    .data 0x00416390 0x004163a0
+    .data 0x0045b740 0x0045b741
+sdk/xapi/cluster_size.c
+    .text 0x00328c18 0x00328cb7
+sdk/xapi/save_game.c
+    .text 0x00328cb7 0x003295df
+    .rdata 0x003e1818 0x003e1945
+sdk/xapi/thread.c
+    .text 0x003295df 0x003299c0
+    .data 0x004163a8 0x004163cc
+    .data 0x00c0ed54 0x00c0ed5c
+sdk/xapi/time.c
+    .text 0x003299c0 0x0032a04a
+sdk/xapi/av_pack.c
+    .text 0x0032a04a 0x0032a052
+sdk/xapi/video_flags.c
+    .text 0x0032a052 0x0032a09b
+sdk/xapi/debug_break.c
+    .text 0x0032a09b 0x0032a0a0
+sdk/xapi/system_time.c
+    .text 0x0032a0a0 0x0032a0a6
+sdk/xapi/lstr_wide.c
+    .text 0x0032a0a6 0x0032a123
+sdk/xapi/physical.c
+    .text 0x0032a123 0x0032a1af
+sdk/xapi/fiber.c
+    .text 0x0032a1af 0x0032a308
+sdk/xapi/settings.c
+    .text 0x0032a308 0x0032a3a0
+sdk/xapi/file.c
+    .text 0x0032a3a0 0x0032a9d4
+sdk/xapi/signature.c
+    .text 0x0032a9d4 0x0032ad66
+sdk/xapi/find_file.c
+    .text 0x0032ad66 0x0032af30
+sdk/xapi/close_handle.c
+    .text 0x0032af30 0x0032af4e
+sdk/xapi/synch.c
+    .text 0x0032af4e 0x0032b085
+sdk/xapi/delete_file.c
+    .text 0x0032b085 0x0032b113
+sdk/xapi/debug_string.c
+    .text 0x0032b113 0x0032b145
+sdk/xapi/error.c
+    .text 0x0032b145 0x0032b1b2
+sdk/xapi/overlapped.c
+    .text 0x0032b1b2 0x0032b217
+sdk/xapi/directory.c
+    .text 0x0032b217 0x0032b311
+sdk/xapi/startup.c
+    .text 0x0032b311 0x0032b3f7
+sdk/xapi/update_path.c
+    .text 0x0032b3f7 0x0032b441
+    .rdata 0x003e19e8 0x003e19ef
+sdk/xapi/update.c
+    .text 0x0032b441 0x0032bc9b
+    .rdata 0x003e1988 0x003e19e6
+    .rdata 0x004148b8 0x004148bd
+    .data 0x004163cc 0x00416424
+sdk/xapi/lstr_ansi.c
+    .text 0x0032bc9b 0x0032bd3e
+sdk/xapi/xmem.c
+    .text 0x0032bd3e 0x0032bdf8
+    .data 0x00416424 0x00416434
+sdk/xapi/init_process.c
+    .text 0x0032bdf8 0x0032c9d5
+    .rdata 0x003e1a94 0x003e1b95
+    .data 0x00416434 0x0041646c
+    .data 0x00c0ecd4 0x00c0ecd8
+sdk/xapi/tls_used.c
+    .rdata 0x003e1b98 0x003e1bb0
+sdk/xapi/query_value.c
+    .text 0x0032c9d5 0x0032c9f7
+sdk/xapi/compare_string.c
+    .text 0x0032c9f7 0x0032cb90
+    .data 0x0041646c 0x004168d8
+sdk/xapi/format.c
+    .text 0x0032cb90 0x0032cbe6
+sdk/xapi/crt_init.c
+    .text 0x0032cbe6 0x0032cc67
+sdk/xapi/kernel_patches.c
+    .text 0x0032cc67 0x0032cd90
+    .data 0x00c0ecd8 0x00c0ece0
+sdk/xapi/content.c
+    .text 0x0032cd90 0x0032cf75
+    .rdata 0x003e1bb0 0x003e1c9f
+sdk/xapi/heap.c
+    .text 0x0032cf75 0x0032d038
+sdk/xapi/section.c
+    .text 0x0032d038 0x0032d0e8
+sdk/xapi/parental_control.c
+    .text 0x0032d0e8 0x0032d10d
+sdk/xapi/rtl_heap_segment.c
+    .text 0x0032d10d 0x0032d8e8
+sdk/xapi/rtl_heap_grow.c
+    .text 0x0032d8e8 0x0032dce6
+sdk/xapi/rtl_heap.c
+    .text 0x0032dce6 0x0032eff7
+    .data 0x004168d8 0x004168e8
+    .data 0x00c0ecd0 0x00c0ecd4
+sdk/xapi/rtl_heap_realloc.c
+    .text 0x0032eff7 0x0032f725
+sdk/xapi/auto_power_down.c
+    .text 0x0032f725 0x0032f7c6
+    .data 0x00c0ec80 0x00c0ecd0
+sdk/xapi/shutdown.c
+    .text 0x0032f7c6 0x0032f838
+    .data 0x004168e8 0x00416908
+sdk/xapi/code_selector.asm
+    .text 0x0032f840 0x0032f869
+sdk/xnet/link.c
+    .text 0x0032f871 0x0032f8b9
+    .rdata 0x003e1e08 0x003e1f08
+    .data 0x0045e9dc 0x0045e9e0
+sdk/xboxkrnl/xboxkrnl.def
+    .text 0x0032f8bc 0x0032f910
+    .text 0x00377230 0x00377236
+sdk/adx/sjrbf.c
+    .text 0x0032f910 0x003302d7
+    .text 0x00338f00 0x00338f5b
+    .rdata 0x003e1f08 0x003e20fc
+    .data 0x00418288 0x004182b8
+    .data 0x0045ea80 0x0045ea84
+    .data 0x00c2aa80 0x00c2ea80
+sdk/adx/adxf.c
+    .text 0x003302e0 0x003318b8
+    .rdata 0x003e20fc 0x003e261c
+    .data 0x0045ea84 0x0045ea8c
+    .data 0x00c268e0 0x00c268e8
+    .data 0x00c26900 0x00c26a08
+    .data 0x00c26a20 0x00c26a48
+    .data 0x00c26a60 0x00c272a0
+    .data 0x00c28a00 0x00c29220
+sdk/adx/adxxb.c
+    .text 0x003318c0 0x00331926
+    .rdata 0x003e2620 0x003e269d
+sdk/adx/aixp.c
+    .text 0x00331940 0x00332af8
+    .rdata 0x003e26a0 0x003e26a4
+    .rdata 0x003e26d4 0x003e2905
+    .data 0x0045ebe0 0x0045ebec
+    .data 0x00c27f40 0x00c289f0
+sdk/adx/adxm.c
+    .text 0x00332b00 0x003333c9
+    .rdata 0x003e2908 0x003e2983
+    .rdata 0x003e2994 0x003e2cb0
+    .rdata 0x003e2cc0 0x003e2e18
+    .data 0x0045ebf0 0x0045ec50
+    .data 0x00c27ee8 0x00c27eec
+    .data 0x00c27f00 0x00c27f34
+sdk/adx/adxt.c
+    .text 0x003333d0 0x00334713
+    .rdata 0x003e2e24 0x003e3182
+    .data 0x004182b8 0x004182c0
+    .data 0x0045ec60 0x0045ec7c
+    .data 0x00c272a0 0x00c27ee8
+sdk/adx/adx_fic.c
+    .text 0x00334720 0x003347fe
+    .data 0x0045ec98 0x0045ec9c
+sdk/adx/adxt_init.c
+    .text 0x00334800 0x00334b9f
+    .rdata 0x003e3184 0x003e3289
+    .data 0x004182c0 0x004182d4
+    .data 0x0045ec9c 0x0045ecb8
+sdk/adx/sj.c
+    .text 0x00334ba0 0x00334c05
+    .data 0x0045ecc0 0x0045eccc
+sdk/adx/adxf_init.c
+    .text 0x00334c10 0x00334d4f
+    .rdata 0x003e3290 0x003e32d9
+    .data 0x0045eccc 0x0045ecd4
+sdk/adx/adxerr.c
+    .text 0x00334d50 0x00334f14
+    .data 0x0045ecd4 0x0045ecfc
+    .data 0x00c267e0 0x00c268e0
+    XON_RD 0x00dc268c 0x00dc268e
+sdk/adx/adxstm.c
+    .text 0x00334f20 0x00335ad4
+    .rdata 0x003e32dc 0x003e3305
+    .data 0x004182d4 0x004182e0
+    .data 0x0045ecfc 0x0045ed10
+    .data 0x00c258e0 0x00c267e0
+sdk/adx/mwsnd.c
+    .text 0x00335ae0 0x00336c33
+    .rdata 0x003e33b8 0x003e3c03
+    .data 0x004182e0 0x00418364
+    .data 0x0045ed10 0x0045f2a0
+sdk/adx/wxci.c
+    .text 0x00336c40 0x00338304
+    .rdata 0x003e3c04 0x003e3c08
+    .rdata 0x003e3c38 0x003e40d6
+    .data 0x00418370 0x004183d8
+    .data 0x0045f2ac 0x0045f2f8
+    .data 0x00c21e40 0x00c258c4
+    XON_RD 0x00dc29a8 0x00dc29aa
+sdk/adx/adxm_server.c
+    .text 0x00338310 0x00338370
+    .data 0x004183d8 0x004183dc
+sdk/adx/aixd_error.c
+    .text 0x00338370 0x00338375
+sdk/adx/aixd.c
+    .text 0x00338380 0x00338ddb
+    .rdata 0x003e40d8 0x003e4177
+    .data 0x0045f2f8 0x0045f2fc
+    .data 0x00c1b8c0 0x00c21e30
+sdk/adx/adxt_speakers.c
+    .text 0x00338de0 0x00338eeb
+sdk/adx/sjmem.c
+    .text 0x00338ef0 0x00338efc
+    .text 0x00338f60 0x003395f2
+    .rdata 0x003e4178 0x003e4284
+    .data 0x004183dc 0x0041840c
+    .data 0x0045f2fc 0x0045f300
+    .data 0x00c1b440 0x00c1b8c0
+sdk/adx/svm.c
+    .text 0x00339600 0x00339d8e
+    XNET 0x003c1450 0x003c1458
+    .rdata 0x003e42b8 0x003e4427
+    .data 0x0045f300 0x0045f5dc
+    .data 0x00c1b380 0x00c1b440
+sdk/adx/adxsjd.c
+    .text 0x00339d90 0x0033ac50
+    .rdata 0x003e4428 0x003e44ab
+    .data 0x0045f5dc 0x0045f5e0
+    .data 0x00c1a900 0x00c1b380
+sdk/adx/adxamp.c
+    .text 0x0033ac50 0x0033adbc
+sdk/adx/adxrna.c
+    .text 0x0033adc0 0x0033af0c
+sdk/adx/lsc.c
+    .text 0x0033af10 0x0033b353
+    .rdata 0x003e44ac 0x003e463d
+    .data 0x0045f5e4 0x0045f5f0
+    .data 0x00c13560 0x00c17c60
+sdk/adx/adx_header.c
+    .text 0x0033b360 0x0033ba0e
+sdk/adx/adxt_server.c
+    .text 0x0033ba10 0x0033c505
+    .rdata 0x003e4650 0x003e46e5
+    .data 0x0045f5f0 0x0045f5f4
+    .data 0x00c1a8e8 0x00c1a8f4
+sdk/adx/mwrna.c
+    .text 0x0033c510 0x0033d6d8
+    .rdata 0x003e46e8 0x003e46ec
+    .rdata 0x003e4718 0x003e480a
+    .rdata 0x003e4820 0x003e48cd
+    .data 0x0045f5f4 0x0045f614
+    .data 0x00c18ba0 0x00c1a8e8
+sdk/adx/sj_util.c
+    .text 0x0033d6e0 0x0033d8aa
+    .data 0x00418410 0x004185e8
+sdk/adx/wxfic.c
+    .text 0x0033d8b0 0x0033e69f
+    .rdata 0x003e48d0 0x003e49e4
+    .rdata 0x003e49f4 0x003e4a2c
+    .rdata 0x003e4a3c 0x003e4b38
+    .data 0x0045f614 0x0045f654
+    .data 0x00c18760 0x00c18ba0
+sdk/adx/cvfs.c
+    .text 0x0033e6a0 0x0033f135
+    D3D 0x003d5c34 0x003d5c3a
+    .rdata 0x003e4b38 0x003e4b3c
+    .rdata 0x003e4b6c 0x003e4e2e
+    .data 0x0045f658 0x0045fae4
+sdk/adx/mfci.c
+    .text 0x0033f140 0x0033f7ca
+    .rdata 0x003e4e30 0x003e4e34
+    .rdata 0x003e4e64 0x003e4fed
+    .data 0x004185e8 0x00418650
+    .data 0x0045fae4 0x0045faec
+    .data 0x00c17d60 0x00c18760
+sdk/adx/adx_fs_server.c
+    .text 0x0033f7d0 0x0033f86f
+    .data 0x0045faec 0x0045faf0
+sdk/adx/lsc_error.c
+    .text 0x0033f870 0x0033f8d2
+    .data 0x0045faf0 0x0045faf8
+    .data 0x00c17c60 0x00c17d60
+sdk/adx/lsc_init.c
+    .text 0x0033f8e0 0x0033f977
+    .rdata 0x003e4ff0 0x003e4ff4
+    .data 0x00418650 0x0041865d
+    .data 0x0045faf8 0x0045fafc
+sdk/adx/sjuni.c
+    .text 0x0033f980 0x00340016
+    .rdata 0x003e5034 0x003e510c
+    .data 0x00418660 0x00418690
+    .data 0x0045fafc 0x0045fb00
+    .data 0x00c12960 0x00c13560
+sdk/adx/mwerr.c
+    .text 0x00340020 0x003400a2
+    .data 0x0045fb00 0x0045fb08
+    .data 0x00c12860 0x00c12960
+sdk/adx/wxci_lock.c
+    .text 0x003400b0 0x0034010a
+    .rdata 0x003e510c 0x003e5129
+sdk/adx/adxb.c
+    .text 0x00340110 0x00340f8a
+    .text 0x00341b10 0x00341b18
+    .rdata 0x003e5130 0x003e59d7
+    .data 0x00418690 0x00418694
+    .data 0x0045fb08 0x0045fb28
+    .data 0x00c118e0 0x00c12860
+sdk/adx/adxb_ext.c
+    .text 0x00340f90 0x00341149
+    .data 0x0045fb28 0x0045fb44
+sdk/adx/lsc_server.c
+    .text 0x00341150 0x00341392
+    .rdata 0x003e59d8 0x003e5a2d
+sdk/adx/rnadmy.c
+    .text 0x003413a0 0x0034162e
+    .rdata 0x003e5a30 0x003e5a34
+    .data 0x00418698 0x00418718
+    .data 0x00c116e0 0x00c118e0
+sdk/adx/dirwalk.c
+    .text 0x00341630 0x0034187c
+    .rdata 0x003e5a78 0x003e5a7d
+    .data 0x0045fb48 0x0045fb5c
+    XON_RD 0x00dc29a0 0x00dc29a6
+sdk/adx/adxpd.c
+    .text 0x00341880 0x00341b02
+    .text 0x00341b20 0x00341be1
+    .data 0x0045fb5c 0x0045fb60
+    .data 0x00c11320 0x00c116e0
+sdk/adx/adxb_pcm.c
+    .text 0x00341bf0 0x00342ed5
+    .rdata 0x003e5a80 0x003e5a99
+    .rdata 0x003e5aac 0x003e5ac1
+    .data 0x00418718 0x00418920
+sdk/adx/adxpd_decode.c
+    .text 0x00342ee0 0x003436f3
+    .rdata 0x003e5ac8 0x003e6348
+    .data 0x0045fb60 0x0045fb64
+sdk/sofdec/mwsfd/frame.c
+    .text 0x00343700 0x00343f95
+    .rdata 0x003e6348 0x003e6495
+sdk/sofdec/mwsfd/player.c
+    .text 0x00343fa0 0x00344b78
+    D3D 0x003d4bf0 0x003d4bf5
+    .rdata 0x003e6498 0x003e669c
+    .rdata 0x0041451c 0x00414523
+sdk/sofdec/mwsfd/settings.c
+    .text 0x00344b80 0x00344ddc
+    .rdata 0x003e669c 0x003e6821
+sdk/sofdec/mwsfd/create.c
+    .text 0x00344de0 0x003460e4
+    .rdata 0x003e6824 0x003e6cdb
+    .data 0x00418920 0x00418a40
+    .data 0x0045fb68 0x0045fbd4
+sdk/sofdec/mwsfd/sfx.c
+    .text 0x003460f0 0x003467fe
+    .rdata 0x003e6cdc 0x003e6df0
+sdk/sofdec/mwsfd/init.c
+    .text 0x00346800 0x00346c02
+    .rdata 0x003e6df0 0x003e7197
+    .data 0x0045fbd8 0x0045fd28
+    .data 0x00d1fb08 0x00d1fb0c
+    .data 0x00d1fb20 0x00d21234
+sdk/sofdec/mwsfd/threads.c
+    .text 0x00346c10 0x00346ca9
+    .data 0x0045fd28 0x0045fd2c
+    .data 0x0045fe30 0x0045fe3c
+sdk/sofdec/mwsfd/error.c
+    .text 0x00346cb0 0x00346d24
+    .data 0x0045fd30 0x0045fe30
+sdk/sofdec/sud.c
+    .text 0x00346d30 0x00346e6c
+    .rdata 0x003e7198 0x003e71e6
+    .data 0x0045fe3c 0x0045fe44
+sdk/sofdec/sfd/library.c
+    .text 0x00351f40 0x00352195
+    .rdata 0x003e77a8 0x003e7950
+    .data 0x00472738 0x0047273c
+    .data 0x00d1f8a0 0x00d1facc
+sdk/sofdec/sfd/player.c
+    .text 0x00346e70 0x0034848e
+    .rdata 0x003e71e8 0x003e7378
+    .data 0x00d1fafc 0x00d1fb08
+sdk/sofdec/sfd/picture.c
+    .text 0x00348490 0x00348982
+sdk/sofdec/sfh/header.c
+    .text 0x00348990 0x003497d2
+    .rdata 0x003e737c 0x003e7411
+    .data 0x0045fe44 0x0045fe58
+sdk/sofdec/sfd/time.c
+    .text 0x003497e0 0x0034ac03
+    .rdata 0x003e7418 0x003e7488
+    .data 0x00d1fae0 0x00d1faf8
+sdk/sofdec/sfd/video.c
+    .text 0x0034ac10 0x0034e4a9
+    .rdata 0x003e7488 0x003e7524
+    .data 0x00d1fadc 0x00d1fae0
+sdk/sofdec/sfd/condition.c
+    .text 0x0034e4b0 0x0034e900
+sdk/sofdec/mwsfd/mwstm.c
+    .text 0x0034e900 0x0034e9d5
+sdk/sofdec/mwsfd/sound.c
+    .text 0x0034e9e0 0x0034eca6
+    .data 0x00471ef4 0x00471f04
+sdk/sofdec/mwsfd/server.c
+    .text 0x0034ecb0 0x0034f2ed
+    .rdata 0x003e7524 0x003e75d4
+    .data 0x00471f04 0x00471f08
+    .data 0x00d1fad4 0x00d1fadc
+sdk/sofdec/mwsfd/link.c
+    .text 0x0034f2f0 0x0034f3af
+    .rdata 0x003e75d4 0x003e762b
+sdk/sofdec/cmptime.c
+    .text 0x0034f3b0 0x0034f3da
+sdk/sofdec/sfd/mps.c
+    .text 0x0034f3e0 0x00350929
+    .rdata 0x003e762c 0x003e7674
+    .data 0x00471f08 0x00472718
+    .data 0x00d1fad0 0x00d1fad4
+    .data 0x00d1faf8 0x00d1fafc
+sdk/sofdec/mwsfd/volume.c
+    .text 0x00350930 0x00350940
+sdk/sofdec/sfd/output.c
+    .text 0x00350940 0x00350dde
+    .rdata 0x003e7674 0x003e771c
+sdk/sofdec/sfd/adxt.c
+    .text 0x00350de0 0x00351eb8
+    .rdata 0x003e771c 0x003e7766
+    .data 0x00472718 0x00472738
+    .data 0x00d1facc 0x00d1fad0
+sdk/sofdec/sfd/supply.c
+    .text 0x00351ec0 0x00351f33
+    .rdata 0x003e7770 0x003e77a8
+sdk/sofdec/sfx/convert.c
+    .text 0x003521a0 0x0035226e
+sdk/sofdec/sfx/sfxcnv.c
+    .text 0x00352270 0x00352b9d
+    .rdata 0x003e7950 0x003e7a7a
+sdk/sofdec/sfx/sfx.c
+    .text 0x00352ba0 0x0035303b
+    .text 0x0035aae0 0x0035aaec
+    .rdata 0x003e7a7c 0x003e7b21
+    .data 0x004737d8 0x004737e4
+    .data 0x00d1f3c0 0x00d1f888
+sdk/sofdec/sfx/sfxz.c
+    .text 0x00353040 0x00353869
+    .rdata 0x003e7b24 0x003e7b54
+    .data 0x00d1f140 0x00d1f3ac
+sdk/sofdec/sfd/track.c
+    .text 0x00353870 0x00353ce1
+sdk/sofdec/sfd/info.c
+    .text 0x00353cf0 0x0035416f
+sdk/sofdec/sfd/stream.c
+    .text 0x00354170 0x00354dbe
+sdk/sofdec/sfd/timer.c
+    .text 0x00354dc0 0x00355103
+    .rdata 0x003e7b70 0x003e7b77
+    .data 0x004737f0 0x004737f8
+    .data 0x00d1f128 0x00d1f138
+sdk/sofdec/sfd/header.c
+    .text 0x00355110 0x003558f4
+    .data 0x004737f8 0x004739f8
+sdk/sofdec/sfd/pts.c
+    .text 0x00355900 0x00355c22
+sdk/sofdec/mpv/handle.c
+    .text 0x00355c30 0x00356219
+    .rdata 0x003e7b78 0x003e7c1c
+    .data 0x00473a04 0x00473a5c
+    .data 0x00d1ed20 0x00d1f124
+sdk/sofdec/mpv/header.c
+    .text 0x00356220 0x00357f51
+    .rdata 0x003e7c1c 0x003e7c40
+    .data 0x00473a68 0x00473b58
+    .data 0x00c2ea94 0x00c2eaa8
+sdk/sofdec/mpv/search.c
+    .text 0x00357f60 0x00358124
+sdk/sofdec/sfd/concat.c
+    .text 0x00358130 0x00358461
+sdk/sofdec/mpv/api.c
+    .text 0x00358470 0x00358e71
+    .rdata 0x003e7c40 0x003e7c88
+sdk/sofdec/mpv/error.c
+    .text 0x00358e80 0x00358f55
+    .data 0x00d1ed00 0x00d1ed14
+sdk/sofdec/mps/mps.c
+    .text 0x00358f60 0x003592d8
+    .rdata 0x003e7c88 0x003e7cdc
+    .data 0x00473b5c 0x00473b60
+    .data 0x00d1ecec 0x00d1ecf0
+sdk/sofdec/mps/decode.c
+    .text 0x003592e0 0x0035a9af
+sdk/sofdec/mps/start_code.c
+    .text 0x0035a9b0 0x0035a9f9
+sdk/sofdec/sfd/audio_clock.c
+    .text 0x0035aa00 0x0035aae0
+    .text 0x0035aaf0 0x0035b52b
+    .rdata 0x003e7ce0 0x003e7e83
+    .data 0x00473b60 0x00473b68
+    .data 0x00d1ece0 0x00d1ecec
+sdk/sofdec/sfx/alpha.c
+    .text 0x0035b530 0x0035c169
+    .data 0x00418a40 0x00418ad0
+    .data 0x00473b68 0x00473c78
+    .data 0x00473cc0 0x00473f08
+sdk/sofdec/cft/argb8888.c
+    .text 0x0035c170 0x0035ce3d
+    .rdata 0x003e7f00 0x003e7f4d
+    .data 0x00418ad0 0x0041a2d0
+sdk/sofdec/cft/int2smp.c
+    .text 0x0035ce40 0x0035dfcb
+    .rdata 0x003e7f78 0x003e7f99
+    .data 0x0041a2d0 0x0041bad0
+    .data 0x00c2ec60 0x00c6ec60
+    .data 0x00c6ec80 0x00c7ec80
+    .data 0x00c7eca0 0x00cfeca0
+    .data 0x00cfecc0 0x00d1ecc0
+sdk/sofdec/sfx/sfxa.c
+    .text 0x0035dfd0 0x0035e106
+    .data 0x00c2eb20 0x00c2ec48
+sdk/sofdec/cft/cft.c
+    .text 0x0035e110 0x0035e146
+    .rdata 0x003e7fe0 0x003e802c
+    .data 0x0041bad0 0x0041bad4
+    .data 0x00473f08 0x00473f10
+sdk/sofdec/sfx/sud.c
+    .text 0x0035e150 0x0035e155
+sdk/sofdec/mpv/decode.c
+    .text 0x0035e160 0x0035e57b
+sdk/sofdec/mpv/vlc.c
+    .text 0x0035e580 0x0035ffeb
+    .rdata 0x003e802c 0x003e80dc
+    .data 0x00473f10 0x00475510
+    .data 0x00c2eaac 0x00c2eb04
+sdk/sofdec/mpv/idct.c
+    .text 0x0035fff0 0x00360752
+    .rdata 0x003e80e0 0x003e8170
+    .data 0x00475518 0x00479780
+sdk/sofdec/mpv/setup.c
+    .text 0x00360760 0x00360dd9
+    .rdata 0x003e81a8 0x003e8270
+    .data 0x00479780 0x00479810
+    .data 0x00c2ea84 0x00c2ea88
+sdk/sofdec/cft/int2smp_sse.c
+    .text 0x00360de0 0x00361aae
+    .rdata 0x003e8270 0x003e82c3
+sdk/sofdec/cft/int1smp.c
+    .text 0x00361ab0 0x0036266e
+    .rdata 0x003e82c4 0x003e82e5
+sdk/sofdec/dct.c
+    .text 0x00362670 0x00362892
+    .rdata 0x003e82f0 0x003e8360
+    .data 0x00479810 0x00479c1c
+sdk/sofdec/mpv/block.c
+    .text 0x003628a0 0x0036d85b
+    .rdata 0x003e8360 0x003e836c
+sdk/sofdec/cft/int1smp_sse.c
+    .text 0x0036d860 0x0036e134
+    .rdata 0x003e8370 0x003e839b
+sdk/libcmt/stdlib/rand.c
+    .text 0x0036e134 0x0036e163
+sdk/libcmt/heap/delete.cpp
+    .text 0x0036e163 0x0036e168
+sdk/libcmt/heap/new.cpp
+    .text 0x0036e168 0x0036e176
+sdk/libcmt/math/floor.c
+    .text 0x0036e176 0x0036e249
+sdk/libcmt/stdio/sprintf.c
+    .text 0x0036e249 0x0036e2a1
+sdk/libcmt/cxx/purecall.c
+    .text 0x0036e2a1 0x0036e2b5
+    .data 0x00479c1c 0x00479c20
+sdk/libcmt/string/strncpy.asm
+    .text 0x0036e2c0 0x0036e3e4
+sdk/libcmt/stdlib/qsort.c
+    .text 0x0036e3f0 0x0036e6e3
+sdk/libcmt/stdio/swprintf.c
+    .text 0x0036e6e3 0x0036e752
+sdk/libcmt/convert/wcstol.c
+    .text 0x0036e752 0x0036e92e
+sdk/libcmt/startup/onexit.c
+    .text 0x0036e92e 0x0036ea20
+    .data 0x00d215ac 0x00d215b4
+sdk/libcmt/string/wcscpy.c
+    .text 0x0036ea20 0x0036ea3c
+sdk/libcmt/math/ceil.c
+    .text 0x0036ea3c 0x0036eb0f
+sdk/libcmt/string/memcpy.asm
+    .text 0x0036eb10 0x0036ee4d
+sdk/libcmt/cxx/array_iterators.cpp
+    .text 0x0036ee4d 0x0036ef6d
+sdk/libcmt/cxx/exception.cpp
+    .text 0x0036ef6d 0x0036f00c
+    .rdata 0x003e83dc 0x003e83f6
+sdk/libcmt/cxx/type_info.cpp
+    .text 0x0036f00c 0x0036f06e
+    .rdata 0x003e83f8 0x003e83fc
+sdk/libcmt/string/strstr.asm
+    .text 0x0036f070 0x0036f0f6
+sdk/libcmt/heap/malloc.c
+    .text 0x0036f0f6 0x0036f15b
+    .data 0x00d215a8 0x00d215ac
+sdk/libcmt/stdio/fclose.c
+    .text 0x0036f15b 0x0036f1f8
+sdk/libcmt/string/strchr.asm
+    .text 0x0036f200 0x0036f2ce
+sdk/libcmt/math/control87.c
+    .text 0x0036f2ce 0x0036f436
+sdk/libcmt/heap/new_array.cpp
+    .text 0x0036f436 0x0036f43b
+sdk/libcmt/heap/delete_array.cpp
+    .text 0x0036f43b 0x0036f440
+sdk/libcmt/time/time.c
+    .text 0x0036f440 0x0036f478
+sdk/libcmt/string/stricmp.c
+    .text 0x0036f478 0x0036f4bb
+sdk/libcmt/helpers/allmul.asm
+    .text 0x0036f4c0 0x0036f4f4
+sdk/libcmt/seh/seh_prolog.asm
+    .text 0x0036f4f4 0x0036f540
+sdk/libcmt/seh/except_handler3.asm
+    .text 0x0036f540 0x0036f635
+sdk/libcmt/seh/exsup.asm
+    .text 0x0036f638 0x0036f726
+    .data 0x0041baf0 0x0041bb00
+sdk/libcmt/stdio/snprintf.c
+    .text 0x0036f726 0x0036f77d
+sdk/libcmt/helpers/aullshr.asm
+    .text 0x0036f780 0x0036f79f
+sdk/libcmt/helpers/aullrem.asm
+    .text 0x0036f7a0 0x0036f815
+sdk/libcmt/string/wcsncpy.c
+    .text 0x0036f815 0x0036f852
+sdk/libcmt/string/wcsstr.c
+    .text 0x0036f852 0x0036f8b0
+sdk/libcmt/string/wcslen.c
+    .text 0x0036f8b0 0x0036f8c6
+sdk/libcmt/string/wcscmp.c
+    .text 0x0036f8c6 0x0036f8f8
+sdk/libcmt/stdio/snwprintf.c
+    .text 0x0036f8f8 0x0036f968
+sdk/libcmt/stdio/vsprintf.c
+    .text 0x0036f968 0x0036f9bf
+sdk/libcmt/stdio/vsnprintf.c
+    .text 0x0036f9bf 0x0036fa15
+sdk/libcmt/string/strnicmp.c
+    .text 0x0036fa15 0x0036fa6a
+sdk/libcmt/helpers/chkstk.asm
+    .text 0x0036fa70 0x0036fab1
+sdk/libcmt/helpers/alldiv.asm
+    .text 0x0036fac0 0x0036fb6a
+sdk/libcmt/helpers/aulldiv.asm
+    .text 0x0036fb70 0x0036fbd8
+sdk/libcmt/helpers/allshr.asm
+    .text 0x0036fbe0 0x0036fc01
+sdk/libcmt/math/fpinit.c
+    .text 0x0036fc01 0x0036fc4e
+    .data 0x0041bb00 0x0041bb14
+    .data 0x00479c20 0x00479c24
+sdk/libcmt/math/fpclass.c
+    .text 0x0036fc4e 0x0036fcea
+sdk/libcmt/math/acos.asm
+    .text 0x0036fcec 0x0036fdb7
+    .data 0x0041bb14 0x0041bb19
+sdk/libcmt/helpers/ftol2.asm
+    .text 0x0036fdb8 0x0036fe2d
+sdk/libcmt/math/sinh.asm
+    .text 0x0036fe30 0x0036fe60
+sdk/libcmt/math/pow.asm
+    .text 0x0036fe60 0x00370075
+    .data 0x0041bb1c 0x0041bb28
+sdk/libcmt/convert/atox.c
+    .text 0x00370075 0x0037014b
+sdk/libcmt/string/wcsnicmp.c
+    .text 0x0037014b 0x003701e9
+sdk/libcmt/helpers/allrem.asm
+    .text 0x003701f0 0x003702a2
+sdk/libcmt/ctype/toupper.c
+    .text 0x003702a2 0x003702d3
+sdk/libcmt/string/strtok.c
+    .text 0x003702d3 0x00370378
+sdk/libcmt/helpers/allshl.asm
+    .text 0x00370380 0x0037039f
+sdk/libcmt/ctype/towlower.c
+    .text 0x0037039f 0x003703e6
+sdk/libcmt/string/strncat.asm
+    .text 0x003703f0 0x00370525
+sdk/libcmt/helpers/alldvrm.asm
+    .text 0x00370530 0x0037060f
+sdk/libcmt/string/strncmp.asm
+    .text 0x00370610 0x00370649
+sdk/libcmt/convert/strtol.c
+    .text 0x00370649 0x00370809
+sdk/libcmt/stdio/sscanf.c
+    .text 0x00370809 0x00370843
+sdk/libcmt/startup/tidtable.c
+    .text 0x00370843 0x00370a53
+    .data 0x00479c28 0x00479c34
+    .data 0x00d21344 0x00d21348
+    .data 0x00d215b8 0x00d215bc
+sdk/libcmt/heap/free.c
+    .text 0x00370a53 0x00370aab
+sdk/libcmt/math/fpexcept.c
+    .text 0x00370aab 0x00371122
+    .data 0x0041bb30 0x0041bc18
+sdk/libcmt/math/frnd.c
+    .text 0x00371122 0x00371133
+sdk/libcmt/math/util.c
+    .text 0x00371133 0x0037126c
+    .data 0x0041bc18 0x0041bc40
+sdk/libcmt/math/fpctrl.c
+    .text 0x0037126c 0x003712fd
+    .data 0x0041bc40 0x0041bc56
+sdk/libcmt/stdio/flsbuf.c
+    .text 0x003712fd 0x00371416
+sdk/libcmt/stdio/output.c
+    .text 0x00371416 0x00371c2b
+    .rdata 0x003e8508 0x003e857a
+sdk/libcmt/startup/amsg_exit.c
+    .text 0x00371c2b 0x00371c47
+    .data 0x0041bc58 0x0041bc5c
+sdk/libcmt/stdio/woutput.c
+    .text 0x00371c47 0x00372492
+sdk/libcmt/startup/dosmaperr.c
+    .text 0x00372492 0x00372517
+    .data 0x0041bc60 0x0041bdc8
+sdk/libcmt/convert/wchtodig.c
+    .text 0x00372517 0x0037268d
+sdk/libcmt/ctype/iswctype.c
+    .text 0x0037268d 0x003726bd
+sdk/libcmt/heap/realloc.c
+    .text 0x003726bd 0x003727aa
+sdk/libcmt/startup/exit.c
+    .text 0x003727aa 0x0037288c
+    .data 0x00479c48 0x00479c50
+sdk/libcmt/heap/msize.c
+    .text 0x0037288c 0x003728e5
+sdk/libcmt/eh/terminate.cpp
+    .text 0x003728e5 0x0037294e
+    .data 0x0041bdc8 0x0041bdcc
+sdk/libcmt/startup/lock.c
+    .text 0x0037294e 0x00372aa0
+    .data 0x0041bdd0 0x0041bef8
+    .data 0x00479c58 0x00479de0
+sdk/libcmt/heap/callnewh.c
+    .text 0x00372aa0 0x00372abb
+    .data 0x00479de0 0x00479de4
+sdk/libcmt/heap/newmode.c
+    .data 0x00479de4 0x00479de8
+sdk/libcmt/stdio/cflush.c
+    .data 0x00479de8 0x00479dec
+sdk/libcmt/ctype/nlsdata2.c
+    .data 0x00479dfc 0x00479e18
+sdk/libcmt/stdio/file.c
+    .text 0x00372abb 0x00372c1c
+    .data 0x0041bef8 0x0041c190
+    .data 0x00d215a0 0x00d215a8
+sdk/libcmt/convert/cfltcvt_tab.c
+    .data 0x0041c190 0x0041c1a8
+sdk/libcmt/lowio/write.c
+    .text 0x00372c1c 0x00372e52
+sdk/libcmt/stdio/fflush.c
+    .text 0x00372e52 0x00372fbb
+sdk/libcmt/lowio/close.c
+    .text 0x00372fbb 0x003730d7
+sdk/libcmt/stdio/freebuf.c
+    .text 0x003730d7 0x00373102
+sdk/libcmt/math/fp8.c
+    .text 0x00373102 0x00373114
+sdk/libcmt/ctype/tolower.c
+    .text 0x00373114 0x00373145
+sdk/libcmt/string/ascii_stricmp.asm
+    .text 0x00373150 0x0037319e
+sdk/libcmt/string/ascii_strnicmp.asm
+    .text 0x003731a0 0x00373201
+sdk/libcmt/convert/cvt.c
+    .text 0x00373201 0x003735fd
+    .rdata 0x003e8614 0x003e861a
+sdk/libcmt/math/trandisp.asm
+    .text 0x00373600 0x003737ca
+    .data 0x0041c1a8 0x0041c1d4
+sdk/libcmt/math/error_handling.asm
+    .text 0x003737cc 0x0037381f
+sdk/libcmt/math/support.asm
+    .text 0x00373820 0x003739ac
+sdk/libcmt/math/fsinh.asm
+    .text 0x003739ac 0x00373aa8
+    .data 0x0041c1d4 0x0041c23e
+sdk/libcmt/convert/infinity.c
+    .data 0x0041c240 0x0041c24a
+sdk/libcmt/math/ctrandisp.asm
+    .text 0x00373aa8 0x00373d28
+sdk/libcmt/math/exp.asm
+    .text 0x00373d28 0x00373f1f
+    .data 0x0041c24a 0x0041c29a
+sdk/libcmt/math/powhlp.c
+    .text 0x00373f1f 0x003740d6
+sdk/libcmt/mbcs/ismbspc.c
+    .text 0x003740d6 0x00374106
+sdk/libcmt/ctype/isctype.c
+    .text 0x00374106 0x00374127
+    .rdata 0x003e8690 0x003e8b94
+    .data 0x0041c29c 0x0041c2a4
+sdk/libcmt/ctype/nlsdata.c
+    .data 0x0041c2a4 0x0041c2b0
+sdk/libcmt/startup/xcptacttab.c
+    .data 0x0041c2b0 0x0041c338
+sdk/libcmt/stdio/input.c
+    .text 0x00374127 0x00374cec
+sdk/libcmt/heap/calloc.c
+    .text 0x00374cec 0x00374d39
+sdk/libcmt/mbcs/mbctype.c
+    .text 0x00374d39 0x00374fbc
+    .data 0x0041c338 0x0041c46c
+    .data 0x00479e1c 0x00479e20
+    .data 0x00d21340 0x00d21344
+    .data 0x00d21348 0x00d2134c
+    .data 0x00d21360 0x00d21468
+    .data 0x00d21480 0x00d215a0
+    .data 0x00d215b4 0x00d215b8
+sdk/libcmt/startup/thread_notification.c
+    .text 0x00374fbc 0x00374fe6
+sdk/libcmt/math/matherr.c
+    .text 0x00374fe6 0x00374fe9
+    .data 0x0041c46c 0x0041c470
+sdk/libcmt/lowio/lseek.c
+    .text 0x00374fe9 0x00375106
+sdk/libcmt/lowio/ioinit.c
+    .text 0x00375106 0x0037516b
+    .data 0x0041c470 0x0041c498
+    .data 0x00d21234 0x00d21340
+sdk/libcmt/stdio/getbuf.c
+    .text 0x0037516b 0x003751af
+sdk/libcmt/lowio/isatty.c
+    .text 0x003751af 0x003751d9
+sdk/libcmt/mbcs/wctomb.c
+    .text 0x003751d9 0x00375204
+sdk/libcmt/helpers/aulldvrm.asm
+    .text 0x00375210 0x003752a5
+sdk/libcmt/startup/crt0msg.c
+    .text 0x003752a5 0x003752f3
+    .data 0x0041c4a0 0x0041c538
+    .data 0x00479e20 0x00479e24
+sdk/libcmt/stdio/fputwc.c
+    .text 0x003752f3 0x003753b8
+sdk/libcmt/mbcs/mbtowc.c
+    .text 0x003753b8 0x003753ef
+sdk/libcmt/startup/initcrit.c
+    .text 0x003753ef 0x00375460
+    .data 0x00479e24 0x00479e28
+sdk/libcmt/stdio/closeall.c
+    .text 0x00375460 0x003754e4
+sdk/libcmt/lowio/lseeki64.c
+    .text 0x003754e4 0x00375565
+sdk/libcmt/lowio/osfinfo.c
+    .text 0x00375565 0x003756b1
+sdk/libcmt/lowio/commit.c
+    .text 0x003756b1 0x0037576b
+sdk/libcmt/convert/intrncvt.c
+    .text 0x0037576b 0x00375ae9
+    .data 0x0041c538 0x0041c568
+sdk/libcmt/convert/fptostr.c
+    .text 0x00375ae9 0x00375b68
+sdk/libcmt/convert/fltout.c
+    .text 0x00375b68 0x00375c87
+sdk/libcmt/math/fptrap.c
+    .text 0x00375c87 0x00375c90
+sdk/libcmt/math/87except.c
+    .text 0x00375c90 0x00375d6d
+sdk/libcmt/stdio/filbuf.c
+    .text 0x00375d6d 0x00375e4e
+sdk/libcmt/stdio/ungetc.c
+    .text 0x00375e4e 0x00375eba
+sdk/libcmt/ctype/isspace.c
+    .text 0x00375eba 0x00375ee3
+sdk/libcmt/stdio/flswbuf.c
+    .text 0x00375ee3 0x0037600b
+sdk/libcmt/lowio/read.c
+    .text 0x0037600b 0x0037628d
+sdk/libcmt/convert/mantold.c
+    .text 0x0037628d 0x00376435
+sdk/libcmt/convert/strgtold.c
+    .text 0x00376435 0x003768ac
+sdk/libcmt/convert/x10fout.c
+    .text 0x003768ac 0x00376b23
+    .rdata 0x003e8f84 0x003e8fa3
+sdk/libcmt/convert/tenpow.c
+    .text 0x00376b23 0x00376dbb
+    .data 0x0041c568 0x0041c824
+sdk/libcpmt/string.cpp
+    .text 0x00376dc0 0x00376e3f
+    .text 0x00379ef0 0x00379f02
+    .rdata 0x003e8fa4 0x003e8fcc
+sdk/xapi/performance_counter.c
+    .text 0x00376e40 0x00376e65
+sdk/xapi/multi_byte.c
+    .text 0x00376e65 0x00377076
+    .data 0x0041c828 0x0041ccc4
+sdk/xapi/muldiv.asm
+    .text 0x00377080 0x003771a0
+sdk/xapi/soundtrack.c
+    .text 0x003771a0 0x00377230
+    .rdata 0x003e8fcc 0x003e8fff
+    .rdata 0x003e9040 0x003e9050
+sdk/adx/cfg.c
+    .text 0x00377240 0x0037740e
+    .data 0x00479e30 0x00479e40
+    .data 0x00c10ee0 0x00c11320
+sdk/adx/adxenc.c
+    .text 0x00377410 0x00378d57
+    .rdata 0x003e90a0 0x003e90d2
+    .data 0x0041ccc4 0x0041ccd0
+    .data 0x00479f48 0x00479f58
+    .data 0x00c0ed60 0x00c10ee0
+sdk/libcmt/eh/trnsctrl.cpp
+    .text 0x00378d60 0x00378d90
+    .text 0x00378d97 0x00378de9
+    .text 0x00378e1f 0x0037913b
+sdk/libcmt/eh/call_member.asm
+    .text 0x00378d90 0x00378d97
+sdk/libcmt/eh/cxx_frame_handler.asm
+    .text 0x00378de9 0x00378e1f
+sdk/libcmt/eh/ehprolog.asm
+    .text 0x0037913c 0x0037915b
+sdk/libcmt/eh/throw.cpp
+    .text 0x0037915b 0x00379194
+    .rdata 0x003e90e0 0x003e9100
+sdk/libcmt/eh/frame.cpp
+    .text 0x00379194 0x00379a1f
+sdk/libcmt/eh/lowhelpr.asm
+    .text 0x00379a20 0x00379a6c
+sdk/libcmt/eh/unhandld.cpp
+    .text 0x00379a6c 0x00379ad0
+    .data 0x0041ccd0 0x0041ccd8
+    .data 0x00479f58 0x00479f5c
+sdk/libcmt/eh/validate.cpp
+    .text 0x00379ad0 0x00379b1d
+sdk/xapi/bad_pointer.c
+    .text 0x00379b1d 0x00379bf9
+sdk/libcmt/security/secchk.c
+    .text 0x00379bf9 0x00379c37
+sdk/libcmt/math/asin.asm
+    .text 0x00379c38 0x00379d03
+    .data 0x0045b724 0x0045b729
+sdk/libcmt/security/seccinit.c
+    .text 0x00379d03 0x00379d5d
+    .data 0x0041ccd8 0x0041ce00
+sdk/libcmt/security/secfail.c
+    .text 0x00379d5d 0x00379ee5
+    .rdata 0x00415eac 0x0041606f
+    .data 0x00c0ec24 0x00c0ec28
+sdk/d3dx/math.cpp
+    D3DX 0x0037a480 0x0037a6a8
+sdk/xpp/mu/device.cpp
+    XPP 0x003d9618 0x003d9694
+    XPP 0x003d97c0 0x003d98cc
+    XPP 0x003da668 0x003daad8
+    XPP 0x003e13d4 0x003e13e1
+    XPP 0x003e13e4 0x003e13f2
+    .data 0x0045b748 0x0045e758
+sdk/dsound/directsound.cpp
+    DSOUND 0x0037a6c0 0x0037cf36
+    DSOUND 0x00383be0 0x00383c1e
+    DSOUND 0x00396318 0x00396404
+    DSOUND 0x0039640c 0x0039644c
+    DSOUND 0x0039646c 0x003964d0
+    DSOUND 0x00396608 0x0039661c
+    DSOUND 0x00396620 0x00396624
+    DSOUND 0x00396648 0x00396678
+    DSOUND 0x00396cd8 0x00396cfc
+    DSOUND 0x00396d04 0x00396d30
+    .rdata 0x003e1cf4 0x003e1d38
+    .rdata 0x003e1d48 0x003e1d58
+sdk/dsound/memory.cpp
+    DSOUND 0x0037cf36 0x0037d18a
+    DSOUND 0x00383c20 0x00383cf2
+    DSOUND 0x003962f8 0x00396318
+    DSOUND 0x00396624 0x0039662c
+    DSOUND 0x00396c4c 0x00396c50
+    DSOUND 0x00396cfc 0x00396d04
+sdk/dsound/hrtf.cpp
+    DSOUND 0x0037d18a 0x0037da1a
+    DSOUND 0x00383cf4 0x003962f6
+sdk/dsound/gp_dsp.cpp
+    DSOUND 0x0037da1a 0x0037de97
+    DSOUND 0x00396678 0x00396c44
+sdk/dsound/apu.cpp
+    .text 0x0032f869 0x0032f871
+    DSOUND 0x0037de97 0x0037ebd0
+    DSOUND 0x0039661c 0x00396620
+    DSOUND 0x00396634 0x0039663c
+    DSOUND 0x00396640 0x00396644
+    DSOUND 0x00396d30 0x00396da0
+    DSOUND 0x00396db8 0x00396eb8
+    .rdata 0x003e1d64 0x003e1d78
+sdk/dsound/heap.cpp
+    DSOUND 0x0037ebd0 0x0037f291
+    DSOUND 0x0039662c 0x00396634
+    DSOUND 0x0039663c 0x00396640
+    DSOUND 0x00396da4 0x00396dac
+    .rdata 0x003e1d78 0x003e1d8c
+sdk/dsound/voice.cpp
+    DSOUND 0x0037f291 0x00380960
+    DSOUND 0x003964d0 0x00396514
+    DSOUND 0x00396c50 0x00396c54
+    .rdata 0x003e1d8c 0x003e1db4
+sdk/dsound/buffer.cpp
+    DSOUND 0x00380960 0x003815fb
+    .rdata 0x003e1db4 0x003e1ddc
+sdk/dsound/reverb.cpp
+    DSOUND 0x003815fb 0x003820c0
+    DSOUND 0x00396520 0x003965c8
+sdk/dsound/dsp.cpp
+    DSOUND 0x003820c0 0x00382482
+    DSOUND 0x00396db0 0x00396db8
+sdk/dsound/apu_setup.cpp
+    DSOUND 0x00382482 0x003830ab
+    DSOUND 0x00396404 0x0039640c
+    DSOUND 0x0039644c 0x0039646c
+    DSOUND 0x003965c8 0x003965d0
+    .rdata 0x003e1df4 0x003e1df8
+sdk/dsound/ac97.cpp
+    DSOUND 0x003830ab 0x003838f2
+    DSOUND 0x003965d4 0x00396604
+    DSOUND 0x00396c60 0x00396cd8
+sdk/dsound/ep_dsp.cpp
+    DSOUND 0x003838f2 0x00383bda
+    DOLBY 0x00dba600 0x00dc1780
+sdk/xonline/xonline.cpp
+    XONLINE 0x00396ec0 0x00396f5f
+    .data 0x0045e9cc 0x0045e9d0
+sdk/xonline/startup.cpp
+    XONLINE 0x00396f5f 0x003978a1
+    .data 0x00416908 0x00416972
+    .data 0x0045e9d0 0x0045e9d4
+    XON_RD 0x00dc1780 0x00dc18c6
+sdk/xonline/users.cpp
+    XONLINE 0x003978a1 0x00397eb9
+    XON_RD 0x00dc18c8 0x00dc1915
+sdk/xonline/logon_tasks.cpp
+    XONLINE 0x00397eb9 0x00399410
+    .data 0x00416974 0x004169ac
+    XON_RD 0x00dc1918 0x00dc1980
+sdk/xonline/tickets.cpp
+    XONLINE 0x00399410 0x0039a719
+sdk/xonline/logon.cpp
+    XONLINE 0x0039a719 0x0039c5de
+    XON_RD 0x00dc1984 0x00dc199d
+sdk/xonline/presence.cpp
+    XONLINE 0x0039c5de 0x0039f0a8
+    .data 0x004169ac 0x004169b4
+    XON_RD 0x00dc19bc 0x00dc19d4
+sdk/xonline/http_request.cpp
+    XONLINE 0x0039f0a8 0x003a0453
+    XON_RD 0x00dc19d4 0x00dc1a1c
+sdk/xonline/stats.cpp
+    XONLINE 0x003a0453 0x003a10ae
+    .data 0x004169b4 0x004169d0
+    XON_RD 0x00dc1a1c 0x00dc1a8d
+sdk/xonline/notify.cpp
+    XONLINE 0x003a10ae 0x003a1468
+sdk/xonline/kerberos_asn1.c
+    XONLINE 0x003a1468 0x003a43b8
+    XON_RD 0x00dc1b48 0x00dc1e84
+sdk/xonline/cache.cpp
+    XONLINE 0x003a43b8 0x003a67f6
+    XON_RD 0x00dc1e88 0x00dc1f70
+sdk/xonline/http.cpp
+    XONLINE 0x003a67f6 0x003a75f4
+    .data 0x004169d0 0x00418140
+    .data 0x0045e9ec 0x0045e9f4
+    XON_RD 0x00dc1f70 0x00dc21be
+sdk/xonline/memory.cpp
+    XONLINE 0x003a75f4 0x003a76bf
+sdk/xonline/io_task.cpp
+    XONLINE 0x003a76bf 0x003a7af0
+sdk/xonline/kerberos.cpp
+    XONLINE 0x003a7af0 0x003aa4f0
+    .data 0x0045ea68 0x0045ea74
+    XON_RD 0x00dc21c8 0x00dc223c
+sdk/xonline/message.cpp
+    XONLINE 0x003aa4f0 0x003aa66e
+    .data 0x00418150 0x004181c0
+    XON_RD 0x00dc2240 0x00dc228c
+sdk/xonline/messaging.cpp
+    XONLINE 0x003aa66e 0x003abd68
+    .data 0x0045ea74 0x0045ea7c
+    XON_RD 0x00dc228c 0x00dc22a5
+sdk/xonline/upnp.cpp
+    XONLINE 0x003abd68 0x003ad2e4
+    .data 0x004181c0 0x00418260
+    XON_RD 0x00dc2398 0x00dc23dd
+    XON_RD 0x00dc2410 0x00dc251a
+    XON_RD 0x00dc25dc 0x00dc268c
+    XON_RD 0x00dc2690 0x00dc299d
+sdk/xonline/util.cpp
+    XONLINE 0x003ad2e4 0x003ad3fe
+sdk/xonline/signature.cpp
+    XONLINE 0x003ad3fe 0x003ad536
+sdk/xonline/requests.cpp
+    XONLINE 0x003ad536 0x003ad6f4
+    .data 0x00418260 0x00418270
+sdk/xonline/kerberos_data.cpp
+    .data 0x00418140 0x00418150
+    XON_RD 0x00dc21c0 0x00dc21c8
+sdk/xonline/msasn1.cpp
+    XONLINE 0x003ad6f4 0x003af75b
+    .data 0x00418270 0x00418278
+    XON_RD 0x00dc29b0 0x00dc2bf9
+sdk/xonline/stats_data.cpp
+    XONLINE 0x003af75b 0x003af7bb
+    .data 0x00418278 0x00418288
+    XON_RD 0x00dc2bfc 0x00dc2c8a
+sdk/xnet/api.cpp
+    XNET 0x003af7c0 0x003afc53
+    .rdata 0x003e1df8 0x003e1e08
+    .data 0x0045e9d8 0x0045e9dc
+sdk/xnet/sock/socket.cpp
+    XNET 0x003afc53 0x003b0582
+    XNET 0x003b0591 0x003b0758
+sdk/xnet/sock/htons.asm
+    XNET 0x003b0582 0x003b0591
+sdk/xnet/sock/winsock.cpp
+    XNET 0x003b0758 0x003b1a47
+sdk/xnet/config.cpp
+    XNET 0x003b1a47 0x003b1b30
+    XNET 0x003b1b5a 0x003b1f1f
+sdk/xnet/config_sum.asm
+    XNET 0x003b1b30 0x003b1b5a
+sdk/xnet/ip/ip.cpp
+    XNET 0x003b1f1f 0x003b20ef
+    XNET 0x003b210a 0x003b2359
+    XNET 0x003c1288 0x003c1348
+sdk/xnet/ip/call_code.asm
+    XNET 0x003b20ef 0x003b210a
+sdk/xnet/ip/route.cpp
+    XNET 0x003b2359 0x003b279a
+    XNET 0x003b27d7 0x003b2aa3
+sdk/xnet/ip/online.cpp
+    XNET 0x003b2aa3 0x003b3038
+sdk/xnet/ip/sec.cpp
+    XNET 0x003b3038 0x003b516e
+    XNET 0x003c1280 0x003c1288
+sdk/xnet/ip/recv.cpp
+    XNET 0x003b279a 0x003b27d7
+    XNET 0x003b516e 0x003b6cad
+sdk/xnet/base.cpp
+    XNET 0x003b6cad 0x003b7844
+    XNET 0x003c1348 0x003c1434
+sdk/xnet/nic.cpp
+    XNET 0x003b7844 0x003b8527
+    .data 0x0045e9f8 0x0045ea68
+sdk/xnet/dns.cpp
+    XNET 0x003b8527 0x003b8bd2
+sdk/xnet/qos.cpp
+    XNET 0x003b8bd2 0x003ba666
+sdk/xnet/addressing/addressing.cpp
+    XNET 0x003ba666 0x003bd77f
+    XNET 0x003c1438 0x003c1448
+sdk/xnet/enet.cpp
+    XNET 0x003bd77f 0x003be135
+sdk/xnet/time.cpp
+    XNET 0x003be135 0x003be325
+    XNET 0x003c144c 0x003c144f
+sdk/xnet/sock/tcp.cpp
+    XNET 0x003be325 0x003c03e2
+sdk/xnet/sock/udp.cpp
+    XNET 0x003c03e2 0x003c0b5f
+sdk/xnet/checksum.asm
+    XNET 0x003c0b60 0x003c0cac
+sdk/xnet/icmp.cpp
+    XNET 0x003c0cac 0x003c0e0a
+sdk/xnet/md5.cpp
+    XNET 0x003c0e0a 0x003c127c
+    XNET 0x003c1458 0x003c1558
+sdk/sofdec/mpv/slice.c
+    PSFD00 0x003c1560 0x003c292b
+sdk/sofdec/mpv/macroblock.c
+    PSFD00 0x003c2930 0x003c4117
+sdk/xgraphics/swizzle.cpp
+    XGRPH 0x003c4120 0x003c44ae
+sdk/xgraphics/format.cpp
+    XGRPH 0x003c44ae 0x003c4522
+sdk/xgraphics/swizzle_rect.cpp
+    XGRPH 0x003c4522 0x003c5039
+sdk/xgraphics/texture.cpp
+    XGRPH 0x003c5039 0x003c5242
+sdk/d3d8/state/edge_antialias.cpp
+    D3D 0x003c5260 0x003c529c
+sdk/d3d8/state/shadow_func.cpp
+    D3D 0x003c52a0 0x003c52df
+sdk/d3d8/state/cull_depth_stencil.cpp
+    D3D 0x003c52e0 0x003c5692
+sdk/d3d8/state/line_width.cpp
+    D3D 0x003c56a0 0x003c5791
+sdk/d3d8/state/yuv_enable.cpp
+    D3D 0x003c57a0 0x003c57d4
+sdk/d3d8/state/occlusion_cull.cpp
+    D3D 0x003c57e0 0x003c5911
+sdk/d3d8/state/z_bias.cpp
+    D3D 0x003c5920 0x003c59c8
+sdk/d3d8/state/multisample.cpp
+    D3D 0x003c59d0 0x003c5aa9
+sdk/d3d8/state/logic_op.cpp
+    D3D 0x003c5ab0 0x003c5b0c
+sdk/d3d8/state/fill_mode.cpp
+    D3D 0x003c5b10 0x003c5b5e
+sdk/d3d8/state/back_faces.cpp
+    D3D 0x003c5b60 0x003c5bd3
+sdk/d3d8/state/vertex_blend.cpp
+    D3D 0x003c5be0 0x003c5c2d
+sdk/d3d8/state/texture_modes.cpp
+    D3D 0x003c5c30 0x003c5c52
+sdk/d3d8/state/simple.cpp
+    D3D 0x003c5c60 0x003c5c87
+sdk/d3d8/state/texcoord_index.cpp
+    D3D 0x003c5c90 0x003c5e0b
+    .data 0x004527d8 0x004527f8
+sdk/d3d8/state/texture_stage_state.cpp
+    D3D 0x003c5e10 0x003c5f5e
+    .rdata 0x003e9170 0x003e91c8
+sdk/d3d8/state/bump_env.cpp
+    D3D 0x003c5f60 0x003c5fc8
+sdk/d3d8/viewport_commands.cpp
+    D3D 0x003c5fd0 0x003c62fd
+sdk/d3d8/control.cpp
+    D3D 0x003c6300 0x003c635d
+sdk/d3d8/render_target.cpp
+    D3D 0x003c6360 0x003c6d83
+    D3D 0x003d4910 0x003d492c
+    D3D 0x003d49c0 0x003d49d8
+sdk/d3d8/gamma_ramp.cpp
+    D3D 0x003c6d90 0x003c6e10
+sdk/d3d8/copy_rects.cpp
+    D3D 0x003c6e10 0x003c7151
+sdk/d3d8/transform_light.cpp
+    D3D 0x003c7160 0x003c799f
+    D3D 0x003d4bf8 0x003d4c20
+sdk/d3d8/texture_set.cpp
+    D3D 0x003c79a0 0x003c7be5
+sdk/d3d8/visibility.cpp
+    D3D 0x003c7bf0 0x003c7cab
+sdk/d3d8/vertical_blank.cpp
+    D3D 0x003c7cb0 0x003c7cd4
+sdk/d3d8/tile.cpp
+    D3D 0x003c7ce0 0x003c7da1
+sdk/d3d8/scissors.cpp
+    D3D 0x003c7db0 0x003c809a
+sdk/d3d8/persist_surface.cpp
+    D3D 0x003c80a0 0x003c8112
+sdk/d3d8/persist_display.cpp
+    D3D 0x003c8120 0x003c82ac
+    D3D 0x003d9288 0x003d9290
+sdk/d3d8/flicker_filter.cpp
+    D3D 0x003c82b0 0x003c82ea
+    D3D 0x003d9284 0x003d9288
+sdk/d3d8/screen_offset.cpp
+    D3D 0x003c82f0 0x003c833d
+sdk/d3d8/debug_state.cpp
+    D3D 0x003c8340 0x003c8578
+sdk/d3d8/surface_level.cpp
+    D3D 0x003c8580 0x003c85c6
+sdk/d3d8/vertex_format.cpp
+    D3D 0x003c85d0 0x003c878f
+    D3D 0x003d4e80 0x003d4e90
+    D3D 0x003d93a8 0x003d9468
+sdk/d3d8/vertex_program.cpp
+    D3D 0x003c8790 0x003c8922
+    D3D 0x003d8678 0x003d9278
+sdk/d3d8/vertex_select.cpp
+    D3D 0x003c8930 0x003c89e4
+sdk/d3d8/constant_mode.cpp
+    D3D 0x003c89f0 0x003c8cbe
+    D3D 0x003d4af0 0x003d4b00
+    D3D 0x003d4bb0 0x003d4bf0
+    D3D 0x003d4c20 0x003d4c50
+sdk/d3d8/declaration_constants.cpp
+    D3D 0x003c8cc0 0x003c8db7
+sdk/d3d8/vertex_shader_create.cpp
+    D3D 0x003c8dc0 0x003c902d
+    D3D 0x003d4c50 0x003d4e80
+sdk/d3d8/vertex_shader.cpp
+    D3D 0x003c9030 0x003c92a2
+    D3D 0x003d9290 0x003d93a8
+sdk/d3d8/pixel_shader.cpp
+    D3D 0x003c92b0 0x003c9503
+sdk/d3d8/pixel_shader_constant.cpp
+    D3D 0x003c9510 0x003c97d5
+    .data 0x00452800 0x00452860
+    .data 0x00c06150 0x00c06160
+sdk/d3d8/draw.cpp
+    D3D 0x003c97e0 0x003c9e6b
+sdk/d3d8/resource_destroy.cpp
+    D3D 0x003c9e70 0x003c9f6a
+    D3D 0x003d9580 0x003d9584
+sdk/d3d8/resource_release.cpp
+    D3D 0x003c9f70 0x003c9fc9
+sdk/d3d8/resource.cpp
+    D3D 0x003c9fd0 0x003ca26a
+sdk/d3d8/clear.cpp
+    D3D 0x003ca270 0x003ca67c
+sdk/d3d8/push/create.cpp
+    D3D 0x003ca680 0x003ca71a
+    D3D 0x003d9588 0x003d9590
+sdk/d3d8/push/push.cpp
+    D3D 0x003ca720 0x003cae7c
+    D3D 0x003d5f10 0x003d5f14
+    D3D 0x003d83c0 0x003d83c4
+sdk/d3d8/push/flush.cpp
+    D3D 0x003cae80 0x003caead
+sdk/d3d8/push/matrix.cpp
+    D3D 0x003caeb0 0x003caf12
+sdk/d3d8/push/run.cpp
+    D3D 0x003caf20 0x003cb2cd
+    D3D 0x003d49d8 0x003d4ad0
+    D3D 0x003d4ad4 0x003d4ad8
+    D3D 0x003d4e90 0x003d4ef0
+sdk/d3d8/own_draw.cpp
+    D3D 0x003cb2d0 0x003cbc11
+    D3D 0x003d4930 0x003d49ac
+    D3D 0x003d49b0 0x003d49c0
+    D3D 0x003d4ef0 0x003d5008
+sdk/d3d8/swap.cpp
+    D3D 0x003cbc20 0x003cc249
+sdk/d3d8/draw_texture.cpp
+    D3D 0x003cc250 0x003cc307
+sdk/d3d8/create_device.cpp
+    D3D 0x003cc310 0x003cc3ba
+sdk/d3d8/math/float.cpp
+    D3D 0x003cc3c0 0x003cc44b
+sdk/d3d8/math/vector.cpp
+    D3D 0x003cc450 0x003cc547
+    .data 0x00452860 0x00452868
+sdk/d3d8/math/matrix_multiply.cpp
+    D3D 0x003cc550 0x003cc64a
+sdk/d3d8/math/matrix_invert.cpp
+    D3D 0x003cc650 0x003ccb7a
+sdk/d3d8/math/power.cpp
+    D3D 0x003ccb80 0x003ccc3e
+    D3D 0x003d5008 0x003d5108
+sdk/d3d8/device.cpp
+    D3D 0x003ccc40 0x003ce655
+    D3D 0x003d5108 0x003d52dc
+    D3D 0x003d5d10 0x003d5f10
+    D3D 0x003d5f20 0x003d83c0
+    D3D 0x003d83c8 0x003d83cc
+    D3D 0x003d83d0 0x003d8674
+    D3D 0x003d9278 0x003d9280
+    D3D 0x003d9468 0x003d9580
+    .rdata 0x003e91c8 0x003e93e8
+sdk/d3d8/format/lowest_bit.cpp
+    D3D 0x003ce660 0x003ce66c
+sdk/d3d8/format/linear.cpp
+    D3D 0x003ce670 0x003ce74c
+    D3D 0x003d4b00 0x003d4bb0
+sdk/d3d8/format/target_format.cpp
+    D3D 0x003ce750 0x003ce858
+sdk/d3d8/format/level_size.cpp
+    D3D 0x003ce860 0x003cea03
+sdk/d3d8/format/describe.cpp
+    D3D 0x003cea10 0x003ceaaf
+sdk/d3d8/format/level.cpp
+    D3D 0x003ceab0 0x003cece4
+sdk/d3d8/format/encode.cpp
+    D3D 0x003cecf0 0x003ceef5
+sdk/d3d8/gpu/create.cpp
+    D3D 0x003ceef5 0x003cf055
+sdk/d3d8/gpu/init.cpp
+    D3D 0x003cf055 0x003cf21d
+sdk/d3d8/gpu/dma_object.cpp
+    D3D 0x003cf21d 0x003cf32d
+sdk/d3d8/gpu/setup.cpp
+    D3D 0x003cf32d 0x003cf962
+sdk/d3d8/gpu/interrupt.cpp
+    D3D 0x003cf970 0x003cfb76
+    D3D 0x003d9590 0x003d9594
+sdk/d3d8/gpu/flip.cpp
+    D3D 0x003cfb80 0x003cfc42
+sdk/d3d8/gpu/service.cpp
+    D3D 0x003cfc50 0x003d03b1
+sdk/d3d8/gpu/error.cpp
+    D3D 0x003d03c0 0x003d0408
+    D3D 0x003d52e0 0x003d5383
+sdk/d3d8/gpu/display.cpp
+    D3D 0x003d0408 0x003d07d4
+    D3D 0x003d5388 0x003d5c34
+    D3D 0x003d83cc 0x003d83d0
+sdk/d3d8/send/states.cpp
+    D3D 0x003d07e0 0x003d1472
+    D3D 0x003d4ad8 0x003d4af0
+sdk/d3d8/send/lighting.cpp
+    D3D 0x003d1480 0x003d1e55
+sdk/d3d8/send/draw.cpp
+    D3D 0x003d1e60 0x003d21ec
+sdk/d3d8/surface_header.cpp
+    D3D 0x003d21f0 0x003d2231
+sdk/d3d8/movie_capture.cpp
+    D3D 0x003d2240 0x003d2c43
+    D3D 0x003d5c3c 0x003d5d0f
+    D3D 0x003d9594 0x003d95e0
+    .data 0x00452868 0x004528a0
+sdk/d3d8/gpu/hardware.cpp
+    D3D 0x003d2c43 0x003d3878
+sdk/d3d8/gpu/graphics_context.cpp
+    D3D 0x003d3878 0x003d4257
+sdk/d3d8/debug_print.cpp
+    D3D 0x003d4260 0x003d4293
+sdk/d3d8/send/combiners.cpp
+    D3D 0x003d42a0 0x003d490c
+sdk/xpp/usbd/tree.cpp
+    XPP 0x003d98cc 0x003d996f
+    XPP 0x003daad8 0x003dad86
+    .data 0x0045e758 0x0045e840
+sdk/xapi/startup_data.c
+    .data 0x0045e840 0x0045e850
+sdk/xpp/usbd/start.cpp
+    XPP 0x003d95f0 0x003d9609
+    XPP 0x003d996f 0x003d9df3
+    .data 0x0045e850 0x0045e851
+sdk/xpp/usbh/hub.cpp
+    XPP 0x003d9744 0x003d9760
+    XPP 0x003d9df3 0x003d9e5f
+    XPP 0x003dd5e9 0x003de2cc
+    .data 0x0045e858 0x0045e918
+sdk/xpp/ohcd/controller.c
+    XPP 0x003d9e5f 0x003da0d8
+    XPP 0x003de2cc 0x003dea9d
+    .data 0x00c0ec40 0x00c0ec70
+    .data 0x00c0ece0 0x00c0ed50
+sdk/xpp/xid/xid.cpp
+    XPP 0x003d95e0 0x003d95f0
+    XPP 0x003d9760 0x003d97a0
+    XPP 0x003da0d8 0x003da2e3
+    XPP 0x003dea9d 0x003df9b1
+    .data 0x0045e920 0x0045e9bc
+sdk/xpp/ohcd/start.c
+    XPP 0x003da2e3 0x003da576
+sdk/xpp/devices.c
+    XPP 0x003da576 0x003da668
+sdk/xpp/usbd/enumerate.cpp
+    XPP 0x003dad86 0x003db931
+sdk/xpp/xid/xinput.cpp
+    XPP 0x003d9694 0x003d9740
+    XPP 0x003db931 0x003dbc73
+sdk/xpp/usbd/support.cpp
+    XPP 0x003dbc73 0x003dbd5f
+sdk/xpp/mu/dispatch.cpp
+    XPP 0x003dbd5f 0x003dbe5c
+sdk/xpp/mu/io.cpp
+    XPP 0x003dbe8c 0x003dc8f2
+    XPP 0x003e13f4 0x003e1414
+sdk/xpp/mu/bits.cpp
+    XPP 0x003dbe5c 0x003dbe8c
+sdk/xpp/usbd/device.cpp
+    XPP 0x003d9740 0x003d9744
+    XPP 0x003dc8f2 0x003dce99
+sdk/xpp/mu/transport.cpp
+    XPP 0x003dce99 0x003dd5e9
+sdk/xpp/ohcd/schedule.c
+    XPP 0x003df9b1 0x003e000a
+    .data 0x0045e9c0 0x0045e9c4
+sdk/xpp/ohcd/completion.c
+    XPP 0x003e000a 0x003e0ce1
+sdk/xpp/ohcd/transfer.c
+    XPP 0x003e0ce1 0x003e1269
+sdk/xpp/mu/metadata.c
+    XPP 0x003d97a0 0x003d97bc
+    XPP 0x003e1269 0x003e13d4
+    .data 0x0045b744 0x0045b748
+sdk/adx/adx_gsc.c
+sdk/adx/adx_crs.c
+sdk/sofdec/cft/hook.c
+sdk/sofdec/mps/hook.c
+sdk/sofdec/mpv/hook.c
+sdk/adx/mwrna_hook.c
+sdk/sofdec/mwsfd/hook.c
+sdk/libcmt/startup/sections.cpp
+    .data 0x004162c0 0x004162d4
+    .data 0x0041634c 0x00416390
+src/system/task.c
+    .data 0x00d21c00 0x00d21e40
+    .data 0x00d21e4c 0x00d21e50
+src/math/matrix_stack.c
+    .data 0x00d52680 0x00d5268c
+src/system/main.c
+    .data 0x00d21680 0x00d21778
+sdk/xapi/tls_array.asm
+# last of the objects built apart, so that the compiled sources' zeroed data
+# follow units, as in the game: a loop's end past units names a datum
+src/unit/units.asm
+    .data 0x004b4e50 0x00554e50

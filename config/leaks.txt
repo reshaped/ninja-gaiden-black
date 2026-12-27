@@ -1,0 +1,22 @@
+# Matches with the game that tools/leaks.py reports and that may stay.
+# PATH PLACE LENGTH REASON, where * stands for any part of a path or a place.
+# A match of more numbers or words than LENGTH is reported all the same.
+native/sound/clip.cpp               adpcm_*                 89  the steps of the public IMA ADPCM standard
+native/tests/disc_fades.cpp         *.afs                    4  pure colors that the test chose
+native/tests/disc_fades.cpp         unread_42d430            3  pure colors that the test chose
+native/tests/synthetic_starts.cpp   UNREAD_NOTICE_1_1_TEXT   6  a comment that names the main menu in plain words
+src/effect/draw/58.cpp              effect_light_colors      3  a color in the code, which a table repeats
+src/effect/start.cpp                trail_points_*           4  points in the code, which a table repeats
+src/effect/update/8d_to_94.cpp      effect_light_colors      3  a color in the code, which a table repeats
+src/effect/update/9b_to_33.cpp      trail_points_*           4  points in the code, which a table repeats
+src/hud/air_gauge.cpp               *.afs                    3  colors in the code
+src/hud/life_meter.cpp              unread_sway_factors      3  colors in the code, which a table repeats
+src/hud/unit_bars.cpp               unread_sway_factors      3  colors in the code, which a table repeats
+src/object/timeline.cpp             unread_intro_places      3  places in the code, which an unread table repeats
+src/particle/emit.h                 trail_points_samy_gun    3  a point in the code, which a table repeats
+src/particle/emit_b7_4b.cpp         actor_commands          12  halves of code addresses, as its comment says
+src/render/stand_in.cpp             *.afs                    3  the magic and version that the code compares
+src/stage/piece/bubbles.cpp         *.afs                    4  the magic and version that the code compares
+src/stage/piece/fs01.cpp            *.afs                    5  the magic and version that the code compares
+src/stage/piece/ocp2.cpp            *.afs                    3  the magic and version that the code compares
+src/stage/piece/store.cpp           *.afs                    9  boxes in the code, which a map repeats

@@ -1,0 +1,133 @@
+# Inputs to the Xbox image builder for default.xbe
+#
+# Set flags, sizes and library versions here. For timestamps, IDs, keys,
+# paths, the logo and embedded files, give the offset and length in
+# orig/default.xbe. tools/imagebld.py reads those bytes from the original.
+# The stub build fills the same ranges with zeros.
+
+[image]
+# every title is loaded here
+base = 0x10000
+# mount the utility drive (1), and hold the title to 64 MB (4)
+init_flags = 5
+stack_commit = 0x10000
+# when the image builder ran
+time = { offset = 0x114, size = 4 }
+# the path of the linked image the image builder was given, and its file's
+# name in two-byte characters before it
+debug_path = { offset = 0x81c, size = 39 }
+debug_name = { offset = 0x808, size = 18 }
+
+[pe]
+# when the linker ran, which the linked file's header holds
+time = { offset = 0x148, size = 4 }
+
+# the release PDB's CodeView identity, which the link carries, and its path
+pdb_id = { offset = 0x406c60, size = 16 }
+pdb_path = { offset = 0x406c74, size = 39 }
+
+[certificate]
+# when the title was signed
+time = { offset = 0x188, size = 4 }
+title_id = { offset = 0x18c, size = 4 }
+# the title's name in two-byte characters, in a field of 40
+title = { offset = 0x190, size = 80 }
+# the sixteen titles whose saved games this one may read
+alternate_title_ids = { offset = 0x1e0, size = 64 }
+# a DVD of the Xbox's own format (0x200), and the hard disk (2)
+allowed_media = 0x202
+# North America
+game_region = 1
+game_ratings = 2
+disk_number = 0
+version = 5
+online_service = 0
+security_flags = 2
+# the keys the title was given when it was signed
+lan_key = { offset = 0x234, size = 16 }
+signature_key = { offset = 0x244, size = 16 }
+alternate_signature_keys = { offset = 0x254, size = 256 }
+code_encryption_key = { offset = 0x360, size = 16 }
+
+# the libraries the image builder found in the linked image, in its order:
+# the SDK's build, the library's patch level, and whether it was approved
+[[library]]
+name = "XAPILIB"
+build = 5849
+qfe = 1
+approved = 2
+
+[[library]]
+name = "D3DX8"
+build = 5849
+qfe = 1
+approved = 2
+
+[[library]]
+name = "DSOUND"
+build = 5849
+qfe = 11
+approved = 2
+
+[[library]]
+name = "XONLINES"
+build = 5849
+qfe = 17
+approved = 1
+
+[[library]]
+name = "XBOXKRNL"
+build = 5849
+qfe = 1
+approved = 2
+
+[[library]]
+name = "LIBCMT"
+build = 5849
+qfe = 1
+approved = 2
+
+[[library]]
+name = "LIBCPMT"
+build = 5849
+qfe = 1
+approved = 2
+
+[[library]]
+name = "D3D8LTCG"
+build = 5849
+qfe = 15
+approved = 2
+
+[[library]]
+name = "XGRAPHCL"
+build = 5849
+qfe = 9
+approved = 2
+
+# the bitmap the image builder puts in every header
+[logo]
+offset = 0x844
+size = 0x2b2
+
+# the files the image builder put in the image as sections of their own, in
+# its order: the title's picture and the one its saved games show, which the
+# build gave it, and a table it made itself. Each section's name is a fact
+[[inserted]]
+name = { offset = 0x75c, size = 9 }
+offset = 0x457000
+size = 0x2800
+
+[[inserted]]
+name = { offset = 0x766, size = 9 }
+offset = 0x45a000
+size = 0x1000
+
+# two words, then for each library function the image builder found its
+# number in the SDK and its address: the address is written as the linked
+# image has the function that symbols.txt places at the game's
+[[inserted]]
+name = { offset = 0x770, size = 6 }
+offset = 0x45b000
+size = 0x710
+addresses = true

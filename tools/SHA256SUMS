@@ -1,0 +1,4 @@
+49eba7f9f72644f6f872a4176baeac544e8b5dfb2be1f47bb4d439b1136ffeac  tools/msvc71.tar.gz
+31377c8d0de0261e2c5fb292a3040e696c151e224ed16b010c3206651d75dc3b  tools/wibo.tar.gz
+c533091d8a3bbf7460a00cb6c1a71da93bffe148f172c7d03b1c31fbf8aa2a0b  tools/libclang-18.1.1-py2.py3-none-manylinux2010_x86_64.whl
+b00cff6bfd1f1686f073a4fdf1cb937dbd58bf7510c659477805c03afdea0816  tools/clang_format-22.1.8-py2.py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl

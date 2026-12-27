@@ -1,0 +1,339 @@
+// Deliberately unreachable Xbox device entry points in the scene fixture.
+// Use the actual Mach-O names. No stub returns to its caller. A newly
+// required dependency must still fail at link time.
+.text
+.macro device_call
+    .globl $0
+    .p2align 2
+$0:
+    adrp x0, 1f@PAGE
+    add x0, x0, 1f@PAGEOFF
+    b _unexpected_device_call
+1:
+    .asciz "$0"
+.endm
+
+#ifdef NGB_MOUNTED_ARCHIVES
+device_call __Z19gpu_gamma_ramp_loadP3GpuPK12D3DGAMMARAMP
+#elif !defined(NGB_SAVE_DEVICES)
+device_call __Z22D3DDevice_SetGammaRampjPK12D3DGAMMARAMP
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call _AvSendTVEncoderOption
+device_call _CloseHandle
+device_call _ADXF_GetPtStat
+device_call _ADXF_LoadPartitionNw
+device_call _ADXF_Open
+device_call _ADXF_ReadSj32
+device_call _ADXF_StopPtLd
+device_call _CreateFileA
+device_call _DeleteFileA
+device_call _ExitThread
+device_call _SJRBF_Create
+device_call _SJRBF_Init
+device_call _SetFilePointer
+device_call _Sleep
+device_call _WaitForSingleObject
+device_call _WriteFile
+device_call _FindFirstFileA
+device_call _MWSFSFX_SetOutBufSize
+device_call __Z20D3DDevice_SetTexturejP10D3DTexture
+device_call __Z24D3DDevice_DrawVerticesUPjjPKvj
+device_call __Z25D3DDevice_SetVertexShaderm
+device_call __Z26D3DDevice_SetFlickerFilterj
+device_call __Z32D3DDevice_SetRenderState_ZEnablej
+device_call _adxxb_set_mix_bins
+device_call _mwPlyCalcWorkCprmSfd
+device_call _mwPlyCreateSofdec
+device_call _mwPlyDestroy
+device_call _mwPlyGetAdxtHn
+device_call _mwPlyGetCurFrm
+device_call _mwPlyGetStat
+device_call _mwPlyPause
+device_call _mwPlyRelCurFrm
+device_call _mwPlySetAudioCh
+device_call _mwPlySetAudioSw
+device_call _mwPlySetOutVol
+device_call _mwPlyStartFname
+device_call _mwSfdStop
+device_call _mwsfd_get_subtitle
+device_call _mwsfd_set_subtitle_channel
+device_call _mwsfsfx_convert_frame
+device_call _ADXF_GetFsizeByte
+device_call _ADXF_Stop
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call _ADXM_ShutdownThrd
+#endif
+device_call _AIXP_Create
+device_call _AIXP_Destroy
+device_call _AIXP_ExecServer
+device_call _AIXP_Finish
+device_call _AIXP_Init
+device_call _AIXP_SetLpSw
+device_call _AIXP_SetSpeakerVolume
+device_call _AIXP_StartFname
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call _D3DDevice_BlockUntilVerticalBlank
+#endif
+device_call _DebugBreak
+// source_profile supplies the save list's thread and drive, and a clock.
+#if !defined(NGB_MOUNTED_ARCHIVES) && !defined(NGB_SAVE_DEVICES)
+device_call _CreateThread
+device_call _GetDiskFreeSpaceExA
+device_call _GetTickCount
+device_call _XGetDiskClusterSizeA
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call _GetFileSize
+device_call _ReadFile
+#endif
+device_call _GetFileSizeEx
+device_call _GetLastError
+device_call _GetOverlappedResult
+device_call _GetSystemTimeAsFileTime
+// Unvisited save and Xbox Live devices reached by the mode switch.
+device_call _GetSystemTime
+device_call _WSAStartup
+device_call _XGetDeviceEnumerationStatus
+device_call _XOnlineGetLogonUsers
+device_call _XOnlineGetServiceInfo
+device_call _XOnlineGetUsers
+device_call _XOnlineLogon
+device_call _XOnlineLogonTaskGetResults
+device_call _XOnlineStartup
+device_call _XOnlineStatsEnumerate
+device_call _XOnlineStatsEnumerateGetResults
+device_call _XOnlineStatsGetResults
+device_call _XOnlineStatsSet
+device_call _XOnlineTaskClose
+device_call _XOnlineTaskContinue
+device_call _XOnlineTitleUpdate
+device_call _XOnlineTitleUpdateWithData
+device_call _ioctlsocket
+device_call _ngb_xnet_socket
+device_call _ngb_xnet_bind
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call _XNetGetEthernetLinkStatus
+device_call _XNetStartup
+device_call _ngb_xnet_shutdown
+device_call _closesocket
+device_call _XOnlineCleanup
+device_call _WSACleanup
+device_call _XNetCleanup
+#endif
+device_call _IDirectSoundBuffer_SetDistanceFactor
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call _IDirectSound_Release
+device_call _IDirectSound_SetI3DL2Listener
+#endif
+device_call _SetEndOfFile
+#if defined(NGB_MOUNTED_ARCHIVES) || defined(NGB_SAVE_DEVICES)
+device_call _XCalculateSignatureBeginEx
+device_call _XFormatUtilityDrive
+device_call _XUnmountAlternateTitleA
+#endif
+device_call _XCalculateSignatureBegin
+device_call _XCalculateSignatureEnd
+device_call _XCalculateSignatureUpdate
+device_call _XCreateSaveGame
+device_call _XDeleteSaveGame
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call _XGetAVPack
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call _XGetGameRegion
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call _XGetVideoFlags
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call _XGetDeviceChanges
+device_call _XInputClose
+device_call _XInputGetCapabilities
+device_call _XInputGetState
+device_call _XInputOpen
+device_call _XInputSetState
+device_call _XLaunchNewImageA
+device_call _XMemAllocDefault
+device_call _XMemFreeDefault
+#endif
+device_call _XPhysicalFree
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call _XQueryMemoryProtect
+device_call __Z12fence_insertj
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call __Z14D3DDevice_Swapj
+#endif
+device_call __Z14device_destroyP9D3DDevice
+device_call __Z15D3DDevice_ResetP21D3DPRESENT_PARAMETERS
+device_call __Z15push_make_spacejj
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call __Z18D3DDevice_SetLightjPK9D3DLIGHT8
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call __Z20D3DDevice_SetPalettejP11D3DResource
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call __Z21D3DDevice_LightEnableji
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call __Z21Direct3D_CreateDevicejP21D3DPRESENT_PARAMETERSPP9D3DDevice
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call __Z22D3DDevice_DrawVerticesjjj
+device_call __Z22D3DDevice_SetTransformjPK9D3DMATRIX
+device_call __Z30D3DDevice_SetScreenSpaceOffsetff
+device_call __Z37D3DDevice_SetTextureState_BorderColorjj
+device_call __Z39D3DDevice_SetTextureState_ColorKeyColorjj
+device_call __Z32D3DDevice_SetPixelShaderConstantjPKfj
+device_call __Z35D3DDevice_SetRenderState_ShadowFuncj
+device_call __Z34D3DDevice_SetVertexShaderConstant1jPKf
+device_call __Z34D3DDevice_SetVertexShaderConstant4jPKf
+device_call __Z30D3DDevice_SetRenderState_ZBiasj
+device_call __Z23D3DDevice_RunPushBufferP13D3DPushBufferP8D3DFixup
+device_call __Z39D3DDevice_SetTextureState_TexCoordIndexjj
+device_call __Z33D3DDevice_SetTextureState_BumpEnvjij
+device_call __Z33D3DDevice_SetRenderState_FillModej
+device_call __Z36D3DDevice_SetRenderState_VertexBlendj
+device_call _IDirectSoundBuffer_SetPosition
+device_call _IDirectSoundBuffer_SetVelocity
+device_call _IDirectSoundBuffer_SetVolume
+device_call _IDirectSoundBuffer_GetCurrentPosition
+device_call _IDirectSoundBuffer_GetStatus
+device_call _IDirectSoundBuffer_Play
+device_call _IDirectSoundBuffer_Release
+device_call _IDirectSoundBuffer_SetBufferData
+device_call _IDirectSoundBuffer_SetCurrentPosition
+device_call _IDirectSoundBuffer_SetFilter
+device_call _IDirectSoundBuffer_SetHeadroom
+device_call _IDirectSoundBuffer_SetLoopRegion
+device_call _IDirectSoundBuffer_SetMaxDistance
+device_call _IDirectSoundBuffer_SetMinDistance
+device_call _IDirectSoundBuffer_SetMixBins
+device_call _IDirectSoundBuffer_SetRolloffFactor
+device_call _IDirectSoundBuffer_StopEx
+device_call _IDirectSound_CreateSoundBuffer
+device_call _adx_fic_create_nw
+device_call _adx_fic_get_stat
+device_call _adx_fic_disable_file
+device_call _adx_fic_destroy
+device_call _ADXT_Create
+device_call _ADXT_Destroy
+device_call _ADXT_GetStat
+device_call _ADXT_Pause
+device_call _ADXT_SetOutVol
+device_call _ADXT_StartAfs
+device_call _ADXT_Stop
+device_call _ADXT_SetWaitPlayStart
+device_call _ADXT_ClearErrCode
+device_call __Z33D3DDevice_SetRenderState_CullModej
+device_call __Z34D3DDevice_SetRenderState_FrontFacej
+device_call __Z38D3DDevice_SetRenderState_StencilEnablej
+device_call __Z38D3DDevice_SetRenderState_TextureFactorj
+device_call __Z41D3DDevice_SetRenderState_NormalizeNormalsj
+device_call __Z29D3DDevice_DrawIndexedVerticesjjPKt
+device_call __Z25D3DDevice_SetStreamSourcejP11D3DResourcej
+device_call __Z28D3DDevice_SelectVertexShadermj
+device_call __Z14viewport_writePVjP9D3DDevice
+device_call __Z15D3DDevice_ClearjPK7D3DRECTjjfj
+device_call __Z21D3DDevice_SetScissorsjjPK7D3DRECT
+device_call __Z21D3DDevice_SetViewportPK12D3DVIEWPORT8
+device_call __Z25D3DDevice_SetRenderTargetP10D3DSurfaceS0_
+device_call __Z34D3DDevice_SetRenderState_LineWidthj
+device_call __Z40D3DDevice_SetRenderState_Dxt1NoiseEnablej
+device_call __Z27D3DTexture_GetSurfaceLevel2P10D3DTexturej
+#endif
+device_call __Z24D3DDevice_PersistDisplayv
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call __Z25XGBytesPerPixelFromFormatj
+device_call __Z26D3DDevice_LoadVertexShadermj
+device_call __Z27D3DDevice_EndVisibilityTestj
+device_call __Z31D3DDevice_SetRenderState_Simplejj
+device_call __Z36D3DDevice_SetRenderState_StencilFailj
+#endif
+device_call __Z32D3DDevice_SetRenderState_LogicOpj
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call __Z33D3DDevice_SetRenderState_RopZReadj
+#endif
+device_call __Z34D3DDevice_SetRenderState_YuvEnablej
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call __Z36D3DDevice_SetRenderState_SampleAlphaj
+#endif
+device_call __Z37D3DDevice_SetRenderState_BackFillModej
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call __Z38D3DDevice_SetRenderState_EdgeAntiAliasj
+#endif
+device_call __Z39D3DDevice_SetRenderState_PSTextureModesj
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call __Z40D3DDevice_SetRenderState_MultiSampleMaskj
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call __Z40D3DDevice_SetRenderState_MultiSampleModej
+#endif
+device_call __Z41D3DDevice_SetRenderState_TwoSidedLightingj
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call __Z42D3DDevice_SetRenderState_RopZCmpAlwaysReadj
+device_call __Z42D3DDevice_SetRenderState_StencilCullEnablej
+device_call __Z44D3DDevice_SetRenderState_OcclusionCullEnablej
+device_call __Z45D3DDevice_SetRenderState_MultiSampleAntiAliasj
+device_call __Z46D3DDevice_SetRenderState_DoNotCullUncompressedj
+device_call __Z52D3DDevice_SetRenderState_MultiSampleRenderTargetModej
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+device_call _adx_setup_threads
+#endif
+#ifdef NGB_MOUNTED_ARCHIVES
+// Of the ADX library: a ring of one channel and a ring that starts late.
+device_call _IDirectSoundBuffer_SetMixBinVolumes
+device_call _QueryPerformanceFrequency
+#else
+device_call _adx_shutdown_file_system
+device_call _adxxb_get_sound_buffer
+device_call _mwrna_finish_hook
+device_call _time_wait
+#endif
+
+// SDK state used by inline routines and the unmounted dial table are
+// inaccessible in this test. Protect the entire
+// page before entering the scheduler, so reads and writes both fail.
+.section __DATA,__unused_devices,regular,no_dead_strip
+.p2align 14
+.globl _unused_device_page
+_unused_device_page:
+#ifndef NGB_MOUNTED_ARCHIVES
+.globl _D3DDIRTYFROMTEXTURESTATE
+_D3DDIRTYFROMTEXTURESTATE:
+.globl _D3DSIMPLERENDERSTATEENCODE
+_D3DSIMPLERENDERSTATEENCODE:
+.globl _D3D__TextureState
+_D3D__TextureState:
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+.globl _D3D__pDevice
+_D3D__pDevice:
+#endif
+#ifndef NGB_MOUNTED_ARCHIVES
+.globl _XDEVICE_TYPE_GAMEPAD_TABLE
+_XDEVICE_TYPE_GAMEPAD_TABLE:
+#endif
+.globl _hori_dial_help
+_hori_dial_help:
+.globl _hori_dial_points
+_hori_dial_points:
+#ifndef NGB_MOUNTED_ARCHIVES
+.globl _index_base
+_index_base:
+.globl _push_buffer_kick_off_size
+_push_buffer_kick_off_size:
+#endif
+.globl _render_state_setters
+_render_state_setters:
+#ifndef NGB_MOUNTED_ARCHIVES
+.globl _soft_display_filter
+_soft_display_filter:
+.globl _soft_display_filter_sent
+_soft_display_filter_sent:
+#endif
+    .space 16384
